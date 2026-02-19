@@ -1,0 +1,26 @@
+[
+  {
+    "label": "afEe",
+    "user": "0xee50a31c3f5a7c77824b12a941a54388a2827ed6",
+    "pnl_90d_simple": -1416336.15806,
+    "max_drawdown_90d": 1416336.15806
+  },
+  {
+    "label": "addr_1D8A",
+    "user": "0x1D8A377C5020f612cE63a0a151970DF64BAAE842",
+    "pnl_90d_simple": -3893271.2357340003,
+    "max_drawdown_90d": 3893271.2357340003
+  },
+  {
+    "label": "addr_145c5D",
+    "user": "0x145c5DaD6033A1de0930DC1EC9aE107Fc61f43bC",
+    "pnl_90d_simple": -109.889914,
+    "max_drawdown_90d": 109.889914
+  },
+  {
+    "label": "WindWalk3",
+    "user": "0x2728d99b2405a52db60160837e130b3ba3c1a83c",
+    "pnl_90d_simple": 0.0,
+    "max_drawdown_90d": 0.0
+  }
+]

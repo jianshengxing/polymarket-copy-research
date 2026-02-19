@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual env
+.env/
+.venv/
+venv/
+
+# Data - default: don't commit heavy data
+data/raw/
+data/processed/
+
+# Outputs (uncomment if you don't want outputs in git)
+# outputs/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
