@@ -1,0 +1,35 @@
+wallet: 0xb8c4482802bbc9256926cde54b3daa03ee8e7385
+copy_pct: 1.0
+max_order: 1000.0
+max_market: 100
+max_total: 500.0
+stop_loss_pct: 10.0
+take_profit_pct: None
+min_realized_pnl: 0.0
+max_dd_allowed: 5.0
+
+monitoring:
+  check_frequency_hours: 6
+  daily_report: true
+  alert_on_dd_spike: true
+
+filters:
+  include_markets: []
+  exclude_markets: []
+  min_market_liquidity: 10000
+  max_position_size_pct: 5.0
+
+safety:
+  enable_blacklist: true
+  max_concurrent_trades: 20
+  require_tx_id: false
+  chain_verification: after_24h
+
+metadata:
+  source: Polymarket Copy Research - Final Recommendations
+  candidate_rank_original: 4
+  candidate_rank_final: 3
+  anomaly_count: 0
+  max_dd_historical: 2.56
+  realized_pnl_historical: 616.78
+  notes: 首选候选，异常数为0，风险控制优秀。注意市场分散度高，已限制max_market=100。

@@ -1,0 +1,37 @@
+{
+  "wallet": "0xb8c4482802bbc9256926cde54b3daa03ee8e7385",
+  "copy_pct": 1.0,
+  "max_order": 1000.0,
+  "max_market": 100,
+  "max_total": 500.0,
+  "stop_loss_pct": 10.0,
+  "take_profit_pct": null,
+  "min_realized_pnl": 0.0,
+  "max_dd_allowed": 5.0,
+  "monitoring": {
+    "check_frequency_hours": 6,
+    "daily_report": true,
+    "alert_on_dd_spike": true
+  },
+  "filters": {
+    "include_markets": [],
+    "exclude_markets": [],
+    "min_market_liquidity": 10000,
+    "max_position_size_pct": 5.0
+  },
+  "safety": {
+    "enable_blacklist": true,
+    "max_concurrent_trades": 20,
+    "require_tx_id": false,
+    "chain_verification": "after_24h"
+  },
+  "metadata": {
+    "source": "Polymarket Copy Research - Final Recommendations",
+    "candidate_rank_original": 4,
+    "candidate_rank_final": 3,
+    "anomaly_count": 0,
+    "max_dd_historical": 2.56,
+    "realized_pnl_historical": 616.78,
+    "notes": "\u9996\u9009\u5019\u9009\uff0c\u5f02\u5e38\u6570\u4e3a0\uff0c\u98ce\u9669\u63a7\u5236\u4f18\u79c0\u3002\u6ce8\u610f\u5e02\u573a\u5206\u6563\u5ea6\u9ad8\uff0c\u5df2\u9650\u5236max_market=100\u3002"
+  }
+}

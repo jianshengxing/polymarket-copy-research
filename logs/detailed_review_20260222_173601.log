@@ -1,0 +1,16 @@
+选取 top 30 候选进行详细审查
+
+================================================================================
+处理候选 #1: 0xb077e7482c6bea18f7... (0xb077e7482c6bea18f75e33bf823cbbe59cda8fe8)
+================================================================================
+  获取交易历史...
+Traceback (most recent call last):
+  File "/home/jason/polymarket-copy-research/scripts/export_detailed_review.py", line 267, in <module>
+    main()
+  File "/home/jason/polymarket-copy-research/scripts/export_detailed_review.py", line 211, in main
+    trades = fetch_all_trades(user, days=90)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jason/polymarket-copy-research/scripts/export_detailed_review.py", line 53, in fetch_all_trades
+    since_ts = int((datetime.now(timezone.utc) - timedelta(days=days)).timestamp())
+                                                 ^^^^^^^^^
+NameError: name 'timedelta' is not defined

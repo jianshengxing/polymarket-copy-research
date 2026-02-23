@@ -1,0 +1,24 @@
+============================================================
+Processing ranks 1501 - 1600
+============================================================
+[1/2] Building traders list...
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/jason/polymarket-copy-research/src/build_traders_top3000.py", line 168, in <module>
+    main()
+  File "/home/jason/polymarket-copy-research/src/build_traders_top3000.py", line 158, in main
+    out.write_text(json.dumps(traders, indent=2), encoding="utf-8")
+  File "/usr/lib/python3.12/pathlib.py", line 1049, in write_text
+    with self.open(mode='w', encoding=encoding, errors=errors, newline=newline) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/jason/polymarket-copy-research/src/src/traders.json'
+[info] using leaderboard snapshot: /home/jason/polymarket-copy-research/src/leaderboard_snapshot_20260221.csv
+[info] rank range: 1501 - 1600
+[info] loaded 100 leaderboard rows in range
+[info] proxy cache entries: 2993
+[info] starting fresh (--force or no existing file)
+[50/100] (50%) ETA: 0.0m traders so far: 50

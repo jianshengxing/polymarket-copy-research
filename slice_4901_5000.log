@@ -1,0 +1,722 @@
+
+[info] Processing 96 traders...
+
+[1/96] (1%) ETA: 0.0m Analyzing 0x50ebce9b2571e5483e3184b870f0edf857acd77b (0x50ebce9b2571e5483e3184b870f0edf857acd77b)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 1, open_cashPnl = -997,412.06 USDC
+
+[2/96] (2%) ETA: 0.2m Analyzing 0x51283455a0e9cb675f92cdbb83ae67fe44335633 (0x51283455a0e9cb675f92cdbb83ae67fe44335633)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[3/96] (3%) ETA: 0.3m Analyzing 0xa1455a6b17c8bacd9e644e300c1b59415d7d0474 (0xa1455a6b17c8bacd9e644e300c1b59415d7d0474)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[4/96] (4%) ETA: 0.3m Analyzing 0x470f3c3db5a15fc97faa730457eef28a4293400f (0x470f3c3db5a15fc97faa730457eef28a4293400f)
+  trades = 4, days_active = 2
+  median_size= 2.64 USDC
+  behaviour  = sustained
+  open_pos   = 10, open_cashPnl = -7.02 USDC
+
+[5/96] (5%) ETA: 0.3m Analyzing 0xa568aed7619fc553fa179665922f161c3549b810 (0xa568aed7619fc553fa179665922f161c3549b810)
+  trades = 1136, days_active = 34
+  median_size= 100.00 USDC
+  behaviour  = sustained
+  open_pos   = 100, open_cashPnl = -53,476.78 USDC
+
+[6/96] (6%) ETA: 0.5m Analyzing 0x98b5ddb820100293a75c2754d34ebacdb851c176 (0x98b5ddb820100293a75c2754d34ebacdb851c176)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[7/96] (7%) ETA: 0.5m Analyzing 0xb1979e8651e5a890b38dba948902f8491ceffebd (0xb1979e8651e5a890b38dba948902f8491ceffebd)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[8/96] (8%) ETA: 0.4m Analyzing 0xb62df703f49ac19fc21203a04e0db0a28059715f (0xb62df703f49ac19fc21203a04e0db0a28059715f)
+  trades = 20, days_active = 8
+  median_size= 124.90 USDC
+  behaviour  = sustained
+  open_pos   = 1, open_cashPnl = -35.95 USDC
+
+[9/96] (9%) ETA: 0.4m Analyzing 0x0abcb99a08cc59d5fbce9a7b2a4d346f7267dda6 (0x0abcb99a08cc59d5fbce9a7b2a4d346f7267dda6)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 8, open_cashPnl = -452.45 USDC
+
+[10/96] (10%) ETA: 0.4m Analyzing 0xdfa0c5c40da385450bf7be63a5c095258366c6ac (0xdfa0c5c40da385450bf7be63a5c095258366c6ac)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[11/96] (11%) ETA: 0.4m Analyzing 0x1cbea0d402f7e9179252c66599c26a37e1d712bc (0x1cbea0d402f7e9179252c66599c26a37e1d712bc)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 29, open_cashPnl = -7,834.31 USDC
+
+[12/96] (12%) ETA: 0.4m Analyzing 0x851129f5ec6c956ff128473bbb294c52e7424a6b (0x851129f5ec6c956ff128473bbb294c52e7424a6b)
+  trades = 103, days_active = 44
+  median_size= 883.60 USDC
+  behaviour  = sustained
+  open_pos   = 18, open_cashPnl = -16,163.63 USDC
+
+[13/96] (14%) ETA: 0.4m Analyzing 0x57ee70867b4e387de9de34fd62bc685aa02a8112 (0x57ee70867b4e387de9de34fd62bc685aa02a8112)
+  trades = 1354, days_active = 81
+  median_size= 9.30 USDC
+  behaviour  = sustained
+  open_pos   = 88, open_cashPnl = -1,452.43 USDC
+
+[14/96] (15%) ETA: 0.5m Analyzing 0xb5aa07754f665f6f26f2661ca79f3539cb936f12 (0xb5aa07754f665f6f26f2661ca79f3539cb936f12)
+  trades = 130, days_active = 24
+  median_size= 2.00 USDC
+  behaviour  = sustained
+  open_pos   = 24, open_cashPnl = -1.95 USDC
+
+[15/96] (16%) ETA: 0.5m Analyzing 0xb3c8f405f196ea21bdfd27caf9d818eda52d6605 (0xb3c8f405f196ea21bdfd27caf9d818eda52d6605)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[16/96] (17%) ETA: 0.4m Analyzing 0x9bdd955f97f055f08e4517c8f025dce95371ed45 (0x9bdd955f97f055f08e4517c8f025dce95371ed45)
+  trades = 2, days_active = 2
+  median_size= 643.19 USDC
+  behaviour  = sustained
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[17/96] (18%) ETA: 0.4m Analyzing 0xf61ecafcdbec9fbea987fbd294e78501370b794c (0xf61ecafcdbec9fbea987fbd294e78501370b794c)
+  trades = 68, days_active = 10
+  median_size= 25.19 USDC
+  behaviour  = sustained
+  open_pos   = 3, open_cashPnl = -332.45 USDC
+
+[18/96] (19%) ETA: 0.4m Analyzing 0x5b84efe97b26bf3c83f45cb9189d74e3df4fb7d0 (0x5b84efe97b26bf3c83f45cb9189d74e3df4fb7d0)
+  trades = 2114, days_active = 88
+  median_size= 0.41 USDC
+  behaviour  = sustained
+  open_pos   = 30, open_cashPnl = -22.56 USDC
+
+[19/96] (20%) ETA: 0.5m Analyzing 0x4266cb75306eae6a1708928d7605ad4b9e7b0e08 (0x4266cb75306eae6a1708928d7605ad4b9e7b0e08)
+  trades = 256, days_active = 40
+  median_size= 100.00 USDC
+  behaviour  = sustained
+  open_pos   = 17, open_cashPnl = -1,169.73 USDC
+
+[20/96] (21%) ETA: 0.5m Analyzing 0xbea7b118dffa475e30ac18ae3acba272aeda90d4 (0xbea7b118dffa475e30ac18ae3acba272aeda90d4)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[21/96] (22%) ETA: 0.5m Analyzing 0xe4eeea87a9397731dfc2b3a0df2fd1a37e1d9255 (0xe4eeea87a9397731dfc2b3a0df2fd1a37e1d9255)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[22/96] (23%) ETA: 0.5m Analyzing 0x91168ddb61315a38c13f26b7d74764e21cfc6fda (0x91168ddb61315a38c13f26b7d74764e21cfc6fda)
+  trades = 7, days_active = 4
+  median_size= 762.69 USDC
+  behaviour  = sustained
+  open_pos   = 3, open_cashPnl = -43.68 USDC
+
+[23/96] (24%) ETA: 0.5m Analyzing 0x5333ef6404d1c8dab6d4b32f3e71fd1669c50427 (0x5333ef6404d1c8dab6d4b32f3e71fd1669c50427)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 7, open_cashPnl = -79,299.42 USDC
+
+[24/96] (25%) ETA: 0.5m Analyzing 0x7ac42386d934093f2fc7aa2f52fc0da59c434f44 (0x7ac42386d934093f2fc7aa2f52fc0da59c434f44)
+  trades = 666, days_active = 38
+  median_size= 1.80 USDC
+  behaviour  = sustained
+  open_pos   = 100, open_cashPnl = 34.65 USDC
+
+[25/96] (26%) ETA: 0.5m Analyzing 0x6291edb6079eb78d52814340fdf748a2d279cc47 (0x6291edb6079eb78d52814340fdf748a2d279cc47)
+  trades = 1146, days_active = 84
+  median_size= 74.63 USDC
+  behaviour  = sustained
+  open_pos   = 100, open_cashPnl = -13,202.85 USDC
+
+[26/96] (27%) ETA: 0.5m Analyzing 0xf9c2aa439ce9279b515fec8fd5818110ea02723d (0xf9c2aa439ce9279b515fec8fd5818110ea02723d)
+  trades = 3, days_active = 1
+  median_size= 5.32 USDC
+  behaviour  = sustained
+  open_pos   = 4, open_cashPnl = -5.64 USDC
+
+[27/96] (28%) ETA: 0.5m Analyzing 0x8564848285e54c65f6cc2e3930b49362fbd84b2e (0x8564848285e54c65f6cc2e3930b49362fbd84b2e)
+  trades = 177, days_active = 47
+  median_size= 86.35 USDC
+  behaviour  = sustained
+  open_pos   = 43, open_cashPnl = -3,637.12 USDC
+
+[28/96] (29%) ETA: 0.5m Analyzing 0x0f844362395f739b4cc84bee9e3446d69aa9ec61 (0x0f844362395f739b4cc84bee9e3446d69aa9ec61)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 2, open_cashPnl = -3.58 USDC
+
+[29/96] (30%) ETA: 0.5m Analyzing 0x24b9b58ab054a12c27c9805caa87aea0dddcbcb1 (0x24b9b58ab054a12c27c9805caa87aea0dddcbcb1)
+  trades = 885, days_active = 50
+  median_size= 63.56 USDC
+  behaviour  = sustained
+  open_pos   = 100, open_cashPnl = -11,156.26 USDC
+
+[30/96] (31%) ETA: 0.5m Analyzing 0xfd07a6ddb8a7e01b7327a991727ba28d57a36bb7 (0xfd07a6ddb8a7e01b7327a991727ba28d57a36bb7)
+  trades = 219, days_active = 49
+  median_size= 16.86 USDC
+  behaviour  = sustained
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[31/96] (32%) ETA: 0.5m Analyzing 0x94807f36a7a1c57e8e19d7531e75f1b48bd17456 (0x94807f36a7a1c57e8e19d7531e75f1b48bd17456)
+  trades = 453, days_active = 7
+  median_size= 2,500.00 USDC
+  behaviour  = sustained
+  open_pos   = 2, open_cashPnl = -17,755.00 USDC
+
+[32/96] (33%) ETA: 0.5m Analyzing 0x6597404a1358e60b161b9c7d4e81aa13b564997d (0x6597404a1358e60b161b9c7d4e81aa13b564997d)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 1, open_cashPnl = -60.00 USDC
+
+[33/96] (34%) ETA: 0.4m Analyzing 0x4f0164ade3d4d0b7a1621a4ac57d0b8c025626d7 (0x4f0164ade3d4d0b7a1621a4ac57d0b8c025626d7)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[34/96] (35%) ETA: 0.4m Analyzing 0x995fc4793a054c2692c9ff7559d524d707f6649b (0x995fc4793a054c2692c9ff7559d524d707f6649b)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[35/96] (36%) ETA: 0.4m Analyzing 0x2a5023a4bdaf8d2ec3679ce65fcfd21b00af9978 (0x2a5023a4bdaf8d2ec3679ce65fcfd21b00af9978)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 1, open_cashPnl = 2.40 USDC
+
+[36/96] (38%) ETA: 0.4m Analyzing 0xcec8e39ba5f3e2261462b986d17f166e10554c2e (0xcec8e39ba5f3e2261462b986d17f166e10554c2e)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 1, open_cashPnl = -34,791.43 USDC
+
+[37/96] (39%) ETA: 0.4m Analyzing 0xf7f667fc0b224ad2303f295b0096e7c0e6fc13d9 (0xf7f667fc0b224ad2303f295b0096e7c0e6fc13d9)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 7, open_cashPnl = -8.00 USDC
+
+[38/96] (40%) ETA: 0.4m Analyzing 0xf2bbb7061f3d3b32da99d623792b8c7728c51824 (0xf2bbb7061f3d3b32da99d623792b8c7728c51824)
+  trades = 21, days_active = 1
+  median_size= 100.00 USDC
+  behaviour  = sustained
+  open_pos   = 15, open_cashPnl = -10,841.29 USDC
+
+[39/96] (41%) ETA: 0.4m Analyzing 0x0fba35846174d7c9cf5f88dc0b7f03ed43ea7174 (0x0fba35846174d7c9cf5f88dc0b7f03ed43ea7174)
+  trades = 4, days_active = 3
+  median_size= 3,760.50 USDC
+  behaviour  = sustained
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[40/96] (42%) ETA: 0.4m Analyzing 0x4e425c48960330a765088869e83cdd5600f81d26 (0x4e425c48960330a765088869e83cdd5600f81d26)
+  trades = 231, days_active = 45
+  median_size= 19.89 USDC
+  behaviour  = sustained
+  open_pos   = 3, open_cashPnl = -1.60 USDC
+
+[41/96] (43%) ETA: 0.4m Analyzing 0xf91ad32730d2c7e95e017700eec7412782fb4267 (0xf91ad32730d2c7e95e017700eec7412782fb4267)
+  trades = 2, days_active = 2
+  median_size= 7,539.75 USDC
+  behaviour  = sustained
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[42/96] (44%) ETA: 0.3m Analyzing 0xf4e92e9d6549eb51cc1eaa792f3f5614a1eea5af (0xf4e92e9d6549eb51cc1eaa792f3f5614a1eea5af)
+  trades = 1284, days_active = 73
+  median_size= 872.04 USDC
+  behaviour  = sustained
+  open_pos   = 24, open_cashPnl = -5.45 USDC
+
+[43/96] (45%) ETA: 0.4m Analyzing 0xac0db77fa0f064601f5bcac4c0f1540481efb006 (0xac0db77fa0f064601f5bcac4c0f1540481efb006)
+  trades = 54, days_active = 5
+  median_size= 128.06 USDC
+  behaviour  = sustained
+  open_pos   = 71, open_cashPnl = -341,329.97 USDC
+
+[44/96] (46%) ETA: 0.3m Analyzing 0x76934d55e875ee33db23b7e0693e8de110888556 (0x76934d55e875ee33db23b7e0693e8de110888556)
+  trades = 42, days_active = 12
+  median_size= 10.00 USDC
+  behaviour  = sustained
+  open_pos   = 18, open_cashPnl = 1,015.97 USDC
+
+[45/96] (47%) ETA: 0.3m Analyzing 0x859718d7773bc0f96f787e215b740d9598318f9b (0x859718d7773bc0f96f787e215b740d9598318f9b)
+  trades = 2, days_active = 2
+  median_size= 200.00 USDC
+  behaviour  = sustained
+  open_pos   = 2, open_cashPnl = -1,287.49 USDC
+
+[46/96] (48%) ETA: 0.3m Analyzing 0xb3262eb6a3f13da3ade89a00bd9042d607b47075 (0xb3262eb6a3f13da3ade89a00bd9042d607b47075)
+  trades = 19, days_active = 6
+  median_size= 25.00 USDC
+  behaviour  = sustained
+  open_pos   = 35, open_cashPnl = 0.34 USDC
+
+[47/96] (49%) ETA: 0.3m Analyzing 0xa1d73a7bb263ca09b268e218a9257d3425f5a70c (0xa1d73a7bb263ca09b268e218a9257d3425f5a70c)
+  trades = 676, days_active = 68
+  median_size= 200.00 USDC
+  behaviour  = sustained
+  open_pos   = 100, open_cashPnl = -85,026.43 USDC
+
+[48/96] (50%) ETA: 0.3m Analyzing 0xc4dced307aad0c8ea95bac8fa0c736062caa2d07 (0xc4dced307aad0c8ea95bac8fa0c736062caa2d07)
+  trades = 1, days_active = 1
+  median_size= 0.89 USDC
+  behaviour  = sustained
+  open_pos   = 3, open_cashPnl = -200.55 USDC
+
+[49/96] (51%) ETA: 0.3m Analyzing 0x01e6b6abe34f419da17b91a2aac48109cffc9dfe (0x01e6b6abe34f419da17b91a2aac48109cffc9dfe)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 5, open_cashPnl = -1,311.23 USDC
+
+[50/96] (52%) ETA: 0.3m Analyzing 0x37c5dc901223e421bbd21132176a7932983ab081 (0x37c5dc901223e421bbd21132176a7932983ab081)
+  trades = 3000, days_active = 24
+  median_size= 46.00 USDC
+  behaviour  = sustained
+  open_pos   = 1, open_cashPnl = -3.80 USDC
+
+[51/96] (53%) ETA: 0.3m Analyzing 0x585ca67f76069ccaabeff9f71675792bbcbef0a7 (0x585ca67f76069ccaabeff9f71675792bbcbef0a7)
+  trades = 208, days_active = 47
+  median_size= 116.50 USDC
+  behaviour  = sustained
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[52/96] (54%) ETA: 0.3m Analyzing 0xb5111c580bf127908cb547923d6b93fea36701da (0xb5111c580bf127908cb547923d6b93fea36701da)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[53/96] (55%) ETA: 0.3m Analyzing 0x97f28fb73c0d4b3b04d2a9fcae7cf82aa728d84f (0x97f28fb73c0d4b3b04d2a9fcae7cf82aa728d84f)
+  trades = 2518, days_active = 11
+  median_size= 121.11 USDC
+  behaviour  = sustained
+  open_pos   = 58, open_cashPnl = -26,151.78 USDC
+
+[54/96] (56%) ETA: 0.3m Analyzing 0x423c1fec3067c0d8041ecdd244a5b120d24f90d6 (0x423c1fec3067c0d8041ecdd244a5b120d24f90d6)
+  trades = 61, days_active = 1
+  median_size= 8,200.00 USDC
+  behaviour  = sustained
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[55/96] (57%) ETA: 0.3m Analyzing 0x2ff1797eebc8aa658ca38c0ae55246c1cea072eb (0x2ff1797eebc8aa658ca38c0ae55246c1cea072eb)
+  trades = 103, days_active = 28
+  median_size= 300.00 USDC
+  behaviour  = sustained
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[56/96] (58%) ETA: 0.3m Analyzing 0x8c9f72cd8117a60708c01e05641e448a945fbc1e (0x8c9f72cd8117a60708c01e05641e448a945fbc1e)
+  trades = 38, days_active = 13
+  median_size= 22.50 USDC
+  behaviour  = sustained
+  open_pos   = 16, open_cashPnl = -561.11 USDC
+
+[57/96] (59%) ETA: 0.3m Analyzing 0xeae6d4bbdf794f2b1097b6e07ee3855d02248b8c (0xeae6d4bbdf794f2b1097b6e07ee3855d02248b8c)
+  trades = 37, days_active = 13
+  median_size= 81.64 USDC
+  behaviour  = sustained
+  open_pos   = 12, open_cashPnl = -1,463.54 USDC
+
+[58/96] (60%) ETA: 0.3m Analyzing 0x1e2fd6fe53b079e5deb6edae376dd598bef04c40 (0x1e2fd6fe53b079e5deb6edae376dd598bef04c40)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 1, open_cashPnl = -1,988.58 USDC
+
+[59/96] (61%) ETA: 0.3m Analyzing 0x92bb11aa6e71aaeb4cea3c9a4eb915e2d5dc1afb (0x92bb11aa6e71aaeb4cea3c9a4eb915e2d5dc1afb)
+  trades = 287, days_active = 31
+  median_size= 0.97 USDC
+  behaviour  = sustained
+  open_pos   = 100, open_cashPnl = -157.38 USDC
+
+[60/96] (62%) ETA: 0.3m Analyzing 0x79d3a89af885b166d208fde1dfc0d6e6520a891e (0x79d3a89af885b166d208fde1dfc0d6e6520a891e)
+  trades = 176, days_active = 37
+  median_size= 9.08 USDC
+  behaviour  = sustained
+  open_pos   = 6, open_cashPnl = -27.79 USDC
+
+[61/96] (64%) ETA: 0.3m Analyzing 0xec0bc5b9d6f9cf4e88706d1e3efe333c6ee669e6 (0xec0bc5b9d6f9cf4e88706d1e3efe333c6ee669e6)
+  trades = 365, days_active = 55
+  median_size= 114.05 USDC
+  behaviour  = sustained
+  open_pos   = 12, open_cashPnl = -382.89 USDC
+
+[62/96] (65%) ETA: 0.2m Analyzing 0xd126dc661caa9cd321234da71eb603591931267b (0xd126dc661caa9cd321234da71eb603591931267b)
+  trades = 5, days_active = 3
+  median_size= 11.00 USDC
+  behaviour  = sustained
+  open_pos   = 1, open_cashPnl = -1.00 USDC
+
+[63/96] (66%) ETA: 0.2m Analyzing 0x596e1927352ea5f8c22e391d15eb6e3bad6c7b82 (0x596e1927352ea5f8c22e391d15eb6e3bad6c7b82)
+  trades = 9, days_active = 6
+  median_size= 118.31 USDC
+  behaviour  = sustained
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[64/96] (67%) ETA: 0.2m Analyzing 0xfabe7c8fc4a349474f34f8ee0f35ada286c33e22 (0xfabe7c8fc4a349474f34f8ee0f35ada286c33e22)
+  trades = 94, days_active = 18
+  median_size= 2.00 USDC
+  behaviour  = sustained
+  open_pos   = 26, open_cashPnl = -1.66 USDC
+
+[65/96] (68%) ETA: 0.2m Analyzing 0x6b259ac43059f3a3afa9dd93ba576698cad2846b (0x6b259ac43059f3a3afa9dd93ba576698cad2846b)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[66/96] (69%) ETA: 0.2m Analyzing 0x5edb28cf53861b9bdeaa88641277df94a6f26ff1 (0x5edb28cf53861b9bdeaa88641277df94a6f26ff1)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[67/96] (70%) ETA: 0.2m Analyzing 0x45720deb102f700682bfcb19b5872b5022ad83ff (0x45720deb102f700682bfcb19b5872b5022ad83ff)
+  trades = 743, days_active = 30
+  median_size= 1,000.00 USDC
+  behaviour  = sustained
+  open_pos   = 100, open_cashPnl = -394,056.56 USDC
+
+[68/96] (71%) ETA: 0.2m Analyzing 0x7caf5b10da0bd87b1ccd1d56c71484c43155058b (0x7caf5b10da0bd87b1ccd1d56c71484c43155058b)
+  trades = 56, days_active = 13
+  median_size= 6,446.58 USDC
+  behaviour  = sustained
+  open_pos   = 26, open_cashPnl = -562,327.61 USDC
+
+[69/96] (72%) ETA: 0.2m Analyzing 0x077390e928bcf99751850392e3a4c5d02a761539 (0x077390e928bcf99751850392e3a4c5d02a761539)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[70/96] (73%) ETA: 0.2m Analyzing 0x47a8ed7f39590ed540a5305e920d5954b3ee8192 (0x47a8ed7f39590ed540a5305e920d5954b3ee8192)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[71/96] (74%) ETA: 0.2m Analyzing 0xbe8e5eb992f5c7ab76988a6364435413b2fa0045 (0xbe8e5eb992f5c7ab76988a6364435413b2fa0045)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[72/96] (75%) ETA: 0.2m Analyzing 0x60426a91d4a3ddeeac615f922cf953149ca5d31e (0x60426a91d4a3ddeeac615f922cf953149ca5d31e)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[73/96] (76%) ETA: 0.2m Analyzing 0x55dd1a051d3383636574e415c3f69fd2a76cee68 (0x55dd1a051d3383636574e415c3f69fd2a76cee68)
+  trades = 185, days_active = 39
+  median_size= 104.19 USDC
+  behaviour  = sustained
+  open_pos   = 68, open_cashPnl = -34,613.32 USDC
+
+[74/96] (77%) ETA: 0.2m Analyzing 0x8be2bc7a8fd0b487931e336a28df3776b0f88b8a (0x8be2bc7a8fd0b487931e336a28df3776b0f88b8a)
+  trades = 15, days_active = 3
+  median_size= 50.00 USDC
+  behaviour  = sustained
+  open_pos   = 17, open_cashPnl = -7,661.74 USDC
+
+[75/96] (78%) ETA: 0.1m Analyzing 0xcf572ae7f39aca5557195242580a88b2bea077c7 (0xcf572ae7f39aca5557195242580a88b2bea077c7)
+  trades = 444, days_active = 36
+  median_size= 25.05 USDC
+  behaviour  = sustained
+  open_pos   = 16, open_cashPnl = -18,134.13 USDC
+
+[76/96] (79%) ETA: 0.1m Analyzing 0x0b0cf4ae7083312ac5def085bd5f65833da2935d (0x0b0cf4ae7083312ac5def085bd5f65833da2935d)
+  trades = 135, days_active = 20
+  median_size= 15.92 USDC
+  behaviour  = sustained
+  open_pos   = 10, open_cashPnl = -180.52 USDC
+
+[77/96] (80%) ETA: 0.1m Analyzing 0x9665f576b112c390471052323f2847633767e721 (0x9665f576b112c390471052323f2847633767e721)
+  trades = 199, days_active = 19
+  median_size= 64.00 USDC
+  behaviour  = sustained
+  open_pos   = 6, open_cashPnl = -1,486.53 USDC
+
+[78/96] (81%) ETA: 0.1m Analyzing 0x557e7b25f023c972ad509024ed189b61d19c3c74 (0x557e7b25f023c972ad509024ed189b61d19c3c74)
+  trades = 108, days_active = 15
+  median_size= 276.25 USDC
+  behaviour  = sustained
+  open_pos   = 17, open_cashPnl = -714.41 USDC
+
+[79/96] (82%) ETA: 0.1m Analyzing 0x72eedbbda35fba87544976a45939f734e30c6ba3 (0x72eedbbda35fba87544976a45939f734e30c6ba3)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 3, open_cashPnl = 20.00 USDC
+
+[80/96] (83%) ETA: 0.1m Analyzing 0xf9009e251a87b8b96fb184591da93546af96cd0c (0xf9009e251a87b8b96fb184591da93546af96cd0c)
+  trades = 3000, days_active = 43
+  median_size= 68.26 USDC
+  behaviour  = sustained
+  open_pos   = 54, open_cashPnl = -1,353.78 USDC
+
+[81/96] (84%) ETA: 0.1m Analyzing 0x471b9d2e47c2c578ff7dafe00b596876c00db18f (0x471b9d2e47c2c578ff7dafe00b596876c00db18f)
+  trades = 10, days_active = 7
+  median_size= 98.97 USDC
+  behaviour  = sustained
+  open_pos   = 5, open_cashPnl = -1,750.42 USDC
+
+[82/96] (85%) ETA: 0.1m Analyzing 0x9244df9312891d509e3e6cb2a2cd695442188553 (0x9244df9312891d509e3e6cb2a2cd695442188553)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 1, open_cashPnl = 301.00 USDC
+
+[83/96] (86%) ETA: 0.1m Analyzing 0x83e1c7108fdcb48f5b3cb0b7b714ba714c4b099b (0x83e1c7108fdcb48f5b3cb0b7b714ba714c4b099b)
+  trades = 696, days_active = 47
+  median_size= 50.00 USDC
+  behaviour  = sustained
+  open_pos   = 40, open_cashPnl = -2,963.81 USDC
+
+[84/96] (88%) ETA: 0.1m Analyzing 0x030a1746210f7d53c101d214dec2d6191299a199 (0x030a1746210f7d53c101d214dec2d6191299a199)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 5, open_cashPnl = -43,715.19 USDC
+
+[85/96] (89%) ETA: 0.1m Analyzing 0xf308df91eb0106913dd4dd7099634c16f432dd2e (0xf308df91eb0106913dd4dd7099634c16f432dd2e)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[86/96] (90%) ETA: 0.1m Analyzing 0x4769f42ddc613d91092cdba624f3c7d4382c95fd (0x4769f42ddc613d91092cdba624f3c7d4382c95fd)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 1, open_cashPnl = -100.00 USDC
+
+[87/96] (91%) ETA: 0.1m Analyzing 0x4fd899f1001b62d6a8713d72878eae732f82af91 (0x4fd899f1001b62d6a8713d72878eae732f82af91)
+  trades = 23, days_active = 6
+  median_size= 9.86 USDC
+  behaviour  = sustained
+  open_pos   = 5, open_cashPnl = -34.08 USDC
+
+[88/96] (92%) ETA: 0.1m Analyzing 0x245927734a276792f8fd79ad11e24bd50d108d76 (0x245927734a276792f8fd79ad11e24bd50d108d76)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 1, open_cashPnl = 0.70 USDC
+
+[89/96] (93%) ETA: 0.0m Analyzing 0x6c172572b5de3706c4c4ec5021aa9496008ecf02 (0x6c172572b5de3706c4c4ec5021aa9496008ecf02)
+  trades = 106, days_active = 40
+  median_size= 10.00 USDC
+  behaviour  = sustained
+  open_pos   = 4, open_cashPnl = -40.30 USDC
+
+[90/96] (94%) ETA: 0.0m Analyzing 0x7d66a562ba915649566b9a2eeeaa0aa96c5e8c6e (0x7d66a562ba915649566b9a2eeeaa0aa96c5e8c6e)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[91/96] (95%) ETA: 0.0m Analyzing 0x611c866b903f2f633e60ad77cee7e91d99d3070d (0x611c866b903f2f633e60ad77cee7e91d99d3070d)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 2, open_cashPnl = -43,622.73 USDC
+
+[92/96] (96%) ETA: 0.0m Analyzing 0xce41369f5db6f155fb6d2ae31f6d57052904fa02 (0xce41369f5db6f155fb6d2ae31f6d57052904fa02)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[93/96] (97%) ETA: 0.0m Analyzing 0xc30ae41f6a6e19117a62a2aba990481d79161a0d (0xc30ae41f6a6e19117a62a2aba990481d79161a0d)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 1, open_cashPnl = 5.00 USDC
+
+[94/96] (98%) ETA: 0.0m Analyzing 0x9f1dfb35ec701c0fbb8338e8b753e1d17ea798cd (0x9f1dfb35ec701c0fbb8338e8b753e1d17ea798cd)
+  trades = 0, days_active = 0
+  median_size= 0.00 USDC
+  behaviour  = inactive
+  open_pos   = 0, open_cashPnl = 0.00 USDC
+
+[95/96] (99%) ETA: 0.0m Analyzing 0xc3bfa9e6b3a123e97dae1324c60d89d033e431b9 (0xc3bfa9e6b3a123e97dae1324c60d89d033e431b9)
+  trades = 11, days_active = 2
+  median_size= 100.00 USDC
+  behaviour  = sustained
+  open_pos   = 100, open_cashPnl = -155,800.45 USDC
+
+[96/96] (100%) ETA: 0.0m Analyzing 0x4f8fa3eb2b9c94453705f5644437b6b84db6d636 (0x4f8fa3eb2b9c94453705f5644437b6b84db6d636)
+  trades = 53, days_active = 18
+  median_size= 54.15 USDC
+  behaviour  = sustained
+  open_pos   = 7, open_cashPnl = -2,371.48 USDC
+
+[done] Processed 96/96 traders in 0.7 minutes
+Summary written to /home/jason/polymarket-copy-research/src/trader_summary.csv
+[step 1] refreshing trader summary via analyze_traders.py...
+
+[info] trader summary updated: /home/jason/polymarket-copy-research/src/trader_summary.csv
+[step 2] ranking sustained mid-size candidates...
+Found candidate traders (sustained + burst_hf, size-filtered): 32
+   ('0xa568aed7619fc553fa179665922f161c3549b810', '0xa568aed7619fc553fa179665922f161c3549b810', 34.0, 100.0, 'sustained')
+   ('0xb62df703f49ac19fc21203a04e0db0a28059715f', '0xb62df703f49ac19fc21203a04e0db0a28059715f', 8.0, 124.90305000000001, 'sustained')
+   ('0x851129f5ec6c956ff128473bbb294c52e7424a6b', '0x851129f5ec6c956ff128473bbb294c52e7424a6b', 44.0, 883.5999999999999, 'sustained')
+   ('0xf61ecafcdbec9fbea987fbd294e78501370b794c', '0xf61ecafcdbec9fbea987fbd294e78501370b794c', 10.0, 25.190894999999998, 'sustained')
+   ('0x4266cb75306eae6a1708928d7605ad4b9e7b0e08', '0x4266cb75306eae6a1708928d7605ad4b9e7b0e08', 40.0, 99.9999995, 'sustained')
+   ('0x6291edb6079eb78d52814340fdf748a2d279cc47', '0x6291edb6079eb78d52814340fdf748a2d279cc47', 84.0, 74.6252, 'sustained')
+   ('0x8564848285e54c65f6cc2e3930b49362fbd84b2e', '0x8564848285e54c65f6cc2e3930b49362fbd84b2e', 47.0, 86.35119999999999, 'sustained')
+   ('0x24b9b58ab054a12c27c9805caa87aea0dddcbcb1', '0x24b9b58ab054a12c27c9805caa87aea0dddcbcb1', 50.0, 63.5587, 'sustained')
+   ('0xfd07a6ddb8a7e01b7327a991727ba28d57a36bb7', '0xfd07a6ddb8a7e01b7327a991727ba28d57a36bb7', 49.0, 16.86126, 'sustained')
+   ('0x4e425c48960330a765088869e83cdd5600f81d26', '0x4e425c48960330a765088869e83cdd5600f81d26', 45.0, 19.8949, 'sustained')
+
+[info] Backtesting 32 candidates...
+[info] Using custom params: copy_pct=1.0% max_order=1000.0 max_market=100.0 max_total=500.0
+
+[1/32] (3%) ETA: 0.0m Backtesting 0xa568aed7619fc553fa179665922f161c3549b810 (0xa568aed7619fc553fa179665922f161c3549b810) template=CUSTOM median=100
+  [SKIP] max_dd_pct=92.91% > 30%, final_pnl=-858.31 < 0
+
+[2/32] (6%) ETA: 0.2m Backtesting 0xb62df703f49ac19fc21203a04e0db0a28059715f (0xb62df703f49ac19fc21203a04e0db0a28059715f) template=CUSTOM median=125
+
+[3/32] (9%) ETA: 0.2m Backtesting 0x851129f5ec6c956ff128473bbb294c52e7424a6b (0x851129f5ec6c956ff128473bbb294c52e7424a6b) template=CUSTOM median=884
+  [SKIP] final_pnl=-3.27 < 0
+
+[4/32] (12%) ETA: 0.2m Backtesting 0xf61ecafcdbec9fbea987fbd294e78501370b794c (0xf61ecafcdbec9fbea987fbd294e78501370b794c) template=CUSTOM median=25
+  [SKIP] final_pnl=-6.06 < 0
+
+[5/32] (16%) ETA: 0.1m Backtesting 0x4266cb75306eae6a1708928d7605ad4b9e7b0e08 (0x4266cb75306eae6a1708928d7605ad4b9e7b0e08) template=CUSTOM median=100
+  [SKIP] final_pnl=-59.76 < 0
+
+[6/32] (19%) ETA: 0.1m Backtesting 0x6291edb6079eb78d52814340fdf748a2d279cc47 (0x6291edb6079eb78d52814340fdf748a2d279cc47) template=CUSTOM median=75
+
+[7/32] (22%) ETA: 0.2m Backtesting 0x8564848285e54c65f6cc2e3930b49362fbd84b2e (0x8564848285e54c65f6cc2e3930b49362fbd84b2e) template=CUSTOM median=86
+
+[8/32] (25%) ETA: 0.2m Backtesting 0x24b9b58ab054a12c27c9805caa87aea0dddcbcb1 (0x24b9b58ab054a12c27c9805caa87aea0dddcbcb1) template=CUSTOM median=64
+
+[9/32] (28%) ETA: 0.2m Backtesting 0xfd07a6ddb8a7e01b7327a991727ba28d57a36bb7 (0xfd07a6ddb8a7e01b7327a991727ba28d57a36bb7) template=CUSTOM median=17
+  [SKIP] final_pnl=-137.42 < 0
+
+[10/32] (31%) ETA: 0.2m Backtesting 0x4e425c48960330a765088869e83cdd5600f81d26 (0x4e425c48960330a765088869e83cdd5600f81d26) template=CUSTOM median=20
+  [SKIP] final_pnl=-7.07 < 0
+
+[11/32] (34%) ETA: 0.1m Backtesting 0xf4e92e9d6549eb51cc1eaa792f3f5614a1eea5af (0xf4e92e9d6549eb51cc1eaa792f3f5614a1eea5af) template=CUSTOM median=872
+
+[12/32] (38%) ETA: 0.2m Backtesting 0xac0db77fa0f064601f5bcac4c0f1540481efb006 (0xac0db77fa0f064601f5bcac4c0f1540481efb006) template=CUSTOM median=128
+  [SKIP] final_pnl=-12.15 < 0
+
+[13/32] (41%) ETA: 0.1m Backtesting 0xb3262eb6a3f13da3ade89a00bd9042d607b47075 (0xb3262eb6a3f13da3ade89a00bd9042d607b47075) template=CUSTOM median=25
+  [SKIP] final_pnl=-9.12 < 0
+
+[14/32] (44%) ETA: 0.1m Backtesting 0xa1d73a7bb263ca09b268e218a9257d3425f5a70c (0xa1d73a7bb263ca09b268e218a9257d3425f5a70c) template=CUSTOM median=200
+
+[15/32] (47%) ETA: 0.1m Backtesting 0x37c5dc901223e421bbd21132176a7932983ab081 (0x37c5dc901223e421bbd21132176a7932983ab081) template=CUSTOM median=46
+  [SKIP] final_pnl=-1.12 < 0
+
+[16/32] (50%) ETA: 0.1m Backtesting 0x585ca67f76069ccaabeff9f71675792bbcbef0a7 (0x585ca67f76069ccaabeff9f71675792bbcbef0a7) template=CUSTOM median=116
+
+[17/32] (53%) ETA: 0.1m Backtesting 0x97f28fb73c0d4b3b04d2a9fcae7cf82aa728d84f (0x97f28fb73c0d4b3b04d2a9fcae7cf82aa728d84f) template=CUSTOM median=121
+
+[18/32] (56%) ETA: 0.1m Backtesting 0x2ff1797eebc8aa658ca38c0ae55246c1cea072eb (0x2ff1797eebc8aa658ca38c0ae55246c1cea072eb) template=CUSTOM median=300
+  [SKIP] final_pnl=-35.55 < 0
+
+[19/32] (59%) ETA: 0.1m Backtesting 0x8c9f72cd8117a60708c01e05641e448a945fbc1e (0x8c9f72cd8117a60708c01e05641e448a945fbc1e) template=CUSTOM median=22
+  [SKIP] final_pnl=-11.84 < 0
+
+[20/32] (62%) ETA: 0.1m Backtesting 0xeae6d4bbdf794f2b1097b6e07ee3855d02248b8c (0xeae6d4bbdf794f2b1097b6e07ee3855d02248b8c) template=CUSTOM median=82
+  [SKIP] final_pnl=-84.78 < 0
+
+[21/32] (66%) ETA: 0.1m Backtesting 0xec0bc5b9d6f9cf4e88706d1e3efe333c6ee669e6 (0xec0bc5b9d6f9cf4e88706d1e3efe333c6ee669e6) template=CUSTOM median=114
+  [SKIP] final_pnl=-219.01 < 0
+
+[22/32] (69%) ETA: 0.1m Backtesting 0x596e1927352ea5f8c22e391d15eb6e3bad6c7b82 (0x596e1927352ea5f8c22e391d15eb6e3bad6c7b82) template=CUSTOM median=118
+  [SKIP] copied_trades=9 < 10
+
+[23/32] (72%) ETA: 0.1m Backtesting 0x45720deb102f700682bfcb19b5872b5022ad83ff (0x45720deb102f700682bfcb19b5872b5022ad83ff) template=CUSTOM median=1000
+
+[24/32] (75%) ETA: 0.1m Backtesting 0x55dd1a051d3383636574e415c3f69fd2a76cee68 (0x55dd1a051d3383636574e415c3f69fd2a76cee68) template=CUSTOM median=104
+  [SKIP] final_pnl=-14.17 < 0
+
+[25/32] (78%) ETA: 0.1m Backtesting 0xcf572ae7f39aca5557195242580a88b2bea077c7 (0xcf572ae7f39aca5557195242580a88b2bea077c7) template=CUSTOM median=25
+  [SKIP] max_dd_pct=60.48% > 30%, final_pnl=-127.50 < 0
+
+[26/32] (81%) ETA: 0.1m Backtesting 0x0b0cf4ae7083312ac5def085bd5f65833da2935d (0x0b0cf4ae7083312ac5def085bd5f65833da2935d) template=CUSTOM median=16
+  [SKIP] final_pnl=-3.56 < 0
+
+[27/32] (84%) ETA: 0.0m Backtesting 0x9665f576b112c390471052323f2847633767e721 (0x9665f576b112c390471052323f2847633767e721) template=CUSTOM median=64
+
+[28/32] (88%) ETA: 0.0m Backtesting 0x557e7b25f023c972ad509024ed189b61d19c3c74 (0x557e7b25f023c972ad509024ed189b61d19c3c74) template=CUSTOM median=276
+
+[29/32] (91%) ETA: 0.0m Backtesting 0xf9009e251a87b8b96fb184591da93546af96cd0c (0xf9009e251a87b8b96fb184591da93546af96cd0c) template=CUSTOM median=68
+  [SKIP] max_dd_pct=58.06% > 30%, final_pnl=-182.39 < 0
+
+[30/32] (94%) ETA: 0.0m Backtesting 0x471b9d2e47c2c578ff7dafe00b596876c00db18f (0x471b9d2e47c2c578ff7dafe00b596876c00db18f) template=CUSTOM median=99
+
+[31/32] (97%) ETA: 0.0m Backtesting 0x83e1c7108fdcb48f5b3cb0b7b714ba714c4b099b (0x83e1c7108fdcb48f5b3cb0b7b714ba714c4b099b) template=CUSTOM median=50
+
+[32/32] (100%) ETA: 0.0m Backtesting 0x4f8fa3eb2b9c94453705f5644437b6b84db6d636 (0x4f8fa3eb2b9c94453705f5644437b6b84db6d636) template=CUSTOM median=54
+  [SKIP] final_pnl=-2.77 < 0
+
+[done] Backtested 13/32 candidates in 0.3 minutes (skipped: 19)
+
+Top ranked signal candidates (by score): skipped=19
+{'label': '0x557e7b25f023c972ad509024ed189b61d19c3c74', 'user': '0x557e7b25f023c972ad509024ed189b61d19c3c74', 'days_active': 15.0, 'median_size': 276.25, 'behaviour': 'sustained', 'template': 'CUSTOM', 'copy_pct': 1.0, 'max_order': 1000.0, 'max_market': 100.0, 'max_total': 500.0, 'final_pnl': 47.54199356979757, 'realized_pnl': 18.141188694735533, 'max_drawdown': 2.0895752284702667, 'max_dd_pct': 0.0020895752284702668, 'score': 15.38787375419789, 'score_realized': 5.871742020574696}
+{'label': '0x83e1c7108fdcb48f5b3cb0b7b714ba714c4b099b', 'user': '0x83e1c7108fdcb48f5b3cb0b7b714ba714c4b099b', 'days_active': 47.0, 'median_size': 49.999999, 'behaviour': 'sustained', 'template': 'CUSTOM', 'copy_pct': 1.0, 'max_order': 1000.0, 'max_market': 100.0, 'max_total': 500.0, 'final_pnl': 63.6568603031983, 'realized_pnl': 55.067098730551216, 'max_drawdown': 5.826214171038032, 'max_dd_pct': 0.005826214171038032, 'score': 9.32535351341288, 'score_realized': 8.06700425020175}
+{'label': '0x24b9b58ab054a12c27c9805caa87aea0dddcbcb1', 'user': '0x24b9b58ab054a12c27c9805caa87aea0dddcbcb1', 'days_active': 50.0, 'median_size': 63.5587, 'behaviour': 'sustained', 'template': 'CUSTOM', 'copy_pct': 1.0, 'max_order': 1000.0, 'max_market': 100.0, 'max_total': 500.0, 'final_pnl': 54.178538743857416, 'realized_pnl': 69.97897679584597, 'max_drawdown': 7.447956087343073, 'max_dd_pct': 0.007447956087343072, 'score': 6.4132126379100125, 'score_realized': 8.283539364117923}
+{'label': '0x45720deb102f700682bfcb19b5872b5022ad83ff', 'user': '0x45720deb102f700682bfcb19b5872b5022ad83ff', 'days_active': 30.0, 'median_size': 999.9999990000001, 'behaviour': 'sustained', 'template': 'CUSTOM', 'copy_pct': 1.0, 'max_order': 1000.0, 'max_market': 100.0, 'max_total': 500.0, 'final_pnl': 344.470869258294, 'realized_pnl': 36.047446561760125, 'max_drawdown': 57.61341522874693, 'max_dd_pct': 0.05761341522874693, 'score': 5.8769970648178225, 'score_realized': 0.6150033472896946}
+{'label': '0x9665f576b112c390471052323f2847633767e721', 'user': '0x9665f576b112c390471052323f2847633767e721', 'days_active': 19.0, 'median_size': 64.0, 'behaviour': 'sustained', 'template': 'CUSTOM', 'copy_pct': 1.0, 'max_order': 1000.0, 'max_market': 100.0, 'max_total': 500.0, 'final_pnl': 150.9804410000013, 'realized_pnl': 0.7170468021847224, 'max_drawdown': 53.53457700000024, 'max_dd_pct': 0.05353457700000024, 'score': 2.7685268559064946, 'score_realized': 0.013148480131875218}
+{'label': '0xa1d73a7bb263ca09b268e218a9257d3425f5a70c', 'user': '0xa1d73a7bb263ca09b268e218a9257d3425f5a70c', 'days_active': 68.0, 'median_size': 199.999999, 'behaviour': 'sustained', 'template': 'CUSTOM', 'copy_pct': 1.0, 'max_order': 1000.0, 'max_market': 100.0, 'max_total': 500.0, 'final_pnl': 137.30479186764228, 'realized_pnl': 149.67538273740513, 'max_drawdown': 48.6801995731098, 'max_dd_pct': 0.0486801995731098, 'score': 2.7637729527552195, 'score_realized': 3.0127774047513953}
+{'label': '0x6291edb6079eb78d52814340fdf748a2d279cc47', 'user': '0x6291edb6079eb78d52814340fdf748a2d279cc47', 'days_active': 84.0, 'median_size': 74.6252, 'behaviour': 'sustained', 'template': 'CUSTOM', 'copy_pct': 1.0, 'max_order': 1000.0, 'max_market': 100.0, 'max_total': 500.0, 'final_pnl': 306.97472231690267, 'realized_pnl': 40.50815416365191, 'max_drawdown': 110.10240550582898, 'max_dd_pct': 0.11010240550582898, 'score': 2.762988982275431, 'score_realized': 0.3646019541991523}
+{'label': '0x585ca67f76069ccaabeff9f71675792bbcbef0a7', 'user': '0x585ca67f76069ccaabeff9f71675792bbcbef0a7', 'days_active': 47.0, 'median_size': 116.5, 'behaviour': 'sustained', 'template': 'CUSTOM', 'copy_pct': 1.0, 'max_order': 1000.0, 'max_market': 100.0, 'max_total': 500.0, 'final_pnl': 39.28180973643953, 'realized_pnl': -2.6994151563175603, 'max_drawdown': 14.39987999999994, 'max_dd_pct': 0.01439987999999994, 'score': 2.5507867422629062, 'score_realized': -0.1752880643432008}
+{'label': '0x8564848285e54c65f6cc2e3930b49362fbd84b2e', 'user': '0x8564848285e54c65f6cc2e3930b49362fbd84b2e', 'days_active': 47.0, 'median_size': 86.35119999999999, 'behaviour': 'sustained', 'template': 'CUSTOM', 'copy_pct': 1.0, 'max_order': 1000.0, 'max_market': 100.0, 'max_total': 500.0, 'final_pnl': 256.7274783913149, 'realized_pnl': -11.73355876930416, 'max_drawdown': 121.22242680143688, 'max_dd_pct': 0.12122242680143688, 'score': 2.1004940346045946, 'score_realized': -0.09600168378563252}
+{'label': '0xf4e92e9d6549eb51cc1eaa792f3f5614a1eea5af', 'user': '0xf4e92e9d6549eb51cc1eaa792f3f5614a1eea5af', 'days_active': 73.0, 'median_size': 872.039705, 'behaviour': 'sustained', 'template': 'CUSTOM', 'copy_pct': 1.0, 'max_order': 1000.0, 'max_market': 100.0, 'max_total': 500.0, 'final_pnl': 194.74071698435728, 'realized_pnl': 0.0, 'max_drawdown': 130.72281700000008, 'max_dd_pct': 0.13072281700000007, 'score': 1.4784129387724616, 'score_realized': 0.0}
+
+Saved ranked candidates to /home/jason/polymarket-copy-research/src/sustained_candidates_ranked.csv and /home/jason/polymarket-copy-research/src/signals_ranked.csv
+
+============================================================
+INTERPRETATION OF RESULTS
+============================================================
+
+[summary]
+  Total backtested: 13
+  Profitable: 13 (100%)
+  Low drawdown (<30%): 13 (100%)
+  Average PnL: 131.26 USDC
+  Average Max DD: 6.1%
+
+[top candidate]
+  Label: 0x557e7b25f023c972ad509024ed189b61d19c3c74
+  Score: 15.3879
+  Final PnL: 47.54 USDC
+  Max Drawdown: 2.09 USDC (0.2%)
+  Template: CUSTOM (copy_pct=1.0%)
+
+[recommendations]
+  ✓ Top candidate shows positive expected returns
+  ✓ Recommended for copy-trading: 0x557e7b25f023c972ad509024ed189b61d19c3c74
+
+============================================================

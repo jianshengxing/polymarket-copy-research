@@ -1,0 +1,12 @@
+{
+  "$schema": "https://raw.githubusercontent.com/code-yeongyu/oh-my-opencode/master/assets/oh-my-opencode.schema.json",
+  "model": "opencode/glm-5-free",
+  "agents": {
+    "sisyphus": { "model": "opencode/glm-5-free" },
+    "librarian": { "model": "opencode/glm-5-free" },
+    "explore": { "model": "opencode/glm-5-free" },
+    "oracle": { "model": "opencode/glm-5-free" },
+    "metis": { "model": "opencode/glm-5-free" },
+    "momus": { "model": "opencode/glm-5-free" }
+  }
+}

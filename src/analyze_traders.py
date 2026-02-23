@@ -6,13 +6,17 @@ Usage:
   cd /home/jason/polymarket-copy-research
   python analyze_traders.py
 """
+
+import argparse
 import json
-import math
+import time
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
+
+from src.config import DEFAULT_DAYS
 
 DATA_API = "https://data-api.polymarket.com"
 
@@ -31,14 +35,16 @@ def classify_behaviour(trade_count: int, days_active: int, median_size: float) -
     return "sustained"
 
 
-def summarize_positions(user: str) -> dict:
+def summarize_positions(user: str) -> dict[str, int | float]:
     """Summarize current open positions for a user via /positions.
 
     Errors are treated as zero exposure to avoid breaking the pipeline.
     """
     url = f"{DATA_API}/positions?user={user}"
     try:
-        resp = requests.get(url, timeout=10, headers={"User-Agent": "copy-research-bot"})
+        resp = requests.get(
+            url, timeout=10, headers={"User-Agent": "copy-research-bot"}
+        )
         resp.raise_for_status()
         data = resp.json()
     except Exception:
@@ -79,10 +85,12 @@ def summarize_positions(user: str) -> dict:
 class Trade:
     timestamp: int
     usdc_size: float  # notional in USDC (size * price)
-    side: str         # 'BUY' or 'SELL'
+    side: str  # 'BUY' or 'SELL'
 
 
-def fetch_trades(user: str, days: int = 90, max_trades: int = 3000) -> list[Trade]:
+def fetch_trades(
+    user: str, days: int = DEFAULT_DAYS, max_trades: int = 3000
+) -> list[Trade]:
     """Fetch recent trades for a user via data-api /trades endpoint.
 
     NOTE: `user` must be the Polymarket proxy wallet address (0x...), not a
@@ -98,7 +106,9 @@ def fetch_trades(user: str, days: int = 90, max_trades: int = 3000) -> list[Trad
 
     while offset <= max_offset and len(trades) < max_trades:
         url = f"{DATA_API}/trades?user={user}&limit={limit}&offset={offset}"
-        resp = requests.get(url, timeout=10, headers={"User-Agent": "copy-research-bot"})
+        resp = requests.get(
+            url, timeout=10, headers={"User-Agent": "copy-research-bot"}
+        )
         resp.raise_for_status()
         batch = resp.json()
         if not isinstance(batch, list) or not batch:
@@ -125,7 +135,7 @@ def fetch_trades(user: str, days: int = 90, max_trades: int = 3000) -> list[Trad
     return trades
 
 
-def summarize_trades(trades: list[Trade]):
+def summarize_trades(trades: list[Trade]) -> dict[str, int | float]:
     if not trades:
         return {
             "trade_count": 0,
@@ -157,63 +167,71 @@ def summarize_trades(trades: list[Trade]):
         "median_usdc_size": median_size,
     }
 
-    # median usdc size
-    sizes = sorted(t.usdc_size for t in trades if t.usdc_size > 0)
-    if sizes:
-        mid = len(sizes) // 2
-        if len(sizes) % 2:
-            median_size = sizes[mid]
-        else:
-            median_size = 0.5 * (sizes[mid - 1] + sizes[mid])
-    else:
-        median_size = 0.0
 
-    return {
-        "trade_count": len(trades),
-        "days_active": len(daily),
-        "pnl_sum": pnl_sum,
-        "pnl_daily": days_sorted,
-        "max_drawdown": max_dd,
-        "median_usdc_size": median_size,
-    }
+def main() -> None:
+    ap = argparse.ArgumentParser(
+        description="Analyze Polymarket traders from a JSON source"
+    )
+    ap.add_argument(
+        "--days", type=int, default=DEFAULT_DAYS, help="lookback window in days"
+    )
+    ap.add_argument(
+        "--source", default="traders.json", help="input traders JSON filename or path"
+    )
+    ap.add_argument(
+        "--out", default="trader_summary.csv", help="output CSV filename or path"
+    )
+    args = ap.parse_args()
 
-
-def main():
     root = Path(__file__).parent
-    traders = json.loads((root / "traders.json").read_text())
+    source = Path(args.source)
+    if not source.is_absolute():
+        source = root / source
+    traders = json.loads(source.read_text())
+
+    total = len(traders)
+    print(f"\n[info] Processing {total} traders...")
+    start_time = time.time()
 
     rows = []
-    for t in traders:
+    for i, t in enumerate(traders, 1):
         label = t["label"]
         user = t["address"]
-        print(f"\n=== Analyzing {label} ({user}) ===")
+        elapsed = time.time() - start_time
+        rate = i / elapsed if elapsed > 0 else 0
+        eta = (total - i) / rate if rate > 0 else 0
+        progress = f"[{i}/{total}] ({i / total * 100:.0f}%) ETA: {eta / 60:.1f}m"
+        print(f"\n{progress} Analyzing {label} ({user})")
         try:
-            trades = fetch_trades(user)
+            trades = fetch_trades(user, days=args.days)
         except Exception as e:  # noqa: BLE001
             print(f"  ! fetch error: {e}")
             continue
 
         summary = summarize_trades(trades)
-        tc = summary["trade_count"]
-        da = summary["days_active"]
-        med = summary["median_usdc_size"]
+        tc = int(summary["trade_count"])
+        da = int(summary["days_active"])
+        med = float(summary["median_usdc_size"])
 
         behaviour = classify_behaviour(tc, da, med)
         pos = summarize_positions(user)
 
-        print(f"  trades_90d = {tc}, days_active = {da}")
+        print(f"  trades = {tc}, days_active = {da}")
         print(f"  median_size= {med:,.2f} USDC")
         print(f"  behaviour  = {behaviour}")
-        print(f"  open_pos   = {pos['open_positions_count']}, open_cashPnl = {pos['open_cashPnl_sum']:,.2f} USDC")
+        print(
+            f"  open_pos   = {pos['open_positions_count']}, open_cashPnl = {pos['open_cashPnl_sum']:,.2f} USDC"
+        )
 
         row = {
             "label": label,
             "user": user,
             "behaviour_type": behaviour,
-            "trades_90d": tc,
-            "days_active_90d": da,
-            "pnl_90d": 0.0,            # placeholder, equity handled separately
-            "max_dd_90d": 0.0,         # placeholder
+            "trades": tc,
+            "days_active": da,
+            "window_days": args.days,
+            "pnl_90d": 0.0,  # placeholder, equity handled separately
+            "max_dd_90d": 0.0,  # placeholder
             "median_usdc_size": med,
         }
         row.update(pos)
@@ -223,12 +241,19 @@ def main():
     if rows:
         import csv
 
-        out = root / "trader_summary_90d.csv"
+        out = Path(args.out)
+        if not out.is_absolute():
+            out = root / out
         with out.open("w", newline="") as f:
             w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
             w.writeheader()
             w.writerows(rows)
-        print(f"\nSummary written to {out}")
+
+        elapsed = time.time() - start_time
+        print(
+            f"\n[done] Processed {len(rows)}/{total} traders in {elapsed / 60:.1f} minutes"
+        )
+        print(f"Summary written to {out}")
 
 
 if __name__ == "__main__":
