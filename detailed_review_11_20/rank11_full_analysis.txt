@@ -1,0 +1,175 @@
+🔍 Rank 11 交易者深度分析
+地址: 0x33a78dd70181ad5c804ec80e46d0935cca74960d
+================================================================================
+总交易笔数: 1238
+
+📊 1. 市场分布（按赛事类型）
+--------------------------------------------------------------------------------
+  英格兰超级联赛              :  146 次 (11.8%)
+  阿根廷联赛                :   92 次 (7.4%)
+  葡萄牙超级联赛              :   73 次 (5.9%)
+  西班牙甲级联赛              :   72 次 (5.8%)
+  巴西甲级联赛               :   69 次 (5.6%)
+  墨西哥联赛                :   63 次 (5.1%)
+  沙特联赛                 :   59 次 (4.8%)
+  UCL                  :   55 次 (4.4%)
+  意大利甲级联赛              :   51 次 (4.1%)
+  德国甲级联赛               :   47 次 (3.8%)
+  法国甲级联赛               :   38 次 (3.1%)
+  UEF                  :   38 次 (3.1%)
+  荷兰甲级联赛               :   34 次 (2.7%)
+  欧洲联赛                 :   33 次 (2.7%)
+  英格兰冠军联赛              :   30 次 (2.4%)
+
+🎯 2. 交易风格特征
+--------------------------------------------------------------------------------
+订单大小统计:
+  最小: 0.99
+  最大: 49999.94
+  平均: 1126.89
+  中位数: 401.51
+
+订单大小分段:
+  <50        :   95 笔 (7.7%)
+  50-100     :   47 笔 (3.8%)
+  100-250    :  230 笔 (18.6%)
+  250-500    :  347 笔 (28.0%)
+  500-1000   :  221 笔 (17.9%)
+  >1000      :  298 笔 (24.1%)
+
+交易方向:
+  BUY    :  782 笔 (63.2%)
+  SELL   :  456 笔 (36.8%)
+
+价格分布:
+  平均: 0.5514
+  中位数: 0.4500
+
+⏰ 3. 时间分布
+--------------------------------------------------------------------------------
+交易活跃时段（ UTC ）:
+  00:00 █   41 (3.3%)
+  01:00 ██   67 (5.4%)
+  02:00 ██   60 (4.8%)
+  03:00 ██   53 (4.3%)
+  04:00 █   35 (2.8%)
+  05:00    14 (1.1%)
+  06:00    17 (1.4%)
+  07:00     3 (0.2%)
+  08:00     1 (0.1%)
+  09:00     1 (0.1%)
+  10:00     2 (0.2%)
+  11:00     4 (0.3%)
+  12:00     1 (0.1%)
+  13:00     9 (0.7%)
+  14:00 █   36 (2.9%)
+  15:00 ██   70 (5.7%)
+  16:00 ██   70 (5.7%)
+  17:00 ██   65 (5.3%)
+  18:00 ███   79 (6.4%)
+  19:00 ████  104 (8.4%)
+  20:00 █████  146 (11.8%)
+  21:00 ████  117 (9.5%)
+  22:00 ██████  159 (12.8%)
+  23:00 ███   84 (6.8%)
+
+交易覆盖天数: 103 天
+最早: 2025-09-29
+最晚: 2026-02-23
+
+💰 4. 资金管理特征
+--------------------------------------------------------------------------------
+Top 10 市场（按交易量）:
+   1. Will Heart of Midlothian FC win on  | 买卖: 569/50000 | 总量: 50569 | 净: 49431 | 周转: 1.0x
+   2. FC Porto vs. Sporting CP: O/U 1.5   | 买卖: 438/41101 | 总量: 41538 | 净: 40663 | 周转: 1.0x
+   3. CA Vélez Sarsfield vs. CA Boca Juni | 买卖: 98/31453 | 总量: 31551 | 净: 31355 | 周转: 1.0x
+   4. Chelsea FC vs. Leeds United FC: O/U | 买卖: 0/29163 | 总量: 29163 | 净: 29163 | 周转: 1.0x
+   5. Moreirense FC vs. Gil Vicente FC: O | 买卖: 1308/27188 | 总量: 28496 | 净: 25880 | 周转: 1.1x
+   6. Will Tottenham Hotspur FC win on 20 | 买卖: 16670/11533 | 总量: 28203 | 净: 5137 | 周转: 5.5x
+   7. Atalanta BC vs. Juventus FC: O/U 2. | 买卖: 1032/20221 | 总量: 21253 | 净: 19189 | 周转: 1.1x
+   8. Tottenham Hotspur FC vs. Newcastle  | 买卖: 3168/17500 | 总量: 20668 | 净: 14332 | 周转: 1.4x
+   9. RC Celta de Vigo vs. CA Osasuna: O/ | 买卖: 8017/10000 | 总量: 18017 | 净: 1983 | 周转: 9.1x
+  10. Will Pumas de la UNAM win on 2026-0 | 买卖: 2369/15354 | 总量: 17723 | 净: 12985 | 周转: 1.4x
+
+⚠️  高周转市场（turnover>10x）: 0 个
+
+🧠 5. 策略特征推断
+--------------------------------------------------------------------------------
+基于数据模式，该交易者可能采用:
+  ✓ 方向性押注（BUY 占主导，不频繁反向）
+  ✓ 大额订单为主（平均 $1127）
+  ✓ 专注特定联赛（英格兰超级联赛 占 11.8%）
+  ✓ 短期交易（推测 1-3 天持仓）
+  ✓ 不进行对冲（各市场净头寸明确）
+  ✓ 不刷单（无高频交替、无小额堆积）
+
+🔍 6. 为何 0 异常（验证）
+--------------------------------------------------------------------------------
+买卖交替频繁: 0 个市场
+净头寸极低: 0 个市场
+小额交易过多: 0 个市场
+
+✅ 所有指标均低于异常阈值，故检测结果为 0 异常
+
+⚠️ 7. 风险指标
+--------------------------------------------------------------------------------
+最大单一市场占比: 3.6% (Will Heart of Midlothian FC wi)
+日均交易笔数: 12.0
+单日最大交易量: $168,945
+
+📁 详细统计已保存: rank11_detailed_stats.json
+
+📋 8. 全部市场清单（前50）
+--------------------------------------------------------------------------------
+  1. Will Heart of Midlothian FC win on 2026-02-10?     交易  2笔 总量$    50,569
+  2. FC Porto vs. Sporting CP: O/U 1.5                  交易  2笔 总量$    41,538
+  3. CA Vélez Sarsfield vs. CA Boca Juniors: O/U 1.5    交易  2笔 总量$    31,551
+  4. Chelsea FC vs. Leeds United FC: O/U 3.5            交易  1笔 总量$    29,163
+  5. Moreirense FC vs. Gil Vicente FC: O/U 2.5          交易  2笔 总量$    28,496
+  6. Will Tottenham Hotspur FC win on 2026-02-10?       交易  2笔 总量$    28,203
+  7. Atalanta BC vs. Juventus FC: O/U 2.5               交易  2笔 总量$    21,253
+  8. Tottenham Hotspur FC vs. Newcastle United FC: O/U  交易  2笔 总量$    20,668
+  9. RC Celta de Vigo vs. CA Osasuna: O/U 2.5           交易  2笔 总量$    18,017
+ 10. Will Pumas de la UNAM win on 2026-02-13?           交易  2笔 总量$    17,723
+ 11. SC Braga vs. Rio Ave FC: O/U 2.5                   交易  3笔 总量$    17,074
+ 12. FC Barcelona vs. RCD Mallorca: O/U 3.5             交易  1笔 总量$    14,613
+ 13. Leeds United FC vs. Nottingham Forest FC: O/U 2.5  交易  2笔 总量$    14,485
+ 14. Juventus FC vs. SS Lazio: O/U 2.5                  交易  2笔 总量$    14,340
+ 15. Will Mirassol FC win on 2026-02-11?                交易  1笔 总量$    13,016
+ 16. Fortuna Sittard vs. Sparta Rotterdam: O/U 2.5      交易  1笔 总量$    12,500
+ 17. 1. FC Union Berlin vs. Eintracht Frankfurt: O/U 1. 交易  1笔 总量$    12,000
+ 18. Liverpool FC vs. Manchester City FC: O/U 2.5       交易  2笔 总量$    11,842
+ 19. FC Famalicão vs. AVS Futebol: O/U 3.5              交易  2笔 总量$    11,157
+ 20. Bayer 04 Leverkusen vs. FC St. Pauli 1910: O/U 2.5 交易  1笔 总量$    10,522
+ 21. FC Lorient vs. Paris FC: O/U 1.5                   交易  1笔 总量$    10,517
+ 22. Antalyaspor vs. Samsunspor: O/U 3.5                交易  1笔 总量$    10,337
+ 23. Real Sociedad de Fútbol vs. Elche CF: O/U 3.5      交易  3笔 总量$    10,327
+ 24. CA River Plate vs. CA Tigre: O/U 4.5               交易  2笔 总量$    10,066
+ 25. Leeds United FC vs. Nottingham Forest FC: O/U 3.5  交易  1笔 总量$    10,000
+ 26. Will the Government shutdown end November 8-11?    交易  1笔 总量$    10,000
+ 27. Hull City AFC vs. Chelsea FC: O/U 3.5              交易  1笔 总量$    10,000
+ 28. Arsenal FC vs. Sunderland AFC: O/U 2.5             交易  2笔 总量$     9,925
+ 29. Estoril Praia vs. CD Tondela: O/U 2.5              交易  2笔 总量$     9,820
+ 30. Will Chelsea FC win on 2026-01-31?                 交易  2笔 总量$     9,194
+ 31. Perth Glory FC vs. Newcastle United Jets FC: O/U 3 交易  2笔 总量$     9,054
+ 32. Valencia CF vs. Real Madrid CF: O/U 2.5            交易  1笔 总量$     8,666
+ 33. Go Ahead Eagles vs. SC Heerenveen: O/U 1.5         交易  2笔 总量$     8,365
+ 34. CA Lanús vs. CA Talleres: O/U 1.5                  交易  1笔 总量$     8,333
+ 35. FC Porto vs. Sporting CP: O/U 3.5                  交易  2笔 总量$     8,242
+ 36. CR Vasco da Gama vs. Associação Chapecoense de Fut 交易  1笔 总量$     8,043
+ 37. Will AS Roma win on 2026-02-02?                    交易  1笔 总量$     7,690
+ 38. FC Twente '65 vs. SC Heerenveen: O/U 4.5           交易  2笔 总量$     7,285
+ 39. Holstein Kiel vs. VfB Stuttgart: O/U 2.5           交易  1笔 总量$     7,200
+ 40. UC Sampdoria vs. Palermo FC: O/U 2.5               交易  2笔 总量$     7,177
+ 41. Auckland FC vs. Sydney FC: O/U 3.5                 交易  1笔 总量$     6,912
+ 42. Go Ahead Eagles vs. SC Heerenveen: O/U 2.5         交易  1笔 总量$     6,717
+ 43. Will SSC Napoli win on 2026-02-07?                 交易  2笔 总量$     6,660
+ 44. FC Rapid 1923 vs. FC Petrolul Ploieşti: O/U 1.5    交易  1笔 总量$     6,599
+ 45. West Ham United FC vs. Manchester United FC: Both  交易  2笔 总量$     6,539
+ 46. Águilas Doradas Rionegro vs. AD Cali: O/U 2.5      交易  3笔 总量$     6,469
+ 47. Club Necaxa vs. Atlético San Luis: O/U 3.5         交易  1笔 总量$     5,837
+ 48. Everton FC vs. AFC Bournemouth: O/U 2.5            交易  1笔 总量$     5,833
+ 49. Auckland FC vs. Sydney FC: O/U 2.5                 交易  1笔 总量$     5,140
+ 50. FC Arouca vs. Vitória SC: O/U 4.5                  交易  2笔 总量$     5,129
+
+✅ 分析完成！

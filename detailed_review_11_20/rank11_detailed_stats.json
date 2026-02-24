@@ -1,0 +1,17 @@
+{
+  "total_trades": 1238,
+  "unique_markets": 948,
+  "unique_leagues": 60,
+  "buy_ratio": 63.166397415185784,
+  "avg_size": 1126.8863094038772,
+  "median_size": 401.51,
+  "active_days": 103,
+  "top_league": "英格兰超级联赛",
+  "top_league_pct": 11.793214862681744,
+  "flip_markets": 0,
+  "low_net_markets": 0,
+  "tiny_markets": 0,
+  "concentration_pct": 3.624779916655975,
+  "avg_trades_per_day": 12.019417475728156,
+  "max_daily_volume": 168945.295459
+}

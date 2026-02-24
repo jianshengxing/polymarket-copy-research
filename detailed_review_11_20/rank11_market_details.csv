@@ -1,0 +1,949 @@
+market,total_trades,total_volume,buy_volume,sell_volume,buy_trades,sell_trades,net_position,turnover_ratio,avg_price,duration_hours
+Will Heart of Midlothian FC win on 2026-02-10?,2,50568.77,568.83,49999.94,1,1,49431.11,1.02,0.5995,3.72
+FC Porto vs. Sporting CP: O/U 1.5,2,41538.39,437.7,41100.69,1,1,40662.99,1.02,0.6092,0.64
+CA Vélez Sarsfield vs. CA Boca Juniors: O/U 1.5,2,31551.34,98.0,31453.34,1,1,31355.34,1.01,0.6395,0.85
+Chelsea FC vs. Leeds United FC: O/U 3.5,1,29162.65,0,29162.65,0,1,29162.65,1.0,0.999,0.0
+Moreirense FC vs. Gil Vicente FC: O/U 2.5,2,28496.31,1308.16,27188.15,1,1,25879.99,1.1,0.6906,2.68
+Will Tottenham Hotspur FC win on 2026-02-10?,2,28202.62,16670.0,11532.62,1,1,5137.38,5.49,0.2254,0.01
+Atalanta BC vs. Juventus FC: O/U 2.5,2,21253.25,1032.0,20221.25,1,1,19189.25,1.11,0.7245,1.75
+Tottenham Hotspur FC vs. Newcastle United FC: O/U 2.5,2,20667.96,3167.97,17499.99,1,1,14332.02,1.44,0.6494,1.27
+RC Celta de Vigo vs. CA Osasuna: O/U 2.5,2,18016.69,8016.69,10000.0,1,1,1983.31,9.08,0.7396,0.93
+Will Pumas de la UNAM win on 2026-02-13?,2,17722.65,2368.69,15353.96,1,1,12985.27,1.36,0.5645,1.12
+SC Braga vs. Rio Ave FC: O/U 2.5,3,17073.58,3582.49,13491.09,1,2,9908.6,1.72,0.8327,2.97
+FC Barcelona vs. RCD Mallorca: O/U 3.5,1,14612.67,14612.67,0,1,0,14612.67,1.0,0.2951,0.0
+Leeds United FC vs. Nottingham Forest FC: O/U 2.5,2,14485.07,2241.07,12244.0,1,1,10002.93,1.45,0.74,1.05
+Juventus FC vs. SS Lazio: O/U 2.5,2,14339.61,2339.61,12000.0,1,1,9660.39,1.48,0.6245,1.05
+Will Mirassol FC win on 2026-02-11?,1,13016.0,13016.0,0,1,0,13016.0,1.0,0.1608,0.0
+Fortuna Sittard vs. Sparta Rotterdam: O/U 2.5,1,12500.0,0,12500.0,0,1,12500.0,1.0,0.999,0.0
+1. FC Union Berlin vs. Eintracht Frankfurt: O/U 1.5,1,11999.97,0,11999.97,0,1,11999.97,1.0,0.999,0.0
+Liverpool FC vs. Manchester City FC: O/U 2.5,2,11842.04,4594.06,7247.98,1,1,2653.92,4.46,0.6595,1.21
+FC Famalicão vs. AVS Futebol: O/U 3.5,2,11157.21,550.95,10606.26,1,1,10055.31,1.11,0.6487,0.34
+Bayer 04 Leverkusen vs. FC St. Pauli 1910: O/U 2.5,1,10522.17,0,10522.17,0,1,10522.17,1.0,0.999,0.0
+FC Lorient vs. Paris FC: O/U 1.5,1,10516.99,0,10516.99,0,1,10516.99,1.0,0.999,0.0
+Antalyaspor vs. Samsunspor: O/U 3.5,1,10336.96,0,10336.96,0,1,10336.96,1.0,0.999,0.0
+Real Sociedad de Fútbol vs. Elche CF: O/U 3.5,3,10326.91,4976.91,5350.0,2,1,373.09,27.68,0.5984,2.51
+CA River Plate vs. CA Tigre: O/U 4.5,2,10065.99,66.0,9999.99,1,1,9933.99,1.01,0.643,2.09
+Leeds United FC vs. Nottingham Forest FC: O/U 3.5,1,10000.0,0,10000.0,0,1,10000.0,1.0,0.999,0.0
+Will the Government shutdown end November 8-11?,1,10000.0,10000.0,0,1,0,10000.0,1.0,0.001,0.0
+Hull City AFC vs. Chelsea FC: O/U 3.5,1,9999.94,0,9999.94,0,1,9999.94,1.0,0.999,0.0
+Arsenal FC vs. Sunderland AFC: O/U 2.5,2,9925.16,1307.69,8617.47,1,1,7309.78,1.36,0.6945,0.8
+Estoril Praia vs. CD Tondela: O/U 2.5,2,9820.0,1820.0,8000.0,1,1,6180.0,1.59,0.7461,1.21
+Will Chelsea FC win on 2026-01-31?,2,9194.06,2694.06,6500.0,1,1,3805.94,2.42,0.5495,3.47
+Perth Glory FC vs. Newcastle United Jets FC: O/U 3.5,2,9054.33,819.95,8234.38,1,1,7414.43,1.22,0.696,2.9
+Valencia CF vs. Real Madrid CF: O/U 2.5,1,8665.57,8665.57,0,1,0,8665.57,1.0,0.2307,0.0
+Go Ahead Eagles vs. SC Heerenveen: O/U 1.5,2,8364.88,427.06,7937.82,1,1,7510.76,1.11,0.749,0.36
+CA Lanús vs. CA Talleres: O/U 1.5,1,8332.68,0,8332.68,0,1,8332.68,1.0,0.9937,0.0
+FC Porto vs. Sporting CP: O/U 3.5,2,8242.22,8242.22,0,2,0,8242.22,1.0,0.2552,0.04
+CR Vasco da Gama vs. Associação Chapecoense de Futebol: O/U 1.5,1,8043.0,0,8043.0,0,1,8043.0,1.0,0.999,0.0
+Will AS Roma win on 2026-02-02?,1,7690.0,7690.0,0,1,0,7690.0,1.0,0.127,0.0
+FC Twente '65 vs. SC Heerenveen: O/U 4.5,2,7284.67,117.0,7167.67,1,1,7050.67,1.03,0.6971,2.32
+Holstein Kiel vs. VfB Stuttgart: O/U 2.5,1,7200.0,0,7200.0,0,1,7200.0,1.0,0.999,0.0
+UC Sampdoria vs. Palermo FC: O/U 2.5,2,7177.0,402.02,6774.98,1,1,6372.96,1.13,0.6795,1.46
+Auckland FC vs. Sydney FC: O/U 3.5,1,6911.65,6911.65,0,1,0,6911.65,1.0,0.3617,0.0
+Go Ahead Eagles vs. SC Heerenveen: O/U 2.5,1,6716.86,0,6716.86,0,1,6716.86,1.0,0.999,0.0
+Will SSC Napoli win on 2026-02-07?,2,6660.0,3330.0,3330.0,1,1,0.0,>100,0.6495,0.92
+FC Rapid 1923 vs. FC Petrolul Ploieşti: O/U 1.5,1,6599.0,0,6599.0,0,1,6599.0,1.0,0.9939,0.0
+West Ham United FC vs. Manchester United FC: Both Teams to Score,2,6539.0,30.0,6509.0,1,1,6479.0,1.01,0.6745,0.28
+Águilas Doradas Rionegro vs. AD Cali: O/U 2.5,3,6468.6,882.0,5586.6,1,2,4704.6,1.37,0.7077,3.02
+Club Necaxa vs. Atlético San Luis: O/U 3.5,1,5837.48,0,5837.48,0,1,5837.48,1.0,0.9856,0.0
+Everton FC vs. AFC Bournemouth: O/U 2.5,1,5833.0,0,5833.0,0,1,5833.0,1.0,0.999,0.0
+Auckland FC vs. Sydney FC: O/U 2.5,1,5140.14,5140.14,0,1,0,5140.14,1.0,0.5836,0.0
+FC Arouca vs. Vitória SC: O/U 4.5,2,5129.0,129.0,5000.0,1,1,4871.0,1.05,0.7495,0.49
+Will Club Atlético de Madrid win on 2026-02-08?,1,5000.0,5000.0,0,1,0,5000.0,1.0,0.1,0.0
+Sporting CP vs. CD Nacional: O/U 2.5,1,4982.86,0,4982.86,0,1,4982.86,1.0,0.999,0.0
+Brisbane Roar FC vs. Central Coast Mariners FC: O/U 2.5,1,4913.17,4913.17,0,1,0,4913.17,1.0,0.6106,0.0
+SC Internacional vs. SE Palmeiras: O/U 3.5,2,4872.41,872.42,3999.99,1,1,3127.57,1.56,0.6209,2.51
+Will Málaga CF win on 2026-02-08?,2,4505.24,939.24,3566.0,1,1,2626.76,1.72,0.5695,0.73
+Cagliari Calcio vs. Hellas Verona FC: O/U 3.5,2,4468.2,2234.1,2234.1,1,1,0.0,>100,0.6227,0.55
+FC Schalke 04 vs. SG Dynamo Dresden: O/U 2.5,1,4229.0,0,4229.0,0,1,4229.0,1.0,0.9974,0.0
+Associação Chapecoense de Futebol vs. Coritiba FBC: O/U 3.5,3,4151.9,655.74,3496.16,1,2,2840.42,1.46,0.7043,1.59
+Kahrabaa Ismailia FC vs. Zamalek SC: O/U 1.5,1,4000.0,0,4000.0,0,1,4000.0,1.0,0.999,0.0
+Will Dinamo 1948 win on 2026-02-04?,1,3999.99,0,3999.99,0,1,3999.99,1.0,0.999,0.0
+CA Newell's Old Boys vs. CSyD Defensa y Justicia: O/U 2.5,3,3966.79,1364.9,2601.89,2,1,1236.99,3.21,0.5348,1.57
+Holstein Kiel vs. VfB Stuttgart: O/U 1.5,1,3946.0,0,3946.0,0,1,3946.0,1.0,0.999,0.0
+Swansea City AFC vs. Sheffield Wednesday FC: O/U 2.5,2,3933.8,1966.9,1966.9,1,1,0.0,>100,0.7493,0.69
+Atlético San Luis vs. CD Guadalajara: O/U 3.5,2,3868.68,1934.34,1934.34,1,1,0.0,>100,0.6257,1.45
+Nottingham Forest FC vs. Wolverhampton Wanderers FC: O/U 2.5,2,3859.42,3859.42,0,2,0,3859.42,1.0,0.2968,0.14
+CF Pachuca vs. FC Juárez: O/U 2.5,2,3713.3,3713.3,0,2,0,3713.3,1.0,0.3932,0.51
+Will Real Oviedo win on 2026-01-31?,2,3694.0,1847.0,1847.0,1,1,0.0,>100,0.4859,0.13
+Hannover 96 vs. Holstein Kiel: O/U 3.5,2,3594.7,1226.85,2367.85,1,1,1141.0,3.15,0.6953,0.39
+Will SV Darmstadt 98 win on 2026-02-14?,2,3528.55,3528.55,0,2,0,3528.55,1.0,0.1193,0.01
+Will FC Nantes vs. Olympique Lyonnais end in a draw?,1,3500.0,3500.0,0,1,0,3500.0,1.0,0.1395,0.0
+Newcastle United FC vs. Brentford FC: O/U 3.5,2,3448.27,1724.14,1724.13,1,1,0.01,>100,0.6445,1.59
+Fortuna Sittard vs. Sparta Rotterdam: O/U 3.5,2,3420.0,90.0,3330.0,1,1,3240.0,1.06,0.6488,0.71
+Will FC Porto win on 2026-02-02?,1,3393.0,3393.0,0,1,0,3393.0,1.0,0.25,0.0
+CA Mineiro vs. SE Palmeiras: O/U 2.5,2,3372.0,0,3372.0,0,2,3372.0,1.0,0.999,0.29
+Al Qadisiyah Saudi Club vs. Al Hilal Saudi Club: O/U 3.5,1,3366.97,0,3366.97,0,1,3366.97,1.0,0.999,0.0
+Paris FC vs. Olympique de Marseille: O/U 2.5,2,3334.0,5.0,3329.0,1,1,3324.0,1.0,0.7227,1.25
+FC Lorient vs. FC Nantes: O/U 2.5,2,3313.84,1656.92,1656.92,1,1,0.0,>100,0.6463,0.65
+Paris FC vs. Olympique de Marseille: O/U 3.5,1,3266.94,0,3266.94,0,1,3266.94,1.0,0.9985,0.0
+Newcastle United FC vs. Brentford FC: O/U 2.5,1,3200.0,0,3200.0,0,1,3200.0,1.0,0.999,0.0
+CA Vélez Sarsfield vs. CA Boca Juniors: O/U 2.5,1,3170.99,0,3170.99,0,1,3170.99,1.0,0.999,0.0
+Will Estoril Praia win on 2026-02-07?,2,3125.61,3125.61,0,2,0,3125.61,1.0,0.315,0.99
+Will Club Puebla win on 2026-01-30?,2,3056.0,1528.0,1528.0,1,1,0.0,>100,0.12,0.02
+FC Schalke 04 vs. SG Dynamo Dresden: O/U 1.5,2,3016.0,516.5,2499.5,1,1,1983.0,1.52,0.6995,0.83
+FC Internazionale Milano vs. Torino FC: O/U 2.5,1,3003.2,0,3003.2,0,1,3003.2,1.0,0.99,0.0
+CF América vs. CF Monterrey: O/U 2.5,1,3000.0,3000.0,0,1,0,3000.0,1.0,0.4834,0.0
+CA Banfield vs. AA Estudiantes: O/U 2.5,1,3000.0,0,3000.0,0,1,3000.0,1.0,0.9925,0.0
+AA Estudiantes vs. CS Independiente Rivadavia: O/U 1.5,2,2930.62,2930.62,0,2,0,2930.62,1.0,0.2507,0.17
+Will Sporting CP win on 2025-11-08?,3,2912.02,1456.01,1456.01,2,1,0.0,>100,0.6854,1.25
+Valencia CF vs. Real Madrid CF: O/U 1.5,1,2877.0,0,2877.0,0,1,2877.0,1.0,0.999,0.0
+Arsenal FC vs. Manchester United FC: O/U 3.5,2,2858.91,1429.46,1429.45,1,1,0.01,>100,0.8493,1.92
+RCD Mallorca vs. Sevilla FC: O/U 3.5,1,2856.0,0,2856.0,0,1,2856.0,1.0,0.9969,0.0
+Botafogo FR vs. Cruzeiro EC: O/U 2.5,2,2783.14,1391.57,1391.57,1,1,0.0,>100,0.5714,1.01
+Deportivo Táchira FC vs. Club The Strongest: O/U 3.5,1,2777.78,2777.78,0,1,0,2777.78,1.0,0.18,0.0
+Al Okhdood SC vs. Al Hilal Saudi Club: O/U 3.5,2,2775.73,275.75,2499.98,1,1,2224.23,1.25,0.6979,1.36
+Mazatlán FC vs. CF Monterrey: O/U 2.5,2,2738.45,2316.0,422.45,1,1,1893.55,1.45,0.871,0.49
+SE Palmeiras vs. EC Vitória: O/U 4.5,2,2731.0,102.0,2629.0,1,1,2527.0,1.08,0.6245,0.85
+Will Sport Lisboa e Benfica win on 2026-02-01?,1,2700.0,2700.0,0,1,0,2700.0,1.0,0.1847,0.0
+Jaguares de Córdoba FC vs. CD La Equidad Seguros: O/U 4.5,1,2669.99,0,2669.99,0,1,2669.99,1.0,0.992,0.0
+West Ham United FC vs. Manchester United FC: O/U 3.5,1,2632.88,2632.88,0,1,0,2632.88,1.0,0.4022,0.0
+CA Belgrano vs. CA Tigre: O/U 1.5,1,2611.81,0,2611.81,0,1,2611.81,1.0,0.999,0.0
+Will Mirassol FC vs. CR Vasco da Gama end in a draw?,1,2594.1,2594.1,0,1,0,2594.1,1.0,0.1354,0.0
+Brisbane Roar FC vs. Central Coast Mariners FC: O/U 3.5,1,2591.35,2591.35,0,1,0,2591.35,1.0,0.3063,0.0
+Al Okhdood SC vs. Al Riyadh Saudi Club: O/U 3.5,2,2567.07,495.0,2072.07,1,1,1577.07,1.63,0.5895,0.82
+Chelsea vs. Wolves: O/U 2.5,4,2566.99,1283.5,1283.49,3,1,0.01,>100,0.6995,16.28
+Club Puebla vs. Pumas de la UNAM: O/U 3.5,1,2500.0,0,2500.0,0,1,2500.0,1.0,0.9988,0.0
+FC Argeș Pitești vs. FC Hermannstadt: O/U 2.5,1,2500.0,0,2500.0,0,1,2500.0,1.0,0.998,0.0
+Spread: CA Boca Juniors (-1.5),1,2500.0,2500.0,0,1,0,2500.0,1.0,0.2,0.0
+Club Puebla vs. Pumas de la UNAM: O/U 2.5,1,2499.99,0,2499.99,0,1,2499.99,1.0,0.999,0.0
+Samsunspor vs. Trabzonspor: O/U 2.5,1,2499.0,0,2499.0,0,1,2499.0,1.0,0.999,0.0
+1. FSV Mainz 05 vs. FC Augsburg: O/U 2.5,1,2498.09,2498.09,0,1,0,2498.09,1.0,0.4003,0.0
+Athletic Club vs. Levante UD: O/U 3.5,1,2496.0,0,2496.0,0,1,2496.0,1.0,0.99,0.0
+Will Celtic FC win on 2026-02-15?,2,2465.0,655.0,1810.0,1,1,1155.0,2.13,0.6095,0.26
+SV Werder Bremen vs. Borussia Mönchengladbach: O/U 1.5,1,2460.0,0,2460.0,0,1,2460.0,1.0,0.9912,0.0
+Fulham FC vs. Everton FC: O/U 2.5,2,2459.46,1229.73,1229.73,1,1,0.0,>100,0.7028,0.58
+Grêmio FBPA vs. Botafogo FR: O/U 4.5,1,2447.0,0,2447.0,0,1,2447.0,1.0,0.999,0.0
+Atlas FC vs. Pumas de la UNAM: O/U 2.5,2,2440.62,1220.31,1220.31,1,1,0.0,>100,0.6218,1.6
+São Paulo FC vs. CR Flamengo: O/U 2.5,1,2399.97,0,2399.97,0,1,2399.97,1.0,0.9904,0.0
+PEC Zwolle vs. Telstar 1963: O/U 2.5,2,2394.0,394.0,2000.0,1,1,1606.0,1.49,0.7486,1.42
+FC Famalicão vs. AVS Futebol: O/U 2.5,2,2380.14,1190.07,1190.07,1,1,0.0,>100,0.579,0.23
+Club Santos Laguna vs. FC Juárez: O/U 2.5,2,2338.5,500.0,1838.5,1,1,1338.5,1.75,0.6956,1.02
+Will Clube do Remo win on 2026-02-11?,2,2337.54,451.91,1885.63,1,1,1433.72,1.63,0.062,0.15
+Ceramica Cleopatra Club vs. Ghazl El Mahalla SC: O/U 2.5,1,2300.69,0,2300.69,0,1,2300.69,1.0,0.998,0.0
+Will Chelsea FC win on 2026-02-03?,1,2290.0,2290.0,0,1,0,2290.0,1.0,0.1789,0.0
+Gil Vicente FC vs. FC Famalicão: O/U 2.5,2,2279.22,347.61,1931.61,1,1,1584.0,1.44,0.6992,0.86
+CD Nacional vs. Casa Pia AC: O/U 2.5,1,2272.73,2272.73,0,1,0,2272.73,1.0,0.22,0.0
+1. FC Nürnberg vs. Karlsruher SC: O/U 3.5,2,2224.0,224.0,2000.0,1,1,1776.0,1.25,0.6222,0.92
+Stade de Reims vs. Le Mans FC: O/U 2.5,2,2222.0,222.0,2000.0,1,1,1778.0,1.25,0.6245,1.29
+CS Independiente Rivadavia vs. CA Sarmiento: O/U 2.5,1,2220.0,0,2220.0,0,1,2220.0,1.0,0.9963,0.0
+Spread: Brentford (-1.5),2,2200.0,1100.0,1100.0,1,1,0.0,>100,0.5405,0.51
+Will SC Freiburg win on 2025-11-09?,3,2133.52,1066.76,1066.76,2,1,0.0,>100,0.7021,3.7
+Clube do Remo vs. Mirassol FC: Both Teams to Score,2,2072.1,413.05,1659.05,1,1,1246.0,1.66,0.6495,0.46
+Manchester United FC vs. Manchester City FC: O/U 1.5,1,2070.0,0,2070.0,0,1,2070.0,1.0,0.999,0.0
+Liverpool FC vs. Newcastle United FC: O/U 3.5,1,2061.23,0,2061.23,0,1,2061.23,1.0,0.999,0.0
+FC Internazionale Milano vs. Arsenal FC: O/U 3.5,2,2046.53,1023.27,1023.26,1,1,0.01,>100,0.7445,0.46
+Kayserispor vs. Kocaelispor: Both Teams to Score,2,2030.0,30.0,2000.0,1,1,1970.0,1.03,0.6245,2.57
+FC Bayern München vs. Sporting CP: O/U 2.5,2,2020.0,1010.0,1010.0,1,1,0.0,>100,0.845,4.43
+1. FC Union Berlin vs. BV Borussia 09 Dortmund: O/U 2.5,2,2004.96,1002.48,1002.48,1,1,0.0,>100,0.7489,1.15
+Will Real Betis Balompié win on 2026-01-25?,1,2000.33,2000.33,0,1,0,2000.33,1.0,0.15,0.0
+US Sassuolo Calcio vs. FC Internazionale Milano: O/U 4.5,1,2000.0,0,2000.0,0,1,2000.0,1.0,0.999,0.0
+Deportivo Alavés vs. Getafe CF: O/U 2.5,1,2000.0,2000.0,0,1,0,2000.0,1.0,0.2448,0.0
+Palermo FC vs. Empoli FC: O/U 3.5,1,2000.0,0,2000.0,0,1,2000.0,1.0,0.9972,0.0
+Gimnasia y Esgrima de La Plata vs. CA Aldosivi: O/U 2.5,1,2000.0,0,2000.0,0,1,2000.0,1.0,0.9944,0.0
+CD Universidad de Concepción vs. CD Coquimbo Unido: O/U 2.5,1,2000.0,0,2000.0,0,1,2000.0,1.0,0.0091,0.0
+Rio Ave FC vs. FC Arouca: O/U 2.5,1,2000.0,0,2000.0,0,1,2000.0,1.0,0.999,0.0
+Wolverhampton Wanderers FC vs. AFC Bournemouth: O/U 1.5,1,2000.0,0,2000.0,0,1,2000.0,1.0,0.993,0.0
+Leeds United FC vs. Arsenal FC: O/U 3.5,1,2000.0,0,2000.0,0,1,2000.0,1.0,0.999,0.0
+AFC Bournemouth vs. Liverpool FC: O/U 2.5,1,2000.0,0,2000.0,0,1,2000.0,1.0,0.999,0.0
+Fulham FC vs. Brighton & Hove Albion FC: O/U 2.5,2,2000.0,1000.0,1000.0,1,1,0.0,>100,0.5995,0.47
+Will Juventus FC win on 2026-01-17?,1,2000.0,2000.0,0,1,0,2000.0,1.0,0.5,0.0
+Al Okhdood SC vs. Al Hilal Saudi Club: O/U 4.5,1,1999.98,0,1999.98,0,1,1999.98,1.0,0.999,0.0
+Al Okhdood SC vs. Al Riyadh Saudi Club: O/U 2.5,1,1999.9,0,1999.9,0,1,1999.9,1.0,0.999,0.0
+Will FC CFR 1907 Cluj win on 2026-01-30?,1,1971.59,0,1971.59,0,1,1971.59,1.0,0.991,0.0
+Will Sporting CP win on 2026-01-24?,2,1963.43,963.43,1000.0,1,1,36.57,53.69,0.6495,1.32
+FC Hermannstadt vs. FC Rapid 1923: O/U 2.5,3,1935.51,319.07,1616.44,2,1,1297.37,1.49,0.5967,2.11
+Will Liverpool win on 2025-12-03?,3,1883.78,1883.78,0,3,0,1883.78,1.0,0.2767,0.13
+AVS Futebol vs. SC Braga: O/U 3.5,1,1842.69,0,1842.69,0,1,1842.69,1.0,0.999,0.0
+AS Roma vs. AC Milan: O/U 1.5,2,1837.77,918.89,918.88,1,1,0.01,>100,0.6344,1.03
+Will BV Borussia 09 Dortmund win on 2026-02-01?,1,1801.97,0,1801.97,0,1,1801.97,1.0,0.999,0.0
+CA Boca Juniors vs. CD Riestra: O/U 2.5,1,1770.92,1770.92,0,1,0,1770.92,1.0,0.2229,0.0
+Will Paris Saint-Germain FC win on 2025-11-09?,2,1769.7,884.85,884.85,1,1,0.0,>100,0.735,0.84
+Will AS Monaco FC win on 2025-11-01?,2,1731.13,1731.13,0,2,0,1731.13,1.0,0.335,1.48
+Hamburger SV vs. FC Bayern München: O/U 3.5,1,1717.03,0,1717.03,0,1,1717.03,1.0,0.999,0.0
+Leeds United vs. Liverpool: O/U 3.5,4,1705.25,852.63,852.62,2,2,0.01,>100,0.3975,1.24
+Will PSV win on 2026-01-24?,2,1700.0,1700.0,0,2,0,1700.0,1.0,0.335,0.03
+Paris Saint-Germain FC vs. Lille OSC: O/U 2.5,1,1687.0,0,1687.0,0,1,1687.0,1.0,0.999,0.0
+Al Hazem SC vs. Al Shabab Saudi Club: O/U 2.5,1,1669.98,0,1669.98,0,1,1669.98,1.0,0.999,0.0
+Clube do Remo vs. Mirassol FC: O/U 3.5,1,1667.0,0,1667.0,0,1,1667.0,1.0,0.999,0.0
+Galatasaray SK vs. Eyüpspor: O/U 4.5,1,1666.99,0,1666.99,0,1,1666.99,1.0,0.999,0.0
+Kahrabaa Ismailia FC vs. Zamalek SC: O/U 2.5,1,1666.99,0,1666.99,0,1,1666.99,1.0,0.9986,0.0
+FC Lorient vs. FC Nantes: Both Teams to Score,1,1659.0,0,1659.0,0,1,1659.0,1.0,0.9946,0.0
+Borussia Mönchengladbach vs. Bayer 04 Leverkusen: O/U 3.5,1,1643.58,1643.58,0,1,0,1643.58,1.0,0.3042,0.0
+Will Accrington Stanley FC win on 2025-11-02?,1,1632.0,1632.0,0,1,0,1632.0,1.0,0.0631,0.0
+Al Ahli Saudi Club vs. Al Khaleej Saudi Club: O/U 4.5,1,1619.0,0,1619.0,0,1,1619.0,1.0,0.999,0.0
+Mirassol FC vs. CR Vasco da Gama: O/U 4.5,1,1612.0,1612.0,0,1,0,1612.0,1.0,0.25,0.0
+Will FC Bayern München win on 2026-01-17?,1,1610.0,0,1610.0,0,1,1610.0,1.0,0.999,0.0
+Wolverhampton Wanderers FC vs. Arsenal FC: O/U 3.5,2,1600.0,800.0,800.0,1,1,0.0,>100,0.6161,1.25
+AFC Bournemouth vs. Liverpool FC: O/U 4.5,1,1600.0,0,1600.0,0,1,1600.0,1.0,0.999,0.0
+Villarreal CF vs. Valencia CF: O/U 4.5,1,1585.12,1585.12,0,1,0,1585.12,1.0,0.25,0.0
+Cruzeiro EC vs. Coritiba FBC: O/U 4.5,3,1570.1,1570.1,0,3,0,1570.1,1.0,0.3517,0.27
+Will Vitória SC win on 2025-11-08?,2,1569.22,784.61,784.61,1,1,0.0,>100,0.595,0.37
+Burton Albion FC vs. West Ham United FC: O/U 3.5,1,1567.81,1567.81,0,1,0,1567.81,1.0,0.2476,0.0
+Will Croatia win on 2025-11-17?,2,1566.66,783.33,783.33,1,1,0.0,>100,0.6646,1.52
+Will FC Porto win on 2025-11-09?,2,1562.46,781.23,781.23,1,1,0.0,>100,0.7334,2.06
+Will Paris Saint-Germain FC win on 2026-01-20?,1,1560.0,1560.0,0,1,0,1560.0,1.0,0.2498,0.0
+Crystal Palace FC vs. Manchester City FC: O/U 3.5,2,1541.44,1541.44,0,2,0,1541.44,1.0,0.1976,1.55
+Will Toulouse FC win on 2026-02-01?,1,1510.0,1510.0,0,1,0,1510.0,1.0,0.33,0.0
+Will FC Porto win on 2025-12-22?,2,1508.47,754.24,754.23,1,1,0.01,>100,0.845,1.14
+Arsenal FC vs. Manchester United FC: O/U 2.5,1,1500.0,0,1500.0,0,1,1500.0,1.0,0.998,0.0
+Al Okhdood SC vs. Al Riyadh Saudi Club: O/U 1.5,1,1500.0,0,1500.0,0,1,1500.0,1.0,0.999,0.0
+Will PSV win on 2026-01-17?,1,1499.99,0,1499.99,0,1,1499.99,1.0,0.999,0.0
+Will 1. FSV Mainz 05 win on 2026-01-24?,1,1497.0,0,1497.0,0,1,1497.0,1.0,0.999,0.0
+RC Strasbourg Alsace vs. FC Lorient: O/U 2.5,1,1489.66,1489.66,0,1,0,1489.66,1.0,0.0749,0.0
+FCSB vs. FC Botoşani: O/U 2.5,1,1474.77,0,1474.77,0,1,1474.77,1.0,0.999,0.0
+Haras El Hodood SC vs. Pharco FC: O/U 3.5,1,1471.68,0,1471.68,0,1,1471.68,1.0,0.99,0.0
+FC Viktoria Plzeň vs. FC Porto: O/U 1.5,2,1454.0,727.0,727.0,1,1,0.0,>100,0.7672,0.23
+FC Alverca vs. CF Estrela da Amadora: O/U 3.5,1,1451.52,1451.52,0,1,0,1451.52,1.0,0.2067,0.0
+Stars vs. Senators,2,1447.47,723.74,723.73,1,1,0.01,>100,0.6303,6.14
+EC Bahia vs. Fluminense FC: O/U 3.5,1,1447.33,1447.33,0,1,0,1447.33,1.0,0.25,0.0
+Juventus FC vs. Sport Lisboa e Benfica: O/U 2.5,1,1432.0,1432.0,0,1,0,1432.0,1.0,0.35,0.0
+Charlton Athletic FC vs. Queens Park Rangers FC: O/U 2.5,1,1419.88,1419.88,0,1,0,1419.88,1.0,0.0865,0.0
+Tottenham vs. Manchester United: Both Teams to Score,3,1406.26,703.13,703.13,2,1,0.0,>100,0.6563,10.52
+FC Bayern München vs. FC Augsburg: O/U 2.5,2,1399.5,0,1399.5,0,2,1399.5,1.0,0.5283,0.18
+Damac Saudi Club vs. Al Taawoun Saudi Club: O/U 3.5,4,1399.31,1399.31,0,4,0,1399.31,1.0,0.2691,0.22
+CA Vélez Sarsfield vs. CA Talleres: O/U 2.5,1,1398.0,0,1398.0,0,1,1398.0,1.0,0.999,0.0
+Will Paris Saint-Germain FC win on 2025-11-29?,1,1397.49,1397.49,0,1,0,1397.49,1.0,0.1309,0.0
+Sevilla FC vs. Athletic Club: O/U 2.5,2,1392.0,5.0,1387.0,1,1,1382.0,1.01,0.6445,0.98
+Will Israel raid Gaza aid flotilla by October 3?,1,1387.0,1387.0,0,1,0,1387.0,1.0,0.08,0.0
+EC Bahia vs. Fluminense FC: O/U 2.5,1,1382.82,1382.82,0,1,0,1382.82,1.0,0.5,0.0
+Will SC Internacional win on 2025-11-28?,1,1380.0,1380.0,0,1,0,1380.0,1.0,0.1065,0.0
+SBV Excelsior vs. AFC Ajax: O/U 3.5,1,1366.98,0,1366.98,0,1,1366.98,1.0,0.9924,0.0
+FC Porto vs. Sporting CP: O/U 2.5,1,1357.08,1357.08,0,1,0,1357.08,1.0,0.4,0.0
+Magic vs. Rockets,3,1354.13,677.07,677.06,2,1,0.01,>100,0.5941,1.3
+Botafogo FR vs. Cruzeiro EC: O/U 3.5,2,1350.66,675.33,675.33,1,1,0.0,>100,0.5745,1.75
+Ethereum Up or Down - January 16,5,1342.88,892.88,450.0,3,2,442.88,3.03,0.5611,0.93
+Will CA Lanús win on 2026-02-03?,1,1340.0,1340.0,0,1,0,1340.0,1.0,0.15,0.0
+SS Lazio vs. Genoa CFC: O/U 3.5,2,1324.46,662.23,662.23,1,1,0.0,>100,0.575,1.83
+Will Sporting CP win on 2026-01-28?,1,1306.0,0,1306.0,0,1,1306.0,1.0,0.999,0.0
+Central Coast Mariners FC vs. Melbourne Victory FC: O/U 3.5,1,1284.96,1284.96,0,1,0,1284.96,1.0,0.3889,0.0
+CS 2 de Mayo vs. CS Cristal: O/U 3.5,1,1276.98,0,1276.98,0,1,1276.98,1.0,0.999,0.0
+VfB Stuttgart vs. BSC Young Boys: O/U 4.5,1,1268.52,0,1268.52,0,1,1268.52,1.0,0.999,0.0
+Gil Vicente FC vs. SC Braga: O/U 4.5,1,1250.11,1250.11,0,1,0,1250.11,1.0,0.09,0.0
+Vejle BK vs. FC Fredericia: O/U 3.5,1,1250.0,0,1250.0,0,1,1250.0,1.0,0.999,0.0
+FCV Farul Constanţa vs. Dinamo 1948: O/U 2.5,1,1250.0,0,1250.0,0,1,1250.0,1.0,0.99,0.0
+TSG 1899 Hoffenheim vs. 1. FC Union Berlin: O/U 2.5,1,1250.0,0,1250.0,0,1,1250.0,1.0,0.99,0.0
+Kasımpaşa SK vs. Samsunspor: O/U 2.5,1,1250.0,1250.0,0,1,0,1250.0,1.0,0.4,0.0
+Lille OSC vs. RC Strasbourg Alsace: O/U 2.5,1,1249.99,0,1249.99,0,1,1249.99,1.0,0.999,0.0
+CA Unión vs. CA Gimnasia y Esgrima de Mendoza: O/U 3.5,1,1249.69,0,1249.69,0,1,1249.69,1.0,0.99,0.0
+Atlético San Luis vs. CD Guadalajara: O/U 2.5,1,1249.3,0,1249.3,0,1,1249.3,1.0,0.9816,0.0
+CD Universidad de Concepción vs. CD Coquimbo Unido: O/U 1.5,1,1249.16,0,1249.16,0,1,1249.16,1.0,0.0024,0.0
+FCV Farul Constanţa vs. Dinamo 1948: O/U 3.5,1,1249.0,0,1249.0,0,1,1249.0,1.0,0.991,0.0
+FC Universitatea Cluj vs. FC Argeș Pitești: O/U 2.5,1,1249.0,0,1249.0,0,1,1249.0,1.0,0.9963,0.0
+Lille OSC vs. RC Strasbourg Alsace: Both Teams to Score,1,1249.0,0,1249.0,0,1,1249.0,1.0,0.999,0.0
+PSV vs. NAC Breda: O/U 3.5,1,1249.0,0,1249.0,0,1,1249.0,1.0,0.9938,0.0
+Will Aston Villa FC win on 2026-02-01?,1,1246.35,1246.35,0,1,0,1246.35,1.0,0.32,0.0
+Arsenal FC vs. Manchester United FC: O/U 4.5,1,1245.99,0,1245.99,0,1,1245.99,1.0,0.999,0.0
+Chelsea FC vs. Páfos FC: O/U 3.5,1,1242.55,1242.55,0,1,0,1242.55,1.0,0.4024,0.0
+Deportivo Toluca FC vs. Club Tijuana: O/U 3.5,1,1242.0,1242.0,0,1,0,1242.0,1.0,0.394,0.0
+Al Fateh Saudi Club vs. Al Ittihad Saudi Club: O/U 3.5,1,1240.0,0,1240.0,0,1,1240.0,1.0,0.999,0.0
+FC Schalke 04 vs. SG Dynamo Dresden: O/U 3.5,1,1239.99,0,1239.99,0,1,1239.99,1.0,0.999,0.0
+Atlas FC vs. Pumas de la UNAM: O/U 4.5,1,1233.16,1233.16,0,1,0,1233.16,1.0,0.4055,0.0
+Will SV Darmstadt 98 win on 2026-02-01?,1,1232.6,1232.6,0,1,0,1232.6,1.0,0.3498,0.0
+Wolves vs. Manchester United: O/U 3.5,2,1230.58,413.79,816.79,1,1,403.0,3.05,0.885,0.21
+SV Werder Bremen vs. Eintracht Frankfurt: O/U 3.5,2,1225.55,612.78,612.77,1,1,0.01,>100,0.7445,0.67
+Will Chile win on 2025-11-18?,3,1222.79,554.34,668.45,2,1,114.11,10.72,0.677,3.35
+Heart of Midlothian FC vs. Celtic FC: O/U 3.5,1,1219.99,0,1219.99,0,1,1219.99,1.0,0.997,0.0
+PSV vs. FC Bayern München: O/U 2.5,2,1205.43,602.72,602.71,1,1,0.01,>100,0.69,0.93
+FC Bayern München vs. RB Leipzig: O/U 3.5,1,1204.81,1204.81,0,1,0,1204.81,1.0,0.2462,0.0
+Will Red Bull Bragantino win on 2026-01-28?,1,1199.99,0,1199.99,0,1,1199.99,1.0,0.999,0.0
+Will Honduras win on 2025-11-13?,2,1199.29,1199.29,0,2,0,1199.29,1.0,0.3826,1.86
+Will Liverpool win on 2025-11-22?,1,1188.84,1188.84,0,1,0,1188.84,1.0,0.37,0.0
+Will NAC Breda win on 2025-11-29?,1,1180.0,1180.0,0,1,0,1180.0,1.0,0.05,0.0
+Real Zaragoza vs. SD Eibar: O/U 2.5,1,1162.66,1162.66,0,1,0,1162.66,1.0,0.3299,0.0
+Will AC Milan win on 2026-01-08?,1,1154.35,1154.35,0,1,0,1154.35,1.0,0.0639,0.0
+Al Ahli Saudi Club vs. Al Hazem SC: O/U 2.5,1,1154.28,1154.28,0,1,0,1154.28,1.0,0.2464,0.0
+Real Racing Club vs. CD Mirandés: O/U 2.5,1,1126.89,1126.89,0,1,0,1126.89,1.0,0.2015,0.0
+El Ahly SC vs. Wadi Degla SC: O/U 3.5,2,1114.89,351.95,762.94,1,1,410.99,2.71,0.6416,1.13
+1. FC Union Berlin vs. RB Leipzig: O/U 3.5,2,1114.66,557.33,557.33,1,1,0.0,>100,0.825,0.5
+Will PSV vs. Club Atlético de Madrid end in a draw?,1,1111.11,1111.11,0,1,0,1111.11,1.0,0.09,0.0
+AS Roma vs. AC Milan: Both Teams to Score,1,1110.0,0,1110.0,0,1,1110.0,1.0,0.999,0.0
+Brentford FC vs. Leeds United FC: O/U 2.5,1,1110.0,1110.0,0,1,0,1110.0,1.0,0.0996,0.0
+Will CR Flamengo win on 2025-11-25?,1,1109.0,1109.0,0,1,0,1109.0,1.0,0.1,0.0
+Will Athletic Club win on 2026-02-04?,2,1100.55,440.55,660.0,1,1,219.45,5.02,0.5724,1.12
+Will CD Nacional win on 2026-02-08?,1,1098.35,1098.35,0,1,0,1098.35,1.0,0.16,0.0
+FC Augsburg vs. FC St. Pauli 1910: O/U 2.5,1,1090.0,0,1090.0,0,1,1090.0,1.0,0.999,0.0
+Stade Brestois 29 vs. Toulouse FC: O/U 3.5,1,1079.0,1079.0,0,1,0,1079.0,1.0,0.25,0.0
+Will CF Cruz Azul win on 2025-11-08?,3,1078.58,1078.58,0,3,0,1078.58,1.0,0.4233,2.38
+Paris Saint-Germain FC vs. Newcastle United FC: O/U 4.5,2,1068.0,1068.0,0,2,0,1068.0,1.0,0.26,0.24
+CD Tondela vs. Sport Lisboa e Benfica: O/U 2.5,1,1052.56,1052.56,0,1,0,1052.56,1.0,0.3971,0.0
+Will FK Akron Tolyatti win on 2025-11-21?,1,1049.99,0,1049.99,0,1,1049.99,1.0,0.999,0.0
+Leeds United vs. Chelsea: O/U 3.5,2,1041.03,520.52,520.51,1,1,0.01,>100,0.65,2.84
+AC Milan vs. US Sassuolo Calcio: O/U 1.5,2,1040.05,520.03,520.02,1,1,0.01,>100,0.8845,9.02
+Real Madrid CF vs. AS Monaco FC: O/U 4.5,1,1038.0,0,1038.0,0,1,1038.0,1.0,0.999,0.0
+Will Arsenal FC win on 2026-01-17?,1,1035.0,1035.0,0,1,0,1035.0,1.0,0.49,0.0
+Will SC Internacional vs. EC Bahia end in a draw?,2,1030.9,515.45,515.45,1,1,0.0,>100,0.5965,0.51
+CD La Serena vs. CD Universidad Católica: O/U 3.5,2,1014.98,89.0,925.98,1,1,836.98,1.21,0.7655,0.38
+Club Santos Laguna vs. CF Pachuca: O/U 2.5,1,1013.82,1013.82,0,1,0,1013.82,1.0,0.6668,0.0
+Le Havre AC vs. Toulouse FC: O/U 4.5,1,1012.42,1012.42,0,1,0,1012.42,1.0,0.1113,0.0
+Independiente Medellín vs. CD Tolima: O/U 3.5,1,1012.0,0,1012.0,0,1,1012.0,1.0,0.999,0.0
+Charlotte FC vs. New York City FC: O/U 2.5,2,1003.92,501.96,501.96,1,1,0.0,>100,0.7505,4.46
+Will CA Paranaense win on 2026-02-12?,2,1000.0,500.0,500.0,1,1,0.0,>100,0.5945,2.43
+TSV Fortuna 95 Düsseldorf vs. SC Paderborn 07: O/U 2.5,1,1000.0,0,1000.0,0,1,1000.0,1.0,0.999,0.0
+Will CA Lanús vs. CA Unión end in a draw?,1,1000.0,1000.0,0,1,0,1000.0,1.0,0.09,0.0
+Al Hazem SC vs. Al Shabab Saudi Club: O/U 3.5,1,1000.0,0,1000.0,0,1,1000.0,1.0,0.999,0.0
+Al Fateh Saudi Club vs. Al Ittihad Saudi Club: O/U 2.5,1,1000.0,0,1000.0,0,1,1000.0,1.0,0.999,0.0
+Fluminense FC vs. Grêmio FBPA: O/U 2.5,1,1000.0,0,1000.0,0,1,1000.0,1.0,0.999,0.0
+Real Sporting de Gijón vs. CD Mirandés: O/U 2.5,1,1000.0,0,1000.0,0,1,1000.0,1.0,0.9933,0.0
+CS Independiente Rivadavia vs. CA Tucumán: O/U 4.5,1,1000.0,1000.0,0,1,0,1000.0,1.0,0.0965,0.0
+Olympique Lyonnais vs. Stade Brestois 29: O/U 2.5,1,1000.0,0,1000.0,0,1,1000.0,1.0,0.99,0.0
+Will AA Argentinos Juniors win on 2025-11-01?,1,1000.0,1000.0,0,1,0,1000.0,1.0,0.09,0.0
+Will Elche CF vs. Real Sociedad end in a draw?,2,999.9,499.95,499.95,1,1,0.0,>100,0.5995,0.3
+Burnley FC vs. Tottenham Hotspur FC: O/U 2.5,1,999.0,0,999.0,0,1,999.0,1.0,0.999,0.0
+CR Vasco da Gama vs. Associação Chapecoense de Futebol: O/U 2.5,1,989.0,989.0,0,1,0,989.0,1.0,0.395,0.0
+Rayo Vallecano de Madrid vs. Getafe CF: O/U 1.5,2,976.35,488.18,488.17,1,1,0.0,>100,0.6995,1.38
+Spread: Chelsea (-1.5),2,963.34,481.67,481.67,1,1,0.0,>100,0.7291,2.33
+Will Club Puebla win on 2025-11-08?,2,961.53,480.77,480.76,1,1,0.01,>100,0.455,0.96
+Will Celtic FC win on 2025-11-27?,2,952.38,476.19,476.19,1,1,0.0,>100,0.6045,2.82
+SBV Excelsior vs. NAC Breda: O/U 1.5,1,950.91,950.91,0,1,0,950.91,1.0,0.4899,0.0
+Will SC Braga win on 2025-11-27?,2,949.64,949.64,0,2,0,949.64,1.0,0.1223,0.14
+Burton Albion FC vs. West Ham United FC: O/U 1.5,1,943.73,943.73,0,1,0,943.73,1.0,0.298,0.0
+Liverpool vs. Sunderland AFC: O/U 1.5,1,919.0,0,919.0,0,1,919.0,1.0,0.99,0.0
+Kayserispor vs. Rams Başakşehir FK: O/U 2.5,1,915.0,0,915.0,0,1,915.0,1.0,0.999,0.0
+Will Bournemouth win on 2025-11-22?,1,912.19,912.19,0,1,0,912.19,1.0,0.279,0.0
+Will Brighton win on 2025-12-07?,3,905.67,485.67,420.0,2,1,65.67,13.79,0.0857,0.03
+Will Como win on 2025-11-08?,3,905.09,905.09,0,3,0,905.09,1.0,0.4533,0.22
+Will SC Corinthians Paulista win on 2025-12-03?,1,903.91,903.91,0,1,0,903.91,1.0,0.11,0.0
+Will Odense BK win on 2025-11-07?,3,900.8,900.8,0,3,0,900.8,1.0,0.3107,1.11
+El Gouna SC vs. Modern SC: O/U 1.5,1,900.42,0,900.42,0,1,900.42,1.0,0.999,0.0
+Will Girona FC vs. FC Barcelona end in a draw?,2,900.0,900.0,0,2,0,900.0,1.0,0.1996,0.04
+Will Sport Lisboa e Benfica win on 2025-11-29?,2,893.3,446.65,446.65,1,1,0.0,>100,0.6182,0.58
+Brighton & Hove Albion FC vs. Everton FC: O/U 1.5,2,892.0,5.0,887.0,1,1,882.0,1.01,0.7445,0.69
+Girona FC vs. FC Barcelona: O/U 2.5,1,888.0,0,888.0,0,1,888.0,1.0,0.99,0.0
+FC Utrecht vs. KRC Genk: O/U 1.5,1,888.0,0,888.0,0,1,888.0,1.0,0.999,0.0
+AS Roma vs. Como 1907: Both Teams to Score,1,887.0,887.0,0,1,0,887.0,1.0,0.4415,0.0
+Club Santos Laguna vs. FC Juárez: O/U 4.5,1,886.59,886.59,0,1,0,886.59,1.0,0.54,0.0
+Sunderland AFC vs. Arsenal: O/U 2.5,2,885.35,442.68,442.67,1,1,0.01,>100,0.7239,2.36
+Will Bosnia and Herzegovina win on 2025-11-15?,2,875.23,437.62,437.61,1,1,0.01,>100,0.59,0.3
+Will US Boulogne Côte d'Opale win on 2026-01-24?,2,874.5,254.5,620.0,1,1,365.5,2.39,0.49,0.71
+Will Manchester City win on 2025-11-22?,1,871.69,871.69,0,1,0,871.69,1.0,0.51,0.0
+Will Israel win on 2025-11-16?,2,869.56,434.78,434.78,1,1,0.0,>100,0.8445,2.59
+Olympique Lyonnais vs. Paris Saint-Germain FC: O/U 3.5,2,858.05,429.03,429.02,1,1,0.01,>100,0.665,1.43
+Al Hazem SC vs. Al Shabab Saudi Club: O/U 1.5,1,852.0,0,852.0,0,1,852.0,1.0,0.999,0.0
+CA Huracán vs. CS Independiente Rivadavia: O/U 2.5,2,849.0,349.0,500.0,1,1,151.0,5.62,0.5995,1.55
+Associação Chapecoense de Futebol vs. Coritiba FBC: O/U 2.5,1,844.51,0,844.51,0,1,844.51,1.0,0.999,0.0
+Will Ukraine win on 2025-11-16?,2,842.81,421.41,421.4,1,1,0.01,>100,0.6345,0.33
+Rayo Vallecano de Madrid vs. CA Osasuna: O/U 2.5,1,841.99,0,841.99,0,1,841.99,1.0,0.999,0.0
+Manchester City vs. Liverpool: O/U 3.5,1,835.32,835.32,0,1,0,835.32,1.0,0.5986,0.0
+Swansea City AFC vs. West Bromwich Albion FC: O/U 2.5,1,833.33,833.33,0,1,0,833.33,1.0,0.12,0.0
+Will Chelsea FC win on 2026-01-17?,2,833.0,318.0,515.0,1,1,197.0,4.23,0.5,0.01
+Club Santos Laguna vs. FC Juárez: O/U 3.5,1,832.99,0,832.99,0,1,832.99,1.0,0.999,0.0
+Adelaide United FC vs. Macarthur FC: O/U 2.5,1,826.53,826.53,0,1,0,826.53,1.0,0.5996,0.0
+CA Unión vs. CA San Lorenzo de Almagro: O/U 2.5,1,826.04,826.04,0,1,0,826.04,1.0,0.1923,0.0
+Fluminense FC vs. Botafogo FR: O/U 2.5,1,825.88,825.88,0,1,0,825.88,1.0,0.15,0.0
+Smouha SC vs. Pyramids FC: O/U 2.5,1,821.06,0,821.06,0,1,821.06,1.0,0.999,0.0
+Will Clube do Remo vs. Mirassol FC end in a draw?,2,819.0,50.0,769.0,1,1,719.0,1.14,0.4626,0.15
+Bitcoin Up or Down - January 16,3,815.0,407.5,407.5,2,1,0.0,>100,0.2598,0.58
+Will Paris Saint-Germain FC win on 2026-02-13?,1,814.98,814.98,0,1,0,814.98,1.0,0.12,0.0
+Will Olympique de Marseille win on 2025-12-09?,3,814.56,407.28,407.28,1,2,0.0,>100,0.6767,1.58
+FC Barcelona vs. Eintracht Frankfurt: O/U 3.5,2,813.0,813.0,0,2,0,813.0,1.0,0.4349,0.1
+Racing Club vs. Estudiantes de La Plata: Both Teams to Score,2,808.42,404.21,404.21,1,1,0.0,>100,0.6331,2.11
+Will Botafogo FR win on 2025-11-18?,2,803.15,204.08,599.07,1,1,394.99,2.03,0.74,0.39
+Will CD Godoy Cruz Antonio Tomba win on 2025-11-15?,1,800.22,800.22,0,1,0,800.22,1.0,0.3268,0.0
+SSC Bari vs. FC Südtirol: O/U 2.5,2,800.0,400.0,400.0,1,1,0.0,>100,0.6245,0.4
+CF Pachuca vs. FC Juárez: O/U 3.5,1,800.0,800.0,0,1,0,800.0,1.0,0.2449,0.0
+ACF Fiorentina vs. Como 1907: O/U 3.5,1,800.0,0,800.0,0,1,800.0,1.0,0.999,0.0
+CS Independiente Rivadavia vs. CA Tucumán: O/U 2.5,1,800.0,0,800.0,0,1,800.0,1.0,0.999,0.0
+Rangers FC vs. SC Braga: Both Teams to Score,1,800.0,0,800.0,0,1,800.0,1.0,0.99,0.0
+Will Estoril Praia win on 2025-11-07?,2,800.0,400.0,400.0,1,1,0.0,>100,0.595,0.17
+SE Palmeiras vs. EC Vitória: O/U 3.5,1,798.0,0,798.0,0,1,798.0,1.0,0.999,0.0
+Al Hazem SC vs. Damac Saudi Club: O/U 1.5,2,796.0,316.0,480.0,1,1,164.0,4.85,0.7994,1.48
+SC Braga vs. FC Alverca: O/U 4.5,1,794.0,0,794.0,0,1,794.0,1.0,0.9972,0.0
+AS Saint-Étienne vs. Clermont Foot 63: O/U 1.5,1,793.08,793.08,0,1,0,793.08,1.0,0.5044,0.0
+Deportivo Toluca FC vs. CF América: Both Teams to Score,1,792.66,792.66,0,1,0,792.66,1.0,0.6496,0.0
+Will Club León FC vs. Club Puebla end in a draw?,1,792.6,792.6,0,1,0,792.6,1.0,0.1262,0.0
+Will FC Volendam win on 2025-11-08?,3,790.0,395.0,395.0,1,2,0.0,>100,0.7563,0.36
+Rodez Aveyron Football vs. Le Mans FC: O/U 1.5,1,788.0,0,788.0,0,1,788.0,1.0,0.9913,0.0
+1. FSV Mainz 05 vs. VfL Wolfsburg: Both Teams to Score,2,785.0,30.0,755.0,1,1,725.0,1.08,0.7716,0.54
+Will Denmark win on 2025-11-18?,2,784.62,784.62,0,2,0,784.62,1.0,0.255,0.0
+Athletic Club vs. RCD Espanyol de Barcelona: O/U 2.5,1,770.0,0,770.0,0,1,770.0,1.0,0.99,0.0
+SK Puntigamer Sturm Graz vs. SK Brann: O/U 3.5,1,769.23,769.23,0,1,0,769.23,1.0,0.13,0.0
+Leicester City FC vs. Charlton Athletic FC: Both Teams to Score,1,764.83,764.83,0,1,0,764.83,1.0,0.1307,0.0
+Burton Albion FC vs. West Ham United FC: O/U 2.5,1,761.34,761.34,0,1,0,761.34,1.0,0.2,0.0
+Will Gimnasia y Esgrima de La Plata win on 2025-11-17?,2,759.7,379.85,379.85,1,1,0.0,>100,0.5748,1.2
+Will United States win on 2025-11-18?,2,757.26,378.63,378.63,1,1,0.0,>100,0.6247,1.21
+Will CA San Martín de San Juan vs. CA Lanús end in a draw?,2,754.19,377.1,377.09,1,1,0.01,>100,0.6276,0.91
+Vitória SC vs. CF Estrela da Amadora: O/U 3.5,1,752.0,752.0,0,1,0,752.0,1.0,0.15,0.0
+Le Havre AC vs. Toulouse FC: O/U 2.5,2,750.6,375.3,375.3,1,1,0.0,>100,0.645,0.77
+Galatasaray SK vs. Gaziantep FK: O/U 1.5,1,750.0,0,750.0,0,1,750.0,1.0,0.992,0.0
+Will Feyenoord Rotterdam win on 2025-11-09?,1,749.98,749.98,0,1,0,749.98,1.0,0.4,0.0
+Will Birmingham City FC win on 2026-02-10?,2,746.25,746.25,0,2,0,746.25,1.0,0.12,0.02
+1. FC Union Berlin vs. RB Leipzig: Both Teams to Score,2,743.13,371.57,371.56,1,1,0.01,>100,0.645,0.63
+Will Leeds United vs. Chelsea end in a draw?,1,739.08,739.08,0,1,0,739.08,1.0,0.0748,0.0
+Millonarios FC vs. Independiente Medellín: O/U 2.5,1,738.45,738.45,0,1,0,738.45,1.0,0.14,0.0
+Will Mallorca win on 2025-12-05?,1,737.0,737.0,0,1,0,737.0,1.0,0.15,0.0
+Çaykur Rizespor vs. Alanyaspor: O/U 1.5,1,735.0,0,735.0,0,1,735.0,1.0,0.9904,0.0
+Will Slovakia win on 2025-11-14?,2,730.05,365.03,365.02,1,1,0.01,>100,0.6745,1.22
+CA Banfield vs. CA Huracán: O/U 1.5,1,730.0,0,730.0,0,1,730.0,1.0,0.999,0.0
+Will JEF United Ichihara Chiba win on 2025-11-09?,3,728.56,728.56,0,3,0,728.56,1.0,0.5474,0.47
+Club Atlético de Madrid vs. RCD Mallorca: O/U 1.5,1,728.0,0,728.0,0,1,728.0,1.0,0.999,0.0
+Pelicans vs. Mavericks,2,726.78,363.39,363.39,1,1,0.0,>100,0.61,1.5
+PAOK vs. RC Celta de Vigo: O/U 3.5,1,724.63,724.63,0,1,0,724.63,1.0,0.1,0.0
+Will Atalanta BC vs. Chelsea FC end in a draw?,1,721.73,721.73,0,1,0,721.73,1.0,0.1541,0.0
+FC Cincinnati vs. Inter Miami CF: O/U 2.5,1,720.0,0,720.0,0,1,720.0,1.0,0.99,0.0
+Charlotte FC vs. New York City FC: Both Teams to Score,2,714.25,357.12,357.12,1,1,0.0,>100,0.7755,6.03
+Tala'ea El Gaish SC vs. El Ittihad SC El Iskandary: O/U 1.5,1,713.3,713.3,0,1,0,713.3,1.0,0.1671,0.0
+Will RC Celta de Vigo win on 2026-01-25?,1,713.0,713.0,0,1,0,713.0,1.0,0.14,0.0
+Everton vs. Fulham: O/U 2.5,2,712.89,712.89,0,2,0,712.89,1.0,0.4005,1.77
+Will FC Bayern München win on 2026-01-24?,1,710.0,710.0,0,1,0,710.0,1.0,0.13,0.0
+Paris Saint-Germain FC vs. Le Havre AC: O/U 3.5,1,708.43,708.43,0,1,0,708.43,1.0,0.42,0.0
+Will Cádiz CF win on 2026-01-24?,1,707.0,707.0,0,1,0,707.0,1.0,0.14,0.0
+FC St. Pauli 1910 vs. 1. FC Heidenheim 1846: O/U 2.5,2,703.46,351.73,351.73,1,1,0.0,>100,0.625,0.93
+Will Canada win on 2025-11-13?,1,701.41,701.41,0,1,0,701.41,1.0,0.1242,0.0
+Athletic Club vs. Atletico Madrid: O/U 2.5,1,693.19,693.19,0,1,0,693.19,1.0,0.16,0.0
+Will Northern Ireland win on 2025-11-17?,2,689.62,344.81,344.81,1,1,0.0,>100,0.665,2.46
+Will HŠK Zrinjski Mostar win on 2025-11-27?,2,689.58,344.79,344.79,1,1,0.0,>100,0.6445,2.65
+Liverpool vs. Aston Villa: O/U 3.5,2,685.6,685.6,0,2,0,685.6,1.0,0.37,0.82
+Al Fayha Saudi Club vs. Al Fateh Saudi Club: O/U 2.5,1,682.08,682.08,0,1,0,682.08,1.0,0.1818,0.0
+Qarabağ Ağdam FK vs. AFC Ajax: O/U 3.5,2,670.66,335.33,335.33,1,1,0.0,>100,0.6599,1.5
+Juventus FC vs. SSC Napoli: O/U 2.5,1,670.0,0,670.0,0,1,670.0,1.0,0.999,0.0
+Galatasaray SK vs. Club Atlético de Madrid: O/U 3.5,1,667.0,667.0,0,1,0,667.0,1.0,0.3,0.0
+Will Eintracht Braunschweig win on 2026-01-24?,1,666.0,666.0,0,1,0,666.0,1.0,0.2937,0.0
+Will Atalanta BC win on 2025-12-21?,1,666.0,0,666.0,0,1,666.0,1.0,0.98,0.0
+Once Caldas vs. Jaguares de Córdoba FC: O/U 3.5,1,663.34,663.34,0,1,0,663.34,1.0,0.3434,0.0
+Magic vs. Knicks,1,662.97,662.97,0,1,0,662.97,1.0,0.36,0.0
+Will Cruzeiro EC win on 2025-11-20?,1,662.0,662.0,0,1,0,662.0,1.0,0.14,0.0
+Will NEOM SC win on 2026-02-02?,2,659.33,659.33,0,2,0,659.33,1.0,0.1189,0.06
+Will Peru win on 2025-11-12?,1,657.08,657.08,0,1,0,657.08,1.0,0.0152,0.0
+Will Racing Club win on 2025-11-16?,2,654.31,327.16,327.15,1,1,0.01,>100,0.6357,0.66
+Will AFC Ajax win on 2025-12-20?,1,654.06,654.06,0,1,0,654.06,1.0,0.17,0.0
+Will Netherlands win on 2025-11-14?,2,649.31,649.31,0,2,0,649.31,1.0,0.38,1.78
+Will FC Porto win on 2025-11-02?,2,649.29,324.65,324.64,1,1,0.01,>100,0.71,1.2
+Will SC Heerenveen win on 2025-11-28?,1,649.0,649.0,0,1,0,649.0,1.0,0.15,0.0
+Will Napoli win on 2025-11-01?,1,647.33,647.33,0,1,0,647.33,1.0,0.1754,0.0
+Will FC Imabari win on 2025-11-09?,1,642.8,642.8,0,1,0,642.8,1.0,0.1556,0.0
+FC Bayern München vs. FC Augsburg: O/U 3.5,1,640.46,640.46,0,1,0,640.46,1.0,0.5554,0.0
+Will Wrexham AFC win on 2026-01-24?,1,640.0,0,640.0,0,1,640.0,1.0,0.9919,0.0
+Valencia vs. Real Betis: O/U 2.5,1,637.94,637.94,0,1,0,637.94,1.0,0.3322,0.0
+Will Haiti win on 2025-11-13?,2,636.82,318.41,318.41,1,1,0.0,>100,0.482,1.34
+Will Real Madrid win on 2025-11-09?,1,635.29,635.29,0,1,0,635.29,1.0,0.63,0.0
+SC Preußen Münster vs. Karlsruher SC: O/U 2.5,1,634.38,634.38,0,1,0,634.38,1.0,0.1576,0.0
+Will Grenada win on 2025-11-14?,2,630.11,315.06,315.05,1,1,0.01,>100,0.9195,5.78
+Will Al Fateh Saudi Club vs. Al Ahli Saudi Club end in a draw?,1,629.98,629.98,0,1,0,629.98,1.0,0.1628,0.0
+Will Sunderland AFC vs. Bournemouth end in a draw?,1,629.2,629.2,0,1,0,629.2,1.0,0.2,0.0
+CA Vélez Sarsfield vs. CA Boca Juniors: O/U 3.5,2,628.68,628.68,0,2,0,628.68,1.0,0.1475,0.25
+Will West Bromwich Albion FC win on 2025-11-08?,2,628.38,314.19,314.19,1,1,0.0,>100,0.705,1.24
+Will Olympique de Marseille win on 2025-11-25?,3,625.0,312.5,312.5,1,2,0.0,>100,0.6133,2.12
+Olympique de Marseille vs. AS Monaco FC: O/U 3.5,1,624.33,624.33,0,1,0,624.33,1.0,0.18,0.0
+Will CA Mineiro win on 2025-11-12?,2,622.95,311.48,311.47,1,1,0.01,>100,0.705,5.74
+PEC Zwolle vs. FC Volendam: O/U 3.5,1,622.78,622.78,0,1,0,622.78,1.0,0.3951,0.0
+CA Vélez Sarsfield vs. CA Talleres: O/U 3.5,2,621.99,621.99,0,2,0,621.99,1.0,0.1625,0.01
+Liverpool FC vs. Brighton & Hove Albion FC: O/U 2.5,1,621.8,621.8,0,1,0,621.8,1.0,0.56,0.0
+Nottingham Forest FC vs. Manchester City FC: O/U 3.5,1,621.67,621.67,0,1,0,621.67,1.0,0.1798,0.0
+Will TSV Fortuna 95 Düsseldorf win on 2026-02-08?,1,620.0,620.0,0,1,0,620.0,1.0,0.16,0.0
+Will Kosovo win on 2025-11-18?,1,619.22,619.22,0,1,0,619.22,1.0,0.1618,0.0
+Tottenham Hotspur FC vs. Liverpool FC: O/U 3.5,1,617.83,617.83,0,1,0,617.83,1.0,0.18,0.0
+Will Real Sociedad win on 2025-11-22?,2,606.06,303.03,303.03,1,1,0.0,>100,0.655,2.34
+Will CA Barracas Central win on 2025-11-08?,1,605.39,605.39,0,1,0,605.39,1.0,0.1652,0.0
+USL Dunkerque vs. FC Annecy: O/U 2.5,1,603.74,603.74,0,1,0,603.74,1.0,0.1468,0.0
+Will Jamaica win on 2025-11-13?,2,600.31,300.16,300.15,1,1,0.01,>100,0.615,2.04
+Chelsea FC vs. Brentford FC: O/U 2.5,1,600.0,600.0,0,1,0,600.0,1.0,0.5,0.0
+Brighton & Hove Albion FC vs. Burnley FC: O/U 2.5,1,600.0,600.0,0,1,0,600.0,1.0,0.5,0.0
+Hertha BSC vs. SC Freiburg: O/U 3.5,2,597.0,597.0,0,2,0,597.0,1.0,0.21,0.28
+Sport Lisboa e Benfica vs. SSC Napoli: O/U 3.5,1,594.29,594.29,0,1,0,594.29,1.0,0.2046,0.0
+CA Lanús vs. CA Unión: O/U 3.5,1,588.24,588.24,0,1,0,588.24,1.0,0.34,0.0
+Arsenal FC vs. FC Bayern München: O/U 3.5,2,588.23,294.12,294.11,1,1,0.01,>100,0.665,2.12
+Al Qadisiyah Saudi Club vs. NEOM SC: O/U 2.5,1,581.33,581.33,0,1,0,581.33,1.0,0.2466,0.0
+Club Atlético de Madrid vs. RCD Mallorca: O/U 2.5,1,579.99,0,579.99,0,1,579.99,1.0,0.999,0.0
+Fluminense FC vs. Botafogo FR: O/U 1.5,1,579.8,579.8,0,1,0,579.8,1.0,0.3,0.0
+CA Belgrano vs. CA Banfield: O/U 2.5,2,579.09,579.09,0,2,0,579.09,1.0,0.14,0.13
+Villarreal vs. Getafe: O/U 3.5,1,577.57,577.57,0,1,0,577.57,1.0,0.23,0.0
+Will FC Anyang win on 2025-11-22?,1,575.17,575.17,0,1,0,575.17,1.0,0.1739,0.0
+Club Atlético de Madrid vs. Valencia CF: O/U 2.5,1,574.99,0,574.99,0,1,574.99,1.0,0.99,0.0
+Gimnasia y Esgrima de La Plata vs. Racing Club: Both Teams to Score,2,572.0,0,572.0,0,2,572.0,1.0,0.9945,2.68
+CA Talleres vs. CA Newell's Old Boys: O/U 2.5,1,569.0,0,569.0,0,1,569.0,1.0,0.992,0.0
+Will CA Rosario Central win on 2025-11-15?,1,568.9,568.9,0,1,0,568.9,1.0,0.2,0.0
+Brøndby IF vs. Sønderjyske Fodbold: O/U 2.5,1,562.0,562.0,0,1,0,562.0,1.0,0.19,0.0
+CA Rosario Central vs. CA Barracas Central: Both Teams to Score,2,558.56,558.56,0,2,0,558.56,1.0,0.1818,0.01
+Will CA Vélez Sarsfield win on 2025-11-16?,1,558.06,558.06,0,1,0,558.06,1.0,0.1792,0.0
+CA Barracas Central vs. CD Riestra: O/U 2.5,1,556.99,556.99,0,1,0,556.99,1.0,0.25,0.0
+Nottingham Forest FC vs. Ferencvárosi TC: O/U 4.5,1,555.9,555.9,0,1,0,555.9,1.0,0.15,0.0
+Will Qarabağ Ağdam FK vs. AFC Ajax end in a draw?,1,555.56,555.56,0,1,0,555.56,1.0,0.18,0.0
+Will EC Juventude win on 2025-12-03?,1,555.56,555.56,0,1,0,555.56,1.0,0.18,0.0
+SSC Napoli vs. Juventus FC: O/U 2.5,2,555.42,277.71,277.71,1,1,0.0,>100,0.67,1.85
+Will West Ham United FC win on 2026-02-14?,1,555.0,555.0,0,1,0,555.0,1.0,0.1799,0.0
+Will CA Platense win on 2026-02-21?,1,553.0,0,553.0,0,1,553.0,1.0,0.99,0.0
+Will Ceramica Cleopatra Club win on 2026-01-28?,1,551.0,551.0,0,1,0,551.0,1.0,0.1,0.0
+CA Tigre vs. Racing Club: O/U 2.5,1,550.0,0,550.0,0,1,550.0,1.0,0.999,0.0
+Will Gençlerbirliği SK vs. Trabzonspor end in a draw?,1,550.0,550.0,0,1,0,550.0,1.0,0.17,0.0
+Will Audax CS Italiano win on 2026-01-30?,1,549.51,549.51,0,1,0,549.51,1.0,0.18,0.0
+FC Südtirol vs. AC Monza: O/U 2.5,1,549.0,549.0,0,1,0,549.0,1.0,0.2082,0.0
+FC Utrecht vs. KRC Genk: O/U 2.5,1,547.37,547.37,0,1,0,547.37,1.0,0.1827,0.0
+Spread: Heracles Almelo (-1.5),1,540.85,540.85,0,1,0,540.85,1.0,0.1809,0.0
+Will Côte d'Ivoire win on 2025-12-31?,1,537.0,0,537.0,0,1,537.0,1.0,0.999,0.0
+Will Guatemala win on 2025-11-13?,1,534.71,534.71,0,1,0,534.71,1.0,0.2,0.0
+Will SC Braga vs. KRC Genk end in a draw?,1,534.64,534.64,0,1,0,534.64,1.0,0.22,0.0
+Nottingham Forest FC vs. Everton FC: O/U 3.5,1,532.76,532.76,0,1,0,532.76,1.0,0.21,0.0
+Will Sweden win on 2025-11-15?,1,530.31,530.31,0,1,0,530.31,1.0,0.16,0.0
+CA Rosario Central vs. CA Belgrano: O/U 1.5,1,530.0,0,530.0,0,1,530.0,1.0,0.99,0.0
+Estudiantes de La Plata vs. CA Boca Juniors: O/U 2.5,2,529.47,264.74,264.73,1,1,0.01,>100,0.6839,1.98
+Will Al Hilal Saudi Club win on 2025-11-07?,2,526.74,263.37,263.37,1,1,0.0,>100,0.7145,0.59
+Will 1899 Hoffenheim win on 2025-11-21?,1,526.32,526.32,0,1,0,526.32,1.0,0.19,0.0
+Will Instituto AC Córdoba win on 2025-11-16?,1,526.32,526.32,0,1,0,526.32,1.0,0.19,0.0
+Will Middlesbrough FC vs. Birmingham City FC end in a draw?,1,526.32,526.32,0,1,0,526.32,1.0,0.19,0.0
+Will Al Fateh Saudi Club win on 2026-01-20?,1,526.0,526.0,0,1,0,526.0,1.0,0.19,0.0
+Will FC Barcelona win on 2025-12-16?,3,524.0,262.0,262.0,2,1,0.0,>100,0.8345,0.69
+CD Riestra vs. CA Newell's Old Boys: O/U 2.5,1,517.0,517.0,0,1,0,517.0,1.0,0.25,0.0
+Will Samsunspor win on 2025-11-27?,1,515.0,515.0,0,1,0,515.0,1.0,0.29,0.0
+Will United States win on 2025-11-15?,2,512.82,256.41,256.41,1,1,0.0,>100,0.69,2.44
+Al Hilal Saudi Club vs. Al Fayha Saudi Club: O/U 4.5,1,512.21,0,512.21,0,1,512.21,1.0,0.99,0.0
+Brisbane Roar FC vs. Wellington Phoenix FC: O/U 2.5,1,510.0,0,510.0,0,1,510.0,1.0,0.99,0.0
+Will Jaguares de Córdoba FC vs. Deportivo Pereira end in a draw?,2,509.5,509.5,0,2,0,509.5,1.0,0.2246,0.04
+Will Renofa Yamaguchi FC win on 2025-11-09?,1,507.05,507.05,0,1,0,507.05,1.0,0.3895,0.0
+Alanyaspor vs. Eyüpspor: O/U 3.5,1,503.0,0,503.0,0,1,503.0,1.0,0.99,0.0
+CA Gimnasia y Esgrima de Mendoza vs. CA San Lorenzo de Almagro: O/U 2.5,1,500.0,500.0,0,1,0,500.0,1.0,0.18,0.0
+Lille OSC vs. RC Strasbourg Alsace: O/U 3.5,1,500.0,0,500.0,0,1,500.0,1.0,0.999,0.0
+FC Schalke 04 vs. 1. FC Kaiserslautern: O/U 2.5,1,500.0,0,500.0,0,1,500.0,1.0,0.999,0.0
+Will Liverpool FC win on 2026-01-24?,1,500.0,500.0,0,1,0,500.0,1.0,0.17,0.0
+SC Preußen Münster vs. Karlsruher SC: O/U 1.5,1,500.0,0,500.0,0,1,500.0,1.0,0.999,0.0
+Stade Lavallois Mayenne FC vs. SC Bastia: O/U 1.5,1,500.0,0,500.0,0,1,500.0,1.0,0.9945,0.0
+Preston North End FC vs. Sheffield Wednesday FC: O/U 2.5,2,500.0,250.0,250.0,1,1,0.0,>100,0.695,0.91
+Will AC Milan win on 2025-12-08?,1,500.0,0,500.0,0,1,500.0,1.0,0.999,0.0
+Will Noah FA win on 2025-11-27?,1,500.0,500.0,0,1,0,500.0,1.0,0.16,0.0
+Will CD Nacional win on 2025-12-13?,1,499.99,0,499.99,0,1,499.99,1.0,0.999,0.0
+Will Independiente Santa Fe win on 2026-01-31?,1,499.95,0,499.95,0,1,499.95,1.0,0.999,0.0
+CD Tondela vs. SC Braga: O/U 1.5,1,499.28,499.28,0,1,0,499.28,1.0,0.166,0.0
+Everton FC vs. Arsenal FC: O/U 2.5,1,498.03,498.03,0,1,0,498.03,1.0,0.34,0.0
+Will Tunisia win on 2025-12-30?,1,491.15,491.15,0,1,0,491.15,1.0,0.2947,0.0
+Will Finland vs. Malta end in a draw?,1,488.54,488.54,0,1,0,488.54,1.0,0.2327,0.0
+Will Republic of Ireland vs. Portugal end in a draw?,1,487.0,487.0,0,1,0,487.0,1.0,0.06,0.0
+Will Real Madrid CF win on 2026-02-21?,1,481.43,481.43,0,1,0,481.43,1.0,0.23,0.0
+Will Sydney FC win on 2025-11-08?,3,480.44,240.22,240.22,2,1,0.0,>100,0.593,1.42
+SC Preußen Münster vs. VfL Bochum: O/U 2.5,1,472.51,472.51,0,1,0,472.51,1.0,0.49,0.0
+Will SC Internacional win on 2025-11-02?,1,472.37,472.37,0,1,0,472.37,1.0,0.6116,0.0
+Aston Villa vs. Arsenal: O/U 2.5,2,470.38,235.19,235.19,1,1,0.0,>100,0.73,2.23
+Will Red Star FC win on 2026-01-30?,1,467.9,467.9,0,1,0,467.9,1.0,0.2137,0.0
+SC Paderborn 07 vs. SC Preußen Münster: O/U 2.5,1,467.0,0,467.0,0,1,467.0,1.0,0.999,0.0
+Will SC Heerenveen win on 2025-11-08?,1,465.12,465.12,0,1,0,465.12,1.0,0.43,0.0
+Will CA Boca Juniors win on 2025-11-16?,2,465.11,232.56,232.55,1,1,0.01,>100,0.71,0.66
+PAOK vs. RC Celta de Vigo: O/U 4.5,1,464.35,464.35,0,1,0,464.35,1.0,0.05,0.0
+Qarabağ Ağdam FK vs. Newcastle United FC: O/U 4.5,1,462.33,0,462.33,0,1,462.33,1.0,0.999,0.0
+Will Newcastle United FC win on 2025-12-17?,3,456.0,228.0,228.0,2,1,0.0,>100,0.6067,0.55
+Will Athletic Club win on 2025-11-25?,1,454.55,454.55,0,1,0,454.55,1.0,0.22,0.0
+Will São Paulo FC vs. Red Bull Bragantino end in a draw?,1,454.55,454.55,0,1,0,454.55,1.0,0.22,0.0
+FC Famalicão vs. AVS Futebol: O/U 1.5,2,454.54,227.27,227.27,1,1,0.0,>100,0.7195,0.56
+Tigres de la UANL vs. Atlético San Luis: O/U 3.5,2,454.54,227.27,227.27,1,1,0.0,>100,0.715,1.82
+Brighton vs. West Ham: O/U 2.5,1,452.0,452.0,0,1,0,452.0,1.0,0.2078,0.0
+Will Wales win on 2025-11-15?,3,451.5,225.75,225.75,1,2,0.0,>100,0.914,0.39
+FC Famalicão vs. CD Tondela: O/U 2.5,1,451.0,451.0,0,1,0,451.0,1.0,0.25,0.0
+FC Juárez vs. Deportivo Toluca FC: O/U 2.5,2,450.96,450.96,0,2,0,450.96,1.0,0.505,0.12
+Inter vs. Lazio: O/U 2.5,1,450.89,450.89,0,1,0,450.89,1.0,0.4481,0.0
+Manchester United FC vs. Newcastle United FC: O/U 4.5,1,447.08,447.08,0,1,0,447.08,1.0,0.25,0.0
+Will Crystal Palace win on 2025-11-22?,1,447.0,0,447.0,0,1,447.0,1.0,0.999,0.0
+Will Macarthur FC win on 2026-01-17?,2,446.0,223.0,223.0,1,1,0.0,>100,0.445,17.68
+Will Valencia CF win on 2025-12-19?,1,445.0,445.0,0,1,0,445.0,1.0,0.25,0.0
+Will Stade de Reims win on 2026-01-30?,2,444.96,5.0,439.96,1,1,434.96,1.02,0.605,0.27
+CA Tigre vs. CA Aldosivi: O/U 3.5,1,444.0,444.0,0,1,0,444.0,1.0,0.12,0.0
+Real Betis Balompié vs. Getafe CF: O/U 3.5,1,444.0,0,444.0,0,1,444.0,1.0,0.99,0.0
+Borussia Dortmund vs. VfB Stuttgart: O/U 2.5,1,444.0,0,444.0,0,1,444.0,1.0,0.99,0.0
+RCD Espanyol de Barcelona vs. Girona FC: O/U 2.5,1,443.9,443.9,0,1,0,443.9,1.0,0.41,0.0
+Will Heart of Midlothian FC win on 2026-02-03?,1,443.83,443.83,0,1,0,443.83,1.0,0.1193,0.0
+Union Berlin vs. 1. FC Heidenheim: O/U 3.5,1,440.04,440.04,0,1,0,440.04,1.0,0.25,0.0
+Spread: Paris Saint-Germain FC (-1.5),2,439.91,219.96,219.95,1,1,0.01,>100,0.72,2.27
+Will SG Dynamo Dresden win on 2025-12-12?,1,439.83,439.83,0,1,0,439.83,1.0,0.2543,0.0
+AS Monaco FC vs. FC Lorient: O/U 2.5,1,438.98,0,438.98,0,1,438.98,1.0,0.9904,0.0
+Will Al Ettifaq Saudi Club win on 2026-01-24?,2,436.0,218.0,218.0,1,1,0.0,>100,0.572,0.35
+Will FC Midtjylland win on 2025-11-09?,2,434.79,217.4,217.39,1,1,0.01,>100,0.7645,1.14
+Will Nottingham Forest win on 2025-11-09?,2,434.78,217.39,217.39,1,1,0.0,>100,0.725,1.58
+Crystal Palace FC vs. Tottenham Hotspur FC: O/U 2.5,1,434.04,434.04,0,1,0,434.04,1.0,0.18,0.0
+Will CA Mineiro win on 2025-11-16?,1,433.39,433.39,0,1,0,433.39,1.0,0.31,0.0
+Páfos FC vs. AS Monaco FC: Both Teams to Score,2,431.76,215.88,215.88,1,1,0.0,>100,0.75,1.61
+Pumas de la UNAM vs. Club Santos Laguna: O/U 3.5,1,430.0,0,430.0,0,1,430.0,1.0,0.99,0.0
+Will CA Central Córdoba win on 2025-11-10?,2,429.38,429.38,0,2,0,429.38,1.0,0.2687,0.01
+Al Ahli Saudi Club vs. Al Khaleej Saudi Club: O/U 2.5,1,429.0,0,429.0,0,1,429.0,1.0,0.99,0.0
+Valencia vs. Real Betis: Both Teams to Score,2,428.13,214.07,214.06,1,1,0.01,>100,0.785,1.9
+Will Ulsan HD FC win on 2025-11-22?,1,427.88,427.88,0,1,0,427.88,1.0,0.1635,0.0
+CF Cruz Azul vs. Tigres de la UANL: O/U 2.5,1,425.53,425.53,0,1,0,425.53,1.0,0.47,0.0
+AA Estudiantes vs. CS Independiente Rivadavia: O/U 2.5,1,425.19,425.19,0,1,0,425.19,1.0,0.1893,0.0
+Chelsea vs. Arsenal: O/U 3.5,1,424.88,424.88,0,1,0,424.88,1.0,0.26,0.0
+Will Oman win on 2025-11-14?,2,422.74,211.37,211.37,1,1,0.0,>100,0.7688,2.69
+1. FSV Mainz 05 vs. FC St. Pauli 1910: O/U 2.5,1,421.51,421.51,0,1,0,421.51,1.0,0.0505,0.0
+Will Lot 7 Henri Matisse’s “Figure décorative” sell for 15m or more?,2,420.0,420.0,0,2,0,420.0,1.0,0.037,0.12
+Western Sydney Wanderers FC vs. Macarthur FC: O/U 2.5,1,419.6,419.6,0,1,0,419.6,1.0,0.63,0.0
+Real Racing Club vs. CD Mirandés: O/U 3.5,1,416.67,416.67,0,1,0,416.67,1.0,0.24,0.0
+Manchester United FC vs. Tottenham Hotspur FC: O/U 2.5,1,416.67,416.67,0,1,0,416.67,1.0,0.35,0.0
+Will Viborg FF win on 2025-11-09?,2,416.66,208.33,208.33,1,1,0.0,>100,0.7395,2.38
+Union Berlin vs. Bayern München: Both Teams to Score,2,416.32,208.16,208.16,1,1,0.0,>100,0.7352,0.55
+AS Roma vs. AC Milan: O/U 2.5,1,415.04,415.04,0,1,0,415.04,1.0,0.3596,0.0
+Will Fenerbahçe SK win on 2025-11-02?,2,410.12,205.06,205.06,1,1,0.0,>100,0.74,0.47
+FC Juárez vs. CF Cruz Azul: O/U 4.5,2,410.0,10.0,400.0,1,1,390.0,1.05,0.735,8.93
+Tala'ea El Gaish SC vs. El Ittihad SC El Iskandary: O/U 2.5,1,408.93,408.93,0,1,0,408.93,1.0,0.195,0.0
+Celta Vigo vs. Barcelona: O/U 3.5,2,408.16,204.08,204.08,1,1,0.0,>100,0.74,1.38
+Will Uruguay win on 2025-11-15?,1,404.84,404.84,0,1,0,404.84,1.0,0.38,0.0
+Göztepe SK vs. Kayserispor: O/U 1.5,1,404.0,404.0,0,1,0,404.0,1.0,0.25,0.0
+Will Club Atlético de Madrid win on 2025-11-26?,2,404.0,202.0,202.0,1,1,0.0,>100,0.61,0.28
+Genoa CFC vs. Atalanta BC: O/U 3.5,1,402.79,402.79,0,1,0,402.79,1.0,0.24,0.0
+West Bromwich Albion FC vs. Norwich City FC: O/U 3.5,1,401.0,0,401.0,0,1,401.0,1.0,0.999,0.0
+Fortuna Sittard vs. SC Heerenveen: O/U 2.5,1,400.5,400.5,0,1,0,400.5,1.0,0.4994,0.0
+Al Okhdood SC vs. Al Hilal Saudi Club: O/U 2.5,1,400.35,0,400.35,0,1,400.35,1.0,0.999,0.0
+RC Strasbourg Alsace vs. Olympique Lyonnais: O/U 3.5,1,400.0,0,400.0,0,1,400.0,1.0,0.99,0.0
+AC Milan vs. Como 1907: O/U 2.5,1,400.0,400.0,0,1,0,400.0,1.0,0.25,0.0
+Coventry City FC vs. Middlesbrough FC: O/U 3.5,1,400.0,0,400.0,0,1,400.0,1.0,0.999,0.0
+Holstein Kiel vs. SpVgg Greuther Fürth: O/U 2.5,1,400.0,0,400.0,0,1,400.0,1.0,0.999,0.0
+CA Lanús vs. CA Unión: O/U 2.5,1,400.0,0,400.0,0,1,400.0,1.0,0.999,0.0
+Spread: TSG 1899 Hoffenheim (-1.5),1,400.0,0,400.0,0,1,400.0,1.0,0.999,0.0
+Rangers FC vs. Dundee FC: O/U 2.5,1,400.0,0,400.0,0,1,400.0,1.0,0.999,0.0
+CA Rosario Central vs. CA Belgrano: O/U 2.5,1,400.0,0,400.0,0,1,400.0,1.0,0.9945,0.0
+Will Stade Rennais FC 1901 win on 2026-01-24?,1,400.0,400.0,0,1,0,400.0,1.0,0.25,0.0
+Hannover 96 vs. TSV Fortuna 95 Düsseldorf: O/U 2.5,2,400.0,200.0,200.0,1,1,0.0,>100,0.7495,1.09
+Ferencvárosi TC vs. Panathinaikós AO: O/U 1.5,1,400.0,0,400.0,0,1,400.0,1.0,0.999,0.0
+Will Al Ahli Saudi Club win on 2026-01-20?,1,400.0,0,400.0,0,1,400.0,1.0,0.9914,0.0
+Will South Africa win on 2025-12-22?,1,400.0,0,400.0,0,1,400.0,1.0,0.84,0.0
+Will Chelsea FC win on 2025-12-16?,2,400.0,200.0,200.0,1,1,0.0,>100,0.6505,0.21
+Will Spezia Calcio win on 2025-12-08?,1,400.0,0,400.0,0,1,400.0,1.0,0.99,0.0
+Spread: Nottingham Forest FC (-2.5),1,400.0,0,400.0,0,1,400.0,1.0,0.99,0.0
+West Ham vs. Burnley FC: O/U 2.5,2,400.0,200.0,200.0,1,1,0.0,>100,0.745,1.88
+Will Club Tijuana win on 2025-11-07?,2,400.0,200.0,200.0,1,1,0.0,>100,0.7455,1.08
+Associação Chapecoense de Futebol vs. Santos FC: O/U 3.5,1,399.99,0,399.99,0,1,399.99,1.0,0.999,0.0
+Feyenoord Rotterdam vs. Heracles Almelo: O/U 4.5,1,399.99,0,399.99,0,1,399.99,1.0,0.99,0.0
+Sport Lisboa e Benfica vs. CF Estrela da Amadora: O/U 3.5,1,396.0,396.0,0,1,0,396.0,1.0,0.2525,0.0
+Deportivo Alavés vs. Real Betis Balompié: O/U 2.5,1,395.0,0,395.0,0,1,395.0,1.0,0.999,0.0
+Bologna vs. Napoli: O/U 2.5,1,394.44,394.44,0,1,0,394.44,1.0,0.2535,0.0
+Will Brazil win on 2025-11-15?,2,394.23,197.12,197.11,1,1,0.01,>100,0.6902,0.71
+Will Belgium win on 2025-11-15?,2,392.83,392.83,0,2,0,392.83,1.0,0.515,0.71
+Villarreal vs. Getafe: O/U 2.5,1,386.99,386.99,0,1,0,386.99,1.0,0.2854,0.0
+AD Pasto vs. Millonarios FC: O/U 2.5,1,385.0,0,385.0,0,1,385.0,1.0,0.991,0.0
+Will Macarthur FC win on 2026-01-01?,1,384.62,384.62,0,1,0,384.62,1.0,0.26,0.0
+Will Liverpool win on 2025-11-09?,1,384.62,384.62,0,1,0,384.62,1.0,0.26,0.0
+Aston Villa vs. Bournemouth: O/U 2.5,2,384.61,192.31,192.3,1,1,0.01,>100,0.7595,2.28
+Chiefs vs. Broncos,2,384.57,192.29,192.28,1,1,0.01,>100,0.7595,1.3
+Girona vs. Alaves: O/U 2.5,1,384.55,384.55,0,1,0,384.55,1.0,0.26,0.0
+Will Inter Miami CF win on 2025-11-01?,1,384.55,384.55,0,1,0,384.55,1.0,0.2893,0.0
+FC Juárez vs. Querétaro FC: O/U 2.5,1,383.58,383.58,0,1,0,383.58,1.0,0.52,0.0
+Club Puebla vs. Deportivo Toluca FC: O/U 1.5,1,381.73,381.73,0,1,0,381.73,1.0,0.35,0.0
+Brentford FC vs. Arsenal FC: O/U 2.5,1,380.15,380.15,0,1,0,380.15,1.0,0.3,0.0
+Will FC Alverca win on 2025-11-29?,2,377.05,188.53,188.52,1,1,0.01,>100,0.655,0.38
+Will Trinidad and Tobago win on 2025-11-13?,1,375.4,375.4,0,1,0,375.4,1.0,0.1,0.0
+Will Austria win on 2025-11-15?,2,373.2,186.6,186.6,1,1,0.0,>100,0.865,1.25
+Will Paris Saint-Germain FC win on 2025-11-01?,2,372.19,186.1,186.09,1,1,0.01,>100,0.8,0.54
+Kasımpaşa SK vs. Fatih Karagümrük SK: O/U 3.5,1,371.99,0,371.99,0,1,371.99,1.0,0.999,0.0
+Will Galatasaray SK win on 2025-12-09?,1,370.37,370.37,0,1,0,370.37,1.0,0.27,0.0
+Will Bosnia and Herzegovina win on 2025-11-18?,1,370.37,370.37,0,1,0,370.37,1.0,0.27,0.0
+Spread: Arsenal (-1.5),1,370.37,370.37,0,1,0,370.37,1.0,0.27,0.0
+Will FC Bayern München win on 2025-11-26?,1,370.33,370.33,0,1,0,370.33,1.0,0.27,0.0
+Estoril Praia vs. Gil Vicente FC: O/U 3.5,1,369.0,0,369.0,0,1,369.0,1.0,0.999,0.0
+Mallorca vs. Osasuna: O/U 2.5,1,369.0,0,369.0,0,1,369.0,1.0,0.06,0.0
+Will Switzerland win on 2025-11-15?,2,368.9,184.45,184.45,1,1,0.0,>100,0.55,1.76
+Will RCD Espanyol de Barcelona win on 2025-12-04?,1,367.91,367.91,0,1,0,367.91,1.0,0.5937,0.0
+Jaguares de Córdoba FC vs. CD La Equidad Seguros: O/U 3.5,1,365.0,0,365.0,0,1,365.0,1.0,0.99,0.0
+Will Real Oviedo vs. Girona FC end in a draw?,1,364.88,364.88,0,1,0,364.88,1.0,0.18,0.0
+FC Porto vs. Gil Vicente FC: O/U 2.5,1,361.0,361.0,0,1,0,361.0,1.0,0.45,0.0
+CA Tigre vs. AA Estudiantes: O/U 2.5,1,357.14,357.14,0,1,0,357.14,1.0,0.14,0.0
+FC Porto vs. Malmö FF: O/U 3.5,1,357.11,357.11,0,1,0,357.11,1.0,0.35,0.0
+Tottenham vs. Fulham: O/U 3.5,1,354.87,354.87,0,1,0,354.87,1.0,0.31,0.0
+Will Gimcheon Sangmu FC win on 2025-11-22?,2,354.3,14.5,339.8,1,1,325.3,1.09,0.605,1.13
+CD Guadalajara vs. CF Cruz Azul: O/U 3.5,1,351.52,351.52,0,1,0,351.52,1.0,0.29,0.0
+Will Tottenham win on 2025-11-08?,1,351.31,351.31,0,1,0,351.31,1.0,0.2846,0.0
+FC Cincinnati vs. Columbus Crew: O/U 3.5,1,347.15,347.15,0,1,0,347.15,1.0,0.39,0.0
+CA Lanús vs. CA Talleres: O/U 2.5,1,345.0,345.0,0,1,0,345.0,1.0,0.12,0.0
+Eintracht Frankfurt vs. Tottenham Hotspur FC: O/U 2.5,1,345.0,345.0,0,1,0,345.0,1.0,0.2899,0.0
+Go Ahead Eagles vs. SC Braga: O/U 2.5,1,344.83,344.83,0,1,0,344.83,1.0,0.29,0.0
+Will Trinidad and Tobago vs. Jamaica end in a draw?,2,343.84,171.92,171.92,1,1,0.0,>100,0.5454,0.15
+Will Auckland FC win on 2025-11-08?,1,340.43,340.43,0,1,0,340.43,1.0,0.58,0.0
+Aston Villa FC vs. Everton FC: O/U 2.5,1,339.0,339.0,0,1,0,339.0,1.0,0.3,0.0
+Will EC Bahia win on 2025-11-28?,1,337.0,337.0,0,1,0,337.0,1.0,0.2111,0.0
+Will Eintracht Frankfurt win on 2025-11-26?,1,335.51,335.51,0,1,0,335.51,1.0,0.35,0.0
+Al Ahli Saudi Club vs. Al Ettifaq Saudi Club: O/U 3.5,1,335.0,0,335.0,0,1,335.0,1.0,0.999,0.0
+St Mirren FC vs. Heart of Midlothian FC: O/U 2.5,1,334.0,334.0,0,1,0,334.0,1.0,0.25,0.0
+Aston Villa FC vs. Manchester United FC: O/U 3.5,1,333.99,0,333.99,0,1,333.99,1.0,0.24,0.0
+Crystal Palace vs. Manchester United: O/U 3.5,1,333.45,333.45,0,1,0,333.45,1.0,0.33,0.0
+BSC Young Boys vs. Olympique Lyonnais: O/U 3.5,1,333.39,333.39,0,1,0,333.39,1.0,0.18,0.0
+Wolverhampton Wanderers FC vs. AFC Bournemouth: O/U 3.5,1,333.33,333.33,0,1,0,333.33,1.0,0.3,0.0
+Nuggets vs. Rockets,1,333.33,333.33,0,1,0,333.33,1.0,0.3,0.0
+Will Kashima Antlers win on 2025-11-08?,1,333.32,333.32,0,1,0,333.32,1.0,0.6,0.0
+Will Valencia win on 2025-11-21?,1,331.99,0,331.99,0,1,331.99,1.0,0.999,0.0
+Will CA Banfield win on 2025-11-09?,1,330.78,330.78,0,1,0,330.78,1.0,0.4994,0.0
+Aston Villa FC vs. FC Red Bull Salzburg: O/U 3.5,1,330.0,0,330.0,0,1,330.0,1.0,0.999,0.0
+AFC Ajax vs. Olympiakós SFP: O/U 2.5,1,330.0,0,330.0,0,1,330.0,1.0,0.99,0.0
+El Masry SC vs. Ceramica Cleopatra Club: O/U 2.5,1,330.0,0,330.0,0,1,330.0,1.0,0.99,0.0
+El Ahly SC vs. Wadi Degla SC: O/U 2.5,1,330.0,0,330.0,0,1,330.0,1.0,0.999,0.0
+Will Birmingham City FC win on 2026-01-24?,1,330.0,330.0,0,1,0,330.0,1.0,0.3,0.0
+Swansea City AFC vs. Blackburn Rovers FC: O/U 2.5,1,330.0,0,330.0,0,1,330.0,1.0,0.999,0.0
+BV Borussia 09 Dortmund vs. FC St. Pauli 1910: O/U 2.5,1,330.0,0,330.0,0,1,330.0,1.0,0.99,0.0
+Angers SCO vs. FC Nantes: O/U 3.5,1,330.0,0,330.0,0,1,330.0,1.0,0.999,0.0
+Will Liverpool win on 2025-12-06?,1,330.0,0,330.0,0,1,330.0,1.0,0.9026,0.0
+FC København vs. Qairat FK: Both Teams to Score,1,330.0,0,330.0,0,1,330.0,1.0,0.99,0.0
+Go Ahead Eagles vs. SC Heerenveen: O/U 3.5,1,329.99,0,329.99,0,1,329.99,1.0,0.998,0.0
+Pisa SC vs. Atalanta BC: O/U 1.5,2,329.99,0,329.99,0,2,329.99,1.0,0.9905,0.01
+AS Roma vs. Genoa CFC: O/U 4.5,1,328.79,328.79,0,1,0,328.79,1.0,0.34,0.0
+US Lecce vs. AS Roma: O/U 2.5,1,327.15,327.15,0,1,0,327.15,1.0,0.34,0.0
+AS Roma vs. Como 1907: O/U 2.5,1,326.94,326.94,0,1,0,326.94,1.0,0.33,0.0
+FC Viktoria Plzeň vs. SC Freiburg: O/U 2.5,1,326.13,326.13,0,1,0,326.13,1.0,0.46,0.0
+Wolves vs. Manchester United: O/U 2.5,1,326.0,0,326.0,0,1,326.0,1.0,0.99,0.0
+Will North Macedonia win on 2025-11-13?,1,325.71,325.71,0,1,0,325.71,1.0,0.35,0.0
+Spread: Olympique de Marseille (-1.5),1,325.48,325.48,0,1,0,325.48,1.0,0.31,0.0
+FC Lorient vs. Olympique Lyonnais: O/U 2.5,1,323.0,323.0,0,1,0,323.0,1.0,0.3,0.0
+Will Birmingham City FC win on 2025-12-26?,1,322.43,322.43,0,1,0,322.43,1.0,0.35,0.0
+Racing Club vs. CA River Plate: O/U 2.5,1,321.99,0,321.99,0,1,321.99,1.0,0.99,0.0
+Will Qatar win on 2025-11-17?,1,321.35,321.35,0,1,0,321.35,1.0,0.54,0.0
+Atlas FC vs. Atlético San Luis: O/U 4.5,1,316.0,0,316.0,0,1,316.0,1.0,0.991,0.0
+Manchester City vs. Sunderland AFC: O/U 3.5,1,315.0,315.0,0,1,0,315.0,1.0,0.35,0.0
+Will Borussia Mönchengladbach win on 2025-12-02?,3,314.84,314.84,0,3,0,314.84,1.0,0.2967,0.81
+Brentford vs. Burnley FC: O/U 2.5,1,314.0,0,314.0,0,1,314.0,1.0,0.999,0.0
+CA River Plate vs. Gimnasia y Esgrima de La Plata: O/U 2.5,1,313.39,313.39,0,1,0,313.39,1.0,0.36,0.0
+Spread: Aston Villa (-1.5),1,313.0,313.0,0,1,0,313.0,1.0,0.35,0.0
+Will CR Vasco da Gama vs. EC Juventude end in a draw?,1,312.5,312.5,0,1,0,312.5,1.0,0.32,0.0
+Will FC Juárez vs. Querétaro FC end in a draw?,1,312.5,312.5,0,1,0,312.5,1.0,0.32,0.0
+Will Watford FC win on 2025-11-07?,1,311.78,311.78,0,1,0,311.78,1.0,0.32,0.0
+Will CF Estrela da Amadora win on 2025-11-09?,1,309.0,309.0,0,1,0,309.0,1.0,0.19,0.0
+Will Villarreal CF win on 2025-12-10?,1,308.91,308.91,0,1,0,308.91,1.0,0.3237,0.0
+CS Independiente Rivadavia vs. CA Central Córdoba: O/U 2.5,1,307.89,307.89,0,1,0,307.89,1.0,0.3674,0.0
+Will Tunisia win on 2025-11-12?,1,307.42,307.42,0,1,0,307.42,1.0,0.52,0.0
+Will Torino win on 2025-11-02?,1,305.88,305.88,0,1,0,305.88,1.0,0.33,0.0
+Will Manchester United win on 2025-11-24?,1,304.82,304.82,0,1,0,304.82,1.0,0.34,0.0
+Al Taawoun Saudi Club vs. Al Okhdood SC: Both Teams to Score,1,304.21,304.21,0,1,0,304.21,1.0,0.33,0.0
+Will ES Troyes AC win on 2025-12-06?,1,303.03,303.03,0,1,0,303.03,1.0,0.33,0.0
+Mazatlán FC vs. CF Monterrey: O/U 3.5,2,300.0,100.0,200.0,1,1,100.0,3.0,0.747,1.13
+Will Vitória SC vs. CD Nacional end in a draw?,1,300.0,300.0,0,1,0,300.0,1.0,0.0818,0.0
+Will SD Eibar vs. Elche CF end in a draw?,1,300.0,300.0,0,1,0,300.0,1.0,0.1785,0.0
+Will CD Castellón win on 2025-12-07?,1,300.0,0,300.0,0,1,300.0,1.0,0.99,0.0
+Manchester United FC vs. Manchester City FC: O/U 3.5,1,299.16,299.16,0,1,0,299.16,1.0,0.3368,0.0
+RCD Espanyol de Barcelona vs. RC Celta de Vigo: O/U 2.5,1,298.0,0,298.0,0,1,298.0,1.0,0.999,0.0
+Will Finland win on 2025-11-14?,1,297.41,297.41,0,1,0,297.41,1.0,0.71,0.0
+Will SC Corinthians Paulista win on 2025-11-20?,1,294.98,0,294.98,0,1,294.98,1.0,0.99,0.0
+Spread: Atalanta BC (-1.5),1,294.12,294.12,0,1,0,294.12,1.0,0.34,0.0
+Will Australia win on 2025-11-14?,1,291.77,291.77,0,1,0,291.77,1.0,0.39,0.0
+Cagliari Calcio vs. US Lecce: O/U 2.5,1,286.6,286.6,0,1,0,286.6,1.0,0.25,0.0
+Club Atlético de Madrid vs. Valencia CF: Both Teams to Score,1,286.0,0,286.0,0,1,286.0,1.0,0.99,0.0
+Eintracht Frankfurt vs. FC Augsburg: O/U 2.5,1,285.71,285.71,0,1,0,285.71,1.0,0.35,0.0
+Al Ittihad Saudi Club vs. Al Okhdood SC: Both Teams to Score,1,285.0,0,285.0,0,1,285.0,1.0,0.999,0.0
+Will Newcastle United Jets FC win on 2026-01-17?,1,285.0,285.0,0,1,0,285.0,1.0,0.35,0.0
+Crystal Palace vs. Brentford: O/U 2.5,1,283.77,283.77,0,1,0,283.77,1.0,0.4,0.0
+SSC Napoli vs. Juventus FC: O/U 3.5,1,283.62,283.62,0,1,0,283.62,1.0,0.37,0.0
+Sunderland AFC vs. Everton: O/U 2.5,1,282.18,282.18,0,1,0,282.18,1.0,0.4,0.0
+Millwall FC vs. Charlton Athletic FC: O/U 2.5,1,282.0,0,282.0,0,1,282.0,1.0,0.999,0.0
+Will Trump release the Epstein files by November 20?,1,281.65,281.65,0,1,0,281.65,1.0,0.0355,0.0
+Coventry City FC vs. Leicester City FC: O/U 3.5,1,281.24,281.24,0,1,0,281.24,1.0,0.29,0.0
+CA Tigre vs. AA Estudiantes: O/U 1.5,1,280.0,0,280.0,0,1,280.0,1.0,0.999,0.0
+Real Sociedad de Fútbol vs. Girona FC: Both Teams to Score,1,280.0,0,280.0,0,1,280.0,1.0,0.999,0.0
+Ethereum Up or Down - January 14,2,279.99,40.0,239.99,1,1,199.99,1.4,0.53,6.27
+Qairat FK vs. Club Brugge KV: O/U 3.5,1,279.97,0,279.97,0,1,279.97,1.0,0.999,0.0
+Will Olympique Lyonnais win on 2025-11-06?,1,277.78,277.78,0,1,0,277.78,1.0,0.18,0.0
+Will Stade Brestois 29 win on 2025-11-02?,1,277.78,277.78,0,1,0,277.78,1.0,0.36,0.0
+FC Internazionale Milano vs. AC Milan: O/U 2.5,1,275.18,275.18,0,1,0,275.18,1.0,0.4,0.0
+Will Italy win on 2025-11-16?,1,274.95,274.95,0,1,0,274.95,1.0,0.44,0.0
+Club Atlético de Madrid vs. Real Betis Balompié: O/U 1.5,1,273.93,273.93,0,1,0,273.93,1.0,0.4904,0.0
+CF Monterrey vs. Tigres de la UANL: O/U 2.5,1,272.59,272.59,0,1,0,272.59,1.0,0.4082,0.0
+SSC Napoli vs. Qarabağ Ağdam FK: Both Teams to Score,1,272.11,272.11,0,1,0,272.11,1.0,0.44,0.0
+Will Ipswich Town FC win on 2025-11-28?,1,271.71,271.71,0,1,0,271.71,1.0,0.41,0.0
+Will Mali win on 2025-11-18?,1,270.41,270.41,0,1,0,270.41,1.0,0.37,0.0
+Will US Catanzaro 1929 win on 2025-11-21?,1,269.68,269.68,0,1,0,269.68,1.0,0.3708,0.0
+Auckland FC vs. Newcastle United Jets FC: O/U 3.5,1,267.0,0,267.0,0,1,267.0,1.0,0.99,0.0
+Will Italy win on 2025-11-13?,2,264.4,132.2,132.2,1,1,0.0,>100,0.8195,0.56
+Trail Blazers vs. Mavericks,2,263.15,131.58,131.57,1,1,0.01,>100,0.42,1.54
+SC Freiburg vs. MH Maccabi Tel Aviv: O/U 3.5,1,263.1,263.1,0,1,0,263.1,1.0,0.1958,0.0
+West Ham vs. Newcastle: O/U 2.5,2,260.0,130.0,130.0,1,1,0.0,>100,0.9233,1.17
+SD Eibar vs. UD Almería: O/U 1.5,1,258.79,258.79,0,1,0,258.79,1.0,0.39,0.0
+Will SC Internacional win on 2025-11-20?,1,256.95,0,256.95,0,1,256.95,1.0,0.99,0.0
+Will Sarpsborg 08 FF win on 2025-11-08?,1,256.41,256.41,0,1,0,256.41,1.0,0.39,0.0
+Deportivo Táchira FC vs. CD Tolima: O/U 3.5,1,256.0,256.0,0,1,0,256.0,1.0,0.1,0.0
+Will Oxford United FC vs. Preston North End FC end in a draw?,1,255.14,255.14,0,1,0,255.14,1.0,0.14,0.0
+Will Nottingham Forest FC win on 2025-12-11?,2,252.5,126.25,126.25,1,1,0.0,>100,0.735,1.08
+Côte d'Ivoire vs. Burkina Faso: O/U 3.5,1,250.0,250.0,0,1,0,250.0,1.0,0.4,0.0
+Will Córdoba CF win on 2025-12-13?,1,250.0,250.0,0,1,0,250.0,1.0,0.3489,0.0
+Will ES Troyes AC win on 2025-11-21?,1,250.0,0,250.0,0,1,250.0,1.0,0.99,0.0
+Will SE Palmeiras win on 2025-11-15?,1,250.0,250.0,0,1,0,250.0,1.0,0.4,0.0
+Will Estoril Praia vs. FC Arouca end in a draw?,1,250.0,250.0,0,1,0,250.0,1.0,0.08,0.0
+Will Newcastle win on 2025-11-02?,1,250.0,250.0,0,1,0,250.0,1.0,0.12,0.0
+Will FC Augsburg win on 2025-11-22?,1,249.99,0,249.99,0,1,249.99,1.0,0.999,0.0
+Qairat FK vs. Club Brugge KV: O/U 2.5,1,248.0,0,248.0,0,1,248.0,1.0,0.98,0.0
+Deportivo Táchira FC vs. Club The Strongest: O/U 1.5,1,247.0,247.0,0,1,0,247.0,1.0,0.5,0.0
+Tigres de la UANL vs. Club Santos Laguna: O/U 2.5,1,245.0,0,245.0,0,1,245.0,1.0,0.999,0.0
+Will Slovenia win on 2025-11-15?,1,243.9,243.9,0,1,0,243.9,1.0,0.41,0.0
+FC Famalicão vs. Casa Pia AC: O/U 3.5,1,243.0,243.0,0,1,0,243.0,1.0,0.25,0.0
+Will Cameroon win on 2025-11-13?,1,242.4,242.4,0,1,0,242.4,1.0,0.47,0.0
+Will Hungary win on 2025-11-16?,1,242.11,242.11,0,1,0,242.11,1.0,0.47,0.0
+NEOM SC vs. Al Ittihad Saudi Club: O/U 4.5,1,241.22,241.22,0,1,0,241.22,1.0,0.4007,0.0
+SC Corinthians Paulista vs. Red Bull Bragantino: Both Teams to Score,1,241.16,241.16,0,1,0,241.16,1.0,0.2416,0.0
+Ferencvárosi TC vs. PFK Ludogorets 1945 Razgrad: O/U 2.5,2,237.62,118.81,118.81,1,1,0.0,>100,0.76,1.7
+Atlético Nacional vs. América de Cali: O/U 4.5,1,234.0,234.0,0,1,0,234.0,1.0,0.29,0.0
+Will RC Strasbourg Alsace vs. Crystal Palace FC end in a draw?,1,233.58,233.58,0,1,0,233.58,1.0,0.19,0.0
+Alianza FC vs. Boyacá Chicó FC: O/U 2.5,1,233.0,233.0,0,1,0,233.0,1.0,0.12,0.0
+Hull City AFC vs. Stoke City FC: O/U 2.5,1,232.56,232.56,0,1,0,232.56,1.0,0.43,0.0
+Will SK Brann win on 2025-11-09?,1,232.56,232.56,0,1,0,232.56,1.0,0.43,0.0
+Will FC København win on 2025-11-09?,1,231.48,231.48,0,1,0,231.48,1.0,0.52,0.0
+West Ham United FC vs. Sunderland AFC: O/U 4.5,1,229.52,229.52,0,1,0,229.52,1.0,0.44,0.0
+Will AA Argentinos Juniors win on 2026-01-25?,1,229.0,0,229.0,0,1,229.0,1.0,0.999,0.0
+Wolves vs. Nottingham Forest: O/U 2.5,1,227.27,227.27,0,1,0,227.27,1.0,0.44,0.0
+Wild vs. Penguins: O/U 5.5,2,225.0,5.0,220.0,1,1,215.0,1.05,0.715,2.24
+US Sassuolo Calcio vs. Juventus FC: O/U 3.5,1,224.02,224.02,0,1,0,224.02,1.0,0.4996,0.0
+Newcastle United Jets FC vs. Wellington Phoenix FC: O/U 3.5,1,223.93,223.93,0,1,0,223.93,1.0,0.45,0.0
+AFC Ajax vs. Sport Lisboa e Benfica: O/U 2.5,1,223.9,223.9,0,1,0,223.9,1.0,0.52,0.0
+Will Al Hazem SC win on 2025-11-21?,1,222.99,0,222.99,0,1,222.99,1.0,0.999,0.0
+Will Bologna win on 2025-11-02?,2,222.87,111.44,111.43,1,1,0.01,>100,0.7358,0.18
+Burnley FC vs. Crystal Palace: O/U 2.5,1,222.22,222.22,0,1,0,222.22,1.0,0.45,0.0
+Will Mohammed bin Salman wear a suit and tie by Thursday?,1,222.0,222.0,0,1,0,222.0,1.0,0.044,0.0
+Will Everton vs. West Ham end in a draw?,2,220.68,110.34,110.34,1,1,0.0,>100,0.7895,1.4
+Will Club Atlético de Madrid win on 2025-12-13?,1,220.0,0,220.0,0,1,220.0,1.0,0.99,0.0
+Will Bologna FC 1909 win on 2025-12-04?,1,220.0,0,220.0,0,1,220.0,1.0,0.99,0.0
+Inter vs. Lazio: Both Teams to Score,1,217.98,217.98,0,1,0,217.98,1.0,0.4588,0.0
+CA Lanús vs. CA Tucumán: Both Teams to Score,1,217.39,217.39,0,1,0,217.39,1.0,0.46,0.0
+Will Nottingham Forest FC win on 2025-11-06?,1,217.29,217.29,0,1,0,217.29,1.0,0.52,0.0
+Will Middlesbrough FC win on 2026-01-01?,1,216.95,216.95,0,1,0,216.95,1.0,0.39,0.0
+Al Kholood Saudi Club vs. Al Hilal Saudi Club: O/U 3.5,2,215.61,107.81,107.8,1,1,0.01,>100,0.7589,2.16
+Manchester United vs. Everton: O/U 2.5,1,213.93,213.93,0,1,0,213.93,1.0,0.54,0.0
+Arsenal vs. Brentford: Both Teams to Score,1,212.77,212.77,0,1,0,212.77,1.0,0.47,0.0
+Wolverhampton Wanderers FC vs. AFC Bournemouth: O/U 2.5,1,212.0,212.0,0,1,0,212.0,1.0,0.3951,0.0
+Heracles Almelo vs. Telstar 1963: O/U 2.5,1,211.31,211.31,0,1,0,211.31,1.0,0.5065,0.0
+Will Cruzeiro EC win on 2025-11-23?,2,209.83,104.92,104.91,1,1,0.01,>100,0.7808,0.95
+Will Bahrain win on 2025-11-17?,1,208.33,208.33,0,1,0,208.33,1.0,0.48,0.0
+Will Mozambique win on 2025-11-17?,1,208.33,208.33,0,1,0,208.33,1.0,0.48,0.0
+Will CA Rosario Central win on 2025-11-07?,1,208.33,208.33,0,1,0,208.33,1.0,0.48,0.0
+US government shutdown in 2025?,1,208.33,208.33,0,1,0,208.33,1.0,0.24,0.0
+Cúcuta Deportivo FC vs. CA Bucaramanga: O/U 2.5,1,207.0,0,207.0,0,1,207.0,1.0,0.999,0.0
+Girona vs. Alaves: Both Teams to Score,1,204.92,204.92,0,1,0,204.92,1.0,0.488,0.0
+Will Canada win on 2025-11-18?,1,204.08,204.08,0,1,0,204.08,1.0,0.49,0.0
+Ghazl El Mahalla SC vs. Tala'ea El Gaish SC: O/U 2.5,1,202.1,202.1,0,1,0,202.1,1.0,0.1795,0.0
+Sparta Rotterdam vs. FC Groningen: O/U 2.5,1,200.83,200.83,0,1,0,200.83,1.0,0.28,0.0
+Everton FC vs. Manchester United FC: O/U 3.5,1,200.0,200.0,0,1,0,200.0,1.0,0.25,0.0
+Elche CF vs. Rayo Vallecano de Madrid: Both Teams to Score,1,200.0,200.0,0,1,0,200.0,1.0,0.28,0.0
+Spread: FC Groningen (-1.5),1,200.0,200.0,0,1,0,200.0,1.0,0.0989,0.0
+Atalanta BC vs. Chelsea FC: O/U 2.5,1,200.0,0,200.0,0,1,200.0,1.0,0.99,0.0
+Barcelona vs. Athletic Club: O/U 3.5,1,200.0,0,200.0,0,1,200.0,1.0,0.993,0.0
+Will Fulham win on 2025-11-22?,1,200.0,0,200.0,0,1,200.0,1.0,0.99,0.0
+Will Lot 13 Ernst Ludwig Kirchner’s “Fränzi mit Pfeilbogen” sell for 3m or more?,1,200.0,200.0,0,1,0,200.0,1.0,0.049,0.0
+Will Guinea win on 2025-11-18?,1,200.0,0,200.0,0,1,200.0,1.0,0.0011,0.0
+Will São Paulo FC win on 2025-11-08?,1,200.0,200.0,0,1,0,200.0,1.0,0.5,0.0
+Werder Bremen vs. VfL Wolfsburg: O/U 2.5,1,199.96,0,199.96,0,1,199.96,1.0,0.999,0.0
+Instituto AC Córdoba vs. CA Lanús: O/U 2.5,1,198.3,198.3,0,1,0,198.3,1.0,0.35,0.0
+FC Midtjylland vs. GNK Dinamo Zagreb: O/U 2.5,1,197.37,197.37,0,1,0,197.37,1.0,0.3,0.0
+Deportivo Toluca FC vs. Club Tijuana: O/U 4.5,1,196.85,196.85,0,1,0,196.85,1.0,0.2,0.0
+Will FC Machida Zelvia win on 2025-11-09?,1,196.57,196.57,0,1,0,196.57,1.0,0.5087,0.0
+RB Leipzig vs. SC Freiburg: O/U 3.5,1,192.2,192.2,0,1,0,192.2,1.0,0.5127,0.0
+Will Nigeria win on 2025-11-13?,1,189.72,189.72,0,1,0,189.72,1.0,0.6,0.0
+Crystal Palace vs. Brighton: O/U 2.5,1,186.21,186.21,0,1,0,186.21,1.0,0.537,0.0
+CF América vs. CF Monterrey: O/U 3.5,1,186.0,186.0,0,1,0,186.0,1.0,0.29,0.0
+Will Bayern München win on 2025-11-08?,1,185.19,185.19,0,1,0,185.19,1.0,0.54,0.0
+Will Iwaki FC win on 2025-11-09?,1,182.55,182.55,0,1,0,182.55,1.0,0.5478,0.0
+Burnley FC vs. Chelsea: O/U 2.5,1,181.82,181.82,0,1,0,181.82,1.0,0.55,0.0
+Modern SC vs. Ismaily SC: O/U 2.5,1,176.0,176.0,0,1,0,176.0,1.0,0.2,0.0
+ATP World Tour Finals,1,175.8,175.8,0,1,0,175.8,1.0,0.2785,0.0
+Will Russia win on 2025-11-15?,1,175.44,175.44,0,1,0,175.44,1.0,0.57,0.0
+CF Cruz Azul vs. Pumas de la UNAM: O/U 2.5,1,175.44,175.44,0,1,0,175.44,1.0,0.57,0.0
+Juventus FC vs. AS Roma: O/U 1.5,1,170.99,0,170.99,0,1,170.99,1.0,0.99,0.0
+CA Boca Juniors vs. CA Talleres: O/U 2.5,1,168.0,168.0,0,1,0,168.0,1.0,0.29,0.0
+Charlton Athletic FC vs. Chelsea FC: O/U 4.5,2,166.0,83.0,83.0,1,1,0.0,>100,0.6009,1.97
+Antalyaspor vs. Trabzonspor: O/U 2.5,1,165.56,165.56,0,1,0,165.56,1.0,0.5,0.0
+Real Madrid CF vs. Levante UD: O/U 2.5,1,163.04,163.04,0,1,0,163.04,1.0,0.3989,0.0
+Will Derby County FC vs. Middlesbrough FC end in a draw?,1,161.82,161.82,0,1,0,161.82,1.0,0.17,0.0
+Hamburger SV vs. Eintracht Frankfurt: O/U 3.5,1,160.62,160.62,0,1,0,160.62,1.0,0.16,0.0
+FC Metaloglobus București vs. FK Csíkszereda Miercurea Ciuc: O/U 3.5,1,160.0,160.0,0,1,0,160.0,1.0,0.29,0.0
+Will Moreirense FC win on 2025-11-02?,2,158.69,79.35,79.34,1,1,0.01,>100,0.74,0.26
+Will Feyenoord Rotterdam win on 2025-12-21?,1,158.0,158.0,0,1,0,158.0,1.0,0.12,0.0
+Will FC København win on 2026-01-20?,1,155.0,155.0,0,1,0,155.0,1.0,0.05,0.0
+Will Dundee United FC win on 2026-01-03?,1,152.36,152.36,0,1,0,152.36,1.0,0.19,0.0
+1. FC Union Berlin vs. BV Borussia 09 Dortmund: O/U 3.5,1,150.04,150.04,0,1,0,150.04,1.0,0.25,0.0
+Will Al Taawoun Saudi Club win on 2025-12-29?,3,150.04,75.02,75.02,1,2,0.0,>100,0.7933,0.47
+Will Russia win on 2025-11-12?,1,147.44,147.44,0,1,0,147.44,1.0,0.6782,0.0
+Atlas FC vs. Mazatlán FC: Both Teams to Score,1,146.17,146.17,0,1,0,146.17,1.0,0.1662,0.0
+Will Leicester City FC vs. Sheffield United FC end in a draw?,1,138.81,138.81,0,1,0,138.81,1.0,0.16,0.0
+Will Beşiktaş JK win on 2026-02-08?,1,132.35,132.35,0,1,0,132.35,1.0,0.33,0.0
+CD Tondela vs. Sport Lisboa e Benfica: O/U 4.5,1,132.33,132.33,0,1,0,132.33,1.0,0.15,0.0
+Spread: Barcelona (-2.5),1,132.24,132.24,0,1,0,132.24,1.0,0.51,0.0
+Damac Saudi Club vs. Al Taawoun Saudi Club: O/U 4.5,2,129.67,129.67,0,2,0,129.67,1.0,0.145,0.01
+Will Borussia Dortmund win on 2025-11-08?,1,124.25,124.25,0,1,0,124.25,1.0,0.5936,0.0
+Will Birmingham City FC win on 2025-11-26?,1,122.22,122.22,0,1,0,122.22,1.0,0.09,0.0
+Will Elon Musk post 120-139 tweets from November 14 to November 21,1,121.15,121.15,0,1,0,121.15,1.0,0.028,0.0
+NEOM SC vs. Al Ittihad Saudi Club: O/U 3.5,2,113.26,56.63,56.63,1,1,0.0,>100,0.755,0.48
+FC Famalicão vs. AVS Futebol: O/U 4.5,1,112.5,112.5,0,1,0,112.5,1.0,0.2394,0.0
+Girona FC vs. Club Atlético de Madrid: O/U 2.5,1,111.0,0,111.0,0,1,111.0,1.0,0.99,0.0
+FC Internazionale Milano vs. Torino FC: O/U 3.5,1,110.0,110.0,0,1,0,110.0,1.0,0.3,0.0
+Will Swansea City AFC vs. West Bromwich Albion FC end in a draw?,1,110.0,110.0,0,1,0,110.0,1.0,0.12,0.0
+Al Okhdood SC vs. Al Riyadh Saudi Club: O/U 4.5,1,107.31,107.31,0,1,0,107.31,1.0,0.0685,0.0
+Will Denmark win on 2025-11-15?,1,107.29,107.29,0,1,0,107.29,1.0,0.359,0.0
+SK Puntigamer Sturm Graz vs. FK Crvena zvezda: O/U 3.5,1,107.24,107.24,0,1,0,107.24,1.0,0.2891,0.0
+"Will Keir Starmer say ""Crypto"" or ""Bitcoin"" during the next Prime Minister's Questions?",1,105.0,105.0,0,1,0,105.0,1.0,0.069,0.0
+Will FC Porto win on 2026-01-22?,1,103.4,103.4,0,1,0,103.4,1.0,0.14,0.0
+AC Monza vs. SS Juve Stabia: O/U 3.5,1,103.3,103.3,0,1,0,103.3,1.0,0.24,0.0
+Sport Lisboa e Benfica vs. FC Alverca: O/U 3.5,1,103.0,103.0,0,1,0,103.0,1.0,0.5,0.0
+Will Aston Villa FC vs. Manchester United FC end in a draw?,1,102.38,102.38,0,1,0,102.38,1.0,0.1007,0.0
+Atlético San Luis vs. Tigres de la UANL: O/U 3.5,1,101.95,101.95,0,1,0,101.95,1.0,0.2057,0.0
+Spread: Como (-1.5),1,101.0,101.0,0,1,0,101.0,1.0,0.16,0.0
+Qairat FK vs. Club Brugge KV: O/U 4.5,1,100.0,0,100.0,0,1,100.0,1.0,0.999,0.0
+Will 1. FSV Mainz 05 win on 2025-12-21?,1,100.0,100.0,0,1,0,100.0,1.0,0.1,0.0
+Will Páfos FC vs. AS Monaco FC end in a draw?,1,99.98,0,99.98,0,1,99.98,1.0,0.99,0.0
+Deportivo Alavés vs. Real Betis Balompié: O/U 3.5,1,99.0,99.0,0,1,0,99.0,1.0,0.3982,0.0
+1. FC Kaiserslautern vs. SpVgg Greuther Fürth: O/U 2.5,1,98.9,98.9,0,1,0,98.9,1.0,0.4,0.0
+Deportivo Pereira vs. CDP Junior FC: O/U 2.5,1,98.88,98.88,0,1,0,98.88,1.0,0.2682,0.0
+CA Huracán vs. CA San Lorenzo de Almagro: O/U 2.5,1,97.48,97.48,0,1,0,97.48,1.0,0.16,0.0
+Will 1. FC Nürnberg win on 2026-01-17?,1,93.35,0,93.35,0,1,93.35,1.0,0.999,0.0
+Perth Glory FC vs. Auckland FC: O/U 3.5,1,93.17,93.17,0,1,0,93.17,1.0,0.1073,0.0
+Sunderland AFC vs. Leeds United FC: O/U 4.5,1,91.38,91.38,0,1,0,91.38,1.0,0.08,0.0
+Will ES Troyes AC win on 2026-01-31?,3,90.0,90.0,0,3,0,90.0,1.0,0.18,0.04
+Casa Pia AC vs. FC Porto: O/U 3.5,1,89.0,89.0,0,1,0,89.0,1.0,0.29,0.0
+CA Boca Juniors vs. CA Newell's Old Boys: Both Teams to Score,1,88.0,88.0,0,1,0,88.0,1.0,0.2,0.0
+FC Cincinnati vs. Atlanta United FC: O/U 3.5,1,87.22,87.22,0,1,0,87.22,1.0,0.2,0.0
+Al Fayha Saudi Club vs. Al Najmah Saudi Club: O/U 4.5,1,84.0,84.0,0,1,0,84.0,1.0,0.3,0.0
+CA Banfield vs. CA Huracán: O/U 2.5,1,80.0,80.0,0,1,0,80.0,1.0,0.25,0.0
+Will SSC Napoli win on 2026-01-07?,1,78.29,78.29,0,1,0,78.29,1.0,0.14,0.0
+Will CA Unión win on 2025-11-24?,1,78.0,78.0,0,1,0,78.0,1.0,0.19,0.0
+Will Villarreal CF vs. FC København end in a draw?,1,76.92,76.92,0,1,0,76.92,1.0,0.13,0.0
+Pharco FC vs. ZED FC: O/U 2.5,1,74.9,74.9,0,1,0,74.9,1.0,0.3164,0.0
+Will FC Porto vs. SC Braga end in a draw?,1,72.22,72.22,0,1,0,72.22,1.0,0.1385,0.0
+Granada CF vs. CD Castellón: O/U 1.5,1,71.0,71.0,0,1,0,71.0,1.0,0.29,0.0
+FC Juárez vs. Deportivo Toluca FC: O/U 3.5,1,68.45,68.45,0,1,0,68.45,1.0,0.29,0.0
+Hellas Verona FC vs. SS Lazio: O/U 2.5,1,65.14,65.14,0,1,0,65.14,1.0,0.28,0.0
+ZED FC vs. El Masry SC: O/U 2.5,1,58.0,58.0,0,1,0,58.0,1.0,0.3981,0.0
+"Will Keir Starmer say ""Covid"" or ""Pandemic"" during the next Prime Minister's Questions?",1,57.95,57.95,0,1,0,57.95,1.0,0.1725,0.0
+Will São Paulo FC win on 2026-02-04?,1,55.0,55.0,0,1,0,55.0,1.0,0.15,0.0
+Will Grenoble Foot 38 win on 2025-12-13?,1,54.86,54.86,0,1,0,54.86,1.0,0.1409,0.0
+Will Al Nassr Saudi Club win on 2026-02-06?,2,48.0,24.0,24.0,1,1,0.0,>100,0.6645,2.78
+São Paulo FC vs. CR Flamengo: O/U 3.5,1,45.74,45.74,0,1,0,45.74,1.0,0.1,0.0
+Will Girona FC win on 2025-12-12?,2,44.86,22.43,22.43,1,1,0.0,>100,0.5695,0.68
+Will Fortaleza CEIF win on 2026-01-27?,1,44.81,44.81,0,1,0,44.81,1.0,0.08,0.0
+Mazatlán FC vs. CF Monterrey: O/U 4.5,1,42.0,42.0,0,1,0,42.0,1.0,0.75,0.0
+Will Newcastle United FC vs. Brentford FC end in a draw?,1,40.77,40.77,0,1,0,40.77,1.0,0.19,0.0
+Will Coventry City FC win on 2026-01-01?,1,40.0,40.0,0,1,0,40.0,1.0,0.17,0.0
+Will Scotland win on 2025-11-15?,1,37.29,37.29,0,1,0,37.29,1.0,0.07,0.0
+Will CD Tondela win on 2025-12-13?,1,36.97,36.97,0,1,0,36.97,1.0,0.31,0.0
+CA Platense vs. Gimnasia y Esgrima de La Plata: Both Teams to Score,1,33.0,33.0,0,1,0,33.0,1.0,0.52,0.0
+New Zealand T20 Series: New Zealand vs West Indies (Game 5),1,32.81,32.81,0,1,0,32.81,1.0,0.32,0.0
+Will AD Cali win on 2026-02-08?,1,30.0,30.0,0,1,0,30.0,1.0,0.25,0.0
+NEOM SC vs. Al Ittihad Saudi Club: O/U 2.5,1,29.48,0,29.48,0,1,29.48,1.0,0.999,0.0
+FC Lorient vs. Olympique Lyonnais: O/U 3.5,1,29.08,29.08,0,1,0,29.08,1.0,0.12,0.0
+Will Auckland FC win on 2025-12-31?,1,25.5,25.5,0,1,0,25.5,1.0,0.4,0.0
+Club Necaxa vs. Atlético San Luis: O/U 4.5,1,24.9,24.9,0,1,0,24.9,1.0,0.5,0.0
+Will CSyD Defensa y Justicia win on 2026-02-02?,1,20.0,20.0,0,1,0,20.0,1.0,0.19,0.0
+Will FC Botoşani win on 2026-02-02?,1,20.0,20.0,0,1,0,20.0,1.0,0.22,0.0
+Will Auckland FC win on 2026-01-31?,1,20.0,20.0,0,1,0,20.0,1.0,0.2,0.0
+Will CA Tigre win on 2026-01-29?,1,20.0,20.0,0,1,0,20.0,1.0,0.14,0.0
+"Will Keir Starmer say ""AI"" or ""Artificial Intelligence"" during the next Prime Minister's Questions?",1,20.0,20.0,0,1,0,20.0,1.0,0.03,0.0
+CA Banfield vs. CA Aldosivi: O/U 2.5,1,20.0,20.0,0,1,0,20.0,1.0,0.34,0.0
+Real Oviedo vs. Real Betis Balompié: O/U 2.5,1,19.97,19.97,0,1,0,19.97,1.0,0.36,0.0
+CD Guadalajara vs. CF Pachuca: O/U 1.5,2,18.0,9.0,9.0,1,1,0.0,>100,0.8705,0.67
+Will FC Barcelona win on 2026-01-18?,1,17.52,17.52,0,1,0,17.52,1.0,0.12,0.0
+Udinese Calcio vs. AS Roma: Both Teams to Score,1,17.23,17.23,0,1,0,17.23,1.0,0.5,0.0
+Will Albacete Balompié win on 2025-12-21?,1,17.0,17.0,0,1,0,17.0,1.0,0.15,0.0
+Will Tala'ea El Gaish SC win on 2026-02-06?,1,13.0,13.0,0,1,0,13.0,1.0,0.12,0.0
+Will Deportivo Toluca FC win on 2026-01-30?,1,13.0,13.0,0,1,0,13.0,1.0,0.12,0.0
+Everton FC vs. AFC Bournemouth: O/U 3.5,1,10.0,10.0,0,1,0,10.0,1.0,0.3,0.0
+Will Cruzeiro EC win on 2026-02-05?,2,10.0,10.0,0,2,0,10.0,1.0,0.195,0.29
+Will CR Flamengo win on 2025-12-07?,1,10.0,10.0,0,1,0,10.0,1.0,0.21,0.0
+Will Guatemala win on 2025-11-18?,1,10.0,0,10.0,0,1,10.0,1.0,0.999,0.0
+Will Club Atlético de Madrid win on 2026-01-31?,1,9.65,9.65,0,1,0,9.65,1.0,0.24,0.0
+Al Shabab Saudi Club vs. Al Ahli Saudi Club: O/U 3.5,1,8.33,0,8.33,0,1,8.33,1.0,0.993,0.0
+FC Petrolul Ploieşti vs. AFC Unirea Slobozia: O/U 2.5,1,8.23,8.23,0,1,0,8.23,1.0,0.15,0.0
+Al Shabab Saudi Club vs. Al Ahli Saudi Club: O/U 4.5,1,7.69,0,7.69,0,1,7.69,1.0,0.99,0.0
+Querétaro FC vs. CF Pachuca: O/U 2.5,1,6.44,6.44,0,1,0,6.44,1.0,0.25,0.0
+Al Nassr Saudi Club vs. Al Ittihad Saudi Club: O/U 2.5,1,6.42,6.42,0,1,0,6.42,1.0,0.28,0.0
+Will RC Strasbourg Alsace win on 2025-11-27?,1,6.0,0,6.0,0,1,6.0,1.0,0.99,0.0
+Will Jaguares de Córdoba FC vs. CD La Equidad Seguros end in a draw?,1,5.26,5.26,0,1,0,5.26,1.0,0.1,0.0
+Barcelona SC vs. AA Argentinos Juniors: O/U 3.5,1,5.0,5.0,0,1,0,5.0,1.0,0.1,0.0
+Will FC Andorra win on 2026-02-07?,1,5.0,5.0,0,1,0,5.0,1.0,0.3,0.0
+Will Al Hilal Saudi Club win on 2026-02-02?,1,5.0,5.0,0,1,0,5.0,1.0,0.2,0.0
+Will CD Universidad Católica win on 2026-02-01?,1,5.0,5.0,0,1,0,5.0,1.0,0.12,0.0
+Heracles Almelo vs. Fortuna Sittard: O/U 3.5,1,5.0,5.0,0,1,0,5.0,1.0,0.5,0.0
+Will Spezia Calcio win on 2026-01-31?,1,5.0,5.0,0,1,0,5.0,1.0,0.12,0.0
+Will BSC Young Boys win on 2026-01-29?,1,5.0,5.0,0,1,0,5.0,1.0,0.15,0.0
+FC Barcelona vs. Real Oviedo: O/U 3.5,1,5.0,5.0,0,1,0,5.0,1.0,0.6,0.0
+SC Paderborn 07 vs. SC Preußen Münster: O/U 3.5,1,5.0,5.0,0,1,0,5.0,1.0,0.5,0.0
+Will RCD Espanyol de Barcelona win on 2026-01-24?,1,5.0,5.0,0,1,0,5.0,1.0,0.16,0.0
+Real Sociedad de Fútbol vs. FC Barcelona: O/U 3.5,1,5.0,5.0,0,1,0,5.0,1.0,0.35,0.0
+Will PSG win in regular time against Flamengo?,1,5.0,5.0,0,1,0,5.0,1.0,0.35,0.0
+CA Central Córdoba vs. Estudiantes de La Plata: O/U 1.5,1,5.0,5.0,0,1,0,5.0,1.0,0.4,0.0
+Will CA Rosario Central vs. Estudiantes de La Plata end in a draw?,1,5.0,5.0,0,1,0,5.0,1.0,0.16,0.0
+Will Sanfrecce Hiroshima win on 2025-11-08?,1,5.0,0,5.0,0,1,5.0,1.0,0.991,0.0
+Will Borussia Mönchengladbach win on 2025-11-22?,1,4.73,0,4.73,0,1,4.73,1.0,0.999,0.0
+Will Manchester City FC win on 2026-01-20?,1,3.0,3.0,0,1,0,3.0,1.0,0.2,0.0
+Al Hilal Saudi Club vs. Al Ettifaq Saudi Club: O/U 4.5,1,2.14,2.14,0,1,0,2.14,1.0,0.35,0.0
+CS Independiente Rivadavia vs. CA Sarmiento: Both Teams to Score,1,1.62,0,1.62,0,1,1.62,1.0,0.999,0.0
