@@ -44,3 +44,15 @@ python -m src.pipeline
 ```
 
 Update this section as the automation flow is finalized.
+
+## Regenerate Top5 report
+
+Run from repository root:
+
+```bash
+python scripts/run_top5_report.py
+```
+
+This updates `TOP5_DEEP_BACKTEST_REPORT.md` using existing analysis artifacts:
+`signals_ranked_realized_primary.csv`, `FINAL_RECOMMENDATIONS.csv`, and
+`detailed_review_top30.json`.
