@@ -11,6 +11,10 @@ Research on copying / following top-performing Polymarket traders.
 - `scripts/`: convenience shell scripts / one-command entrypoints
 - `notebooks/`: exploratory notebooks (if any)
 
+## Key outputs
+
+- `signals_ranked_realized_primary.csv`: primary ranked candidate list by realized PnL, used for manual review.
+
 ## Setup
 
 Recommend Python 3.11+ and a virtualenv:
@@ -40,3 +44,15 @@ python -m src.pipeline
 ```
 
 Update this section as the automation flow is finalized.
+
+## Regenerate Top5 report
+
+Run from repository root:
+
+```bash
+python scripts/run_top5_report.py
+```
+
+This updates `TOP5_DEEP_BACKTEST_REPORT.md` using existing analysis artifacts:
+`signals_ranked_realized_primary.csv`, `FINAL_RECOMMENDATIONS.csv`, and
+`detailed_review_top30.json`.
