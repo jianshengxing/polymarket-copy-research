@@ -11,6 +11,10 @@ Research on copying / following top-performing Polymarket traders.
 - `scripts/`: convenience shell scripts / one-command entrypoints
 - `notebooks/`: exploratory notebooks (if any)
 
+## Key outputs
+
+- `signals_ranked_realized_primary.csv`: primary ranked candidate list by realized PnL, used for manual review.
+
 ## Setup
 
 Recommend Python 3.11+ and a virtualenv:
